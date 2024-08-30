@@ -9,8 +9,8 @@
 
 ## Contents
 
-- [About Our Section](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Ellen#about-our-section)
-- [Week 1 • Sept 3 • Introduction and Drawing in p5.js](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Ellen#week-1--sept-3--introduction-and-drawing-in-p5js)
+- [About Our Section](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Ellen-06/_edit#about-our-section)
+- [Week 1 • Sept 3 • Introduction and Drawing in p5.js](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Ellen-06#week-1--sept-3--introduction-and-drawing-in-p5js)
 - Week 2 • Sept 10 • Animation with Variables
 - Week 3 • Sept 17 • Interaction with Conditionals
 - Week 4 • Sept 24 • Repetition with Loops
@@ -66,7 +66,7 @@ sketch, and answer these questions to complete the assignment:
 2. What worked?
 3. What didn’t work, and what steps did you take to try to solve the issue?
 4. Did any code-related questions come up for you?
-5. Be sure to [cite your sources](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Ellen#citation-guidelines).
+5. Be sure to [cite your sources](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Ellen-06#citation-guidelines).
 
 Submit the creative assignments using [our homework form](https://forms.gle/6W29Go6EjeHbt8vC8)*.
 
