@@ -48,15 +48,15 @@ together.
 Submitted assignments will be marked as complete (full credit), partially
 complete (half credit), or incomplete (no credit) in accordance with the [Assignment Policy](https://github.com/ITPNYU/ICM-2024-Code/blob/master/README.md#assignments).
 
-#### Reading and Video Tutorials
+**Reading and Video Tutorials**
 
 Before class, read and/or watch the assigned tutorials about fundamental coding concepts and creative programming techniques to practice together when we meet in class.
 
-#### Worksheet
+**Worksheets**
 
 There are worksheets* to practice the concepts introduced in this course. You are expected to add links to your p5 sketches directly in these documents.
 
-#### Creative Assignment and Documentation**
+**Creative Assignments and Documentation****
 
 Each week there is an open-ended exercise to apply the concepts that we
 practice. You are expected to document your process, include a link to your p5
