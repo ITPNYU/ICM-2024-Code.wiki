@@ -9,7 +9,7 @@
 
 ## Contents
 
-- [About Our Section](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Ellen-06/_edit#about-our-section)
+- [About Our Section](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Ellen-06#about-our-section)
 - [Week 1 • Sept 3 • Introduction and Drawing in p5.js](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Ellen-06#week-1--sept-3--introduction-and-drawing-in-p5js)
 - Week 2 • Sept 10 • Animation with Variables
 - Week 3 • Sept 17 • Interaction with Conditionals
