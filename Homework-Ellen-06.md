@@ -21,7 +21,7 @@
 ## About Our Section
 
 Please read the [ICM Code
-Syllabus](https://github.com/ITPNYU/ICM-2024-Code?tab=readme-ov-file#course-description)
+Syllabus](https://github.com/ITPNYU/ICM-2024-Code)
 for the course description, learning objectives, and all policies.
 
 In addition, our course section embraces an active-learning approach with the
