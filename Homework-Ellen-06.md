@@ -103,7 +103,7 @@ Integrity](https://github.com/ITPNYU/ICM-2024-Code/blob/master/README.md#stateme
 you are expected to cite your sources and note how you used them. For code
 references, a link to the online source along with a brief description will
 suffice. If you use any generative AI tools, e.g. ChatGPT, Claude, Gemini,
-Copilot, etc., please include the model name and version with description of why
+Copilot, etc., please include the model name and version with a description of why
 and how you used the model.
 
 ## Week 1 • Sept 3 • Introduction and Drawing in p5.js
