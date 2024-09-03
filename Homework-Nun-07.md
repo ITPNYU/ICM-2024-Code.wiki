@@ -21,12 +21,13 @@
 * READ AND WATCH:
    - Follow the **TO THE LESSON** Link:
       - Watch *before* HW: [Videos 1.1 - 1.6](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/1-intro/1-intro)(~1h 15m)
-      - Watch *after* HW: [Videos 2.1 - 2.5](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/1-mouseX-mouseY)(~45m) 
+      - Watch *after* HW: [Videos 2.1 - 2.3](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/1-mouseX-mouseY)(~45m) 
    - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
-   - Name (optional) -- Question: Why is it that this is like this and that is like that?
+   - Name (optional) - Question: Why is it that this is like this and that is like that?
+   - Name (optional) - Question: Why is it that this is like this and that is like that?
 
 * ASSIGNMENT LINKS
    - Nun [Blog](https://www.google.com/), [Sketch](https://editor.p5js.org/)
