@@ -128,7 +128,7 @@ and how you used the model.
 - HTML, CSS, JavaScript / p5.js [Website Demos](https://ellennickles.github.io/demos/) | [Code](https://github.com/ellennickles/demos)
 - p5 getting started sketch(add link)
 
-### Assignment
+### Assignment due the night before our next class
 
 - DO
   - If you haven't already, complete a *very quick* [pre-class survey](https://forms.gle/tUgMKEuhLdtbPgP8A) (NYU login required) to tell me a little bit about yourself.
@@ -139,7 +139,7 @@ and how you used the model.
 - CREATE • SELF-PORTRAIT
   - Think about what a self-portrait means to you. Is it a depiction of what you look like? A bridge between your private and public regard? Or a collection of your lived experiences?
   - Consult the [p5 Reference](https://p5js.org/reference/). Add comments to your code to describe the different parts.
-  - Submit your documentation on [our homework form](https://forms.gle/6W29Go6EjeHbt8vC8). Due the night before our next class.
+  - Submit your documentation on [our homework form](https://forms.gle/6W29Go6EjeHbt8vC8).
 - WATCH (AFTER EXERCISES) • [Coding Train Videos
   2.1-2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   about variables, `random()`, and `map()` ~1hr
