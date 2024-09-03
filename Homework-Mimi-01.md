@@ -1,5 +1,6 @@
 # Week 1
 * RESOURCES FROM CLASS:
+   - [p5 Editor](https://editor.p5js.org/) 
    - [p5 Reference](https://p5js.org/reference/)
    - [Order of Operations Example](https://editor.p5js.org/icm4.0/sketches/azqQs05hz)
 
@@ -8,7 +9,7 @@
    - Log into [a p5.js web editor account](http://editor.p5js.org) with your github account.
 
 * DO:
-   - [Complete this worksheet](https://docs.google.com/document/d/1UF2Ld4431XiVVdnjLuh1Lw9NnCNOeXvc/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true). Our weekly worksheet become the basis for the next class. You must be logged in with your NYU account to access the worksheet.
+   - [Complete this worksheet](https://docs.google.com/document/d/1F5ZS0fjDS69fIFbE5rAJg4CbDAmWCAgE/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true). Our weekly worksheet become the basis for the next class. You must be logged in with your NYU account to access the worksheet.
    - Create a "self" portrait using 2D primitive shapes. Play with symmetry in your portrait. Shapes include – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`.  Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's an example: [Zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS)
    - Write a blog post about how computation applies to *your* interests, **due 24 hours before the next class**.  This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about.  What projects do you imagine making this term?  What projects do you love? (You can review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2023-Code/wiki/Inspiration)). In the same post (or a new one), document the process of creating your sketch. What pitfalls did you run into? What could you not figure out how to do? How was the experience of using the web editor?  Did you post any issues to github?
 
@@ -21,6 +22,3 @@
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
-
-### Add Your Homework
-   - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
