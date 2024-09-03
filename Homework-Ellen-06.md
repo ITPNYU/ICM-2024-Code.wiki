@@ -85,16 +85,13 @@ help you synthesize what you did and tried to do.
 Adding on to the course [AI
 Statement](https://github.com/ITPNYU/ICM-2024-Code/blob/master/README.md#ai-statement),
 our section will offer the use of emerging generative AI tools after introducing
-and practicing the basic programming control structures in Weeks 1-6.
-Much in the same way that you might practice arithmetic before
-learning to operate a calculator, if you can describe the foundational coding
-concepts and assemble simple algorithms first (see our [Course
+and practicing the basic programming control structures in Weeks 1-6. This
+approach, based on student feedback, is intended to empower you to use AI more
+effectively, should you choose to integrate it into your practice. Much in the
+same way that you might practice arithmetic before learning to operate a
+calculator, if you can describe the foundational coding concepts and assemble simple algorithms first (see our [Course
 Objectives](https://github.com/ITPNYU/ICM-2024-Code/blob/master/README.md#course-objectives)),
-then you will be better equipped to use generative AI more effectively and
-efficiently to develop your project ideas. In Week 7, we will discuss the
-benefits and limitations of these tools, along with strategies to empower your
-use should you choose to integrate them into your practice. Any use of AI tools
-is expected to be cited (see below).
+then you will be better equipped to use generative AI more efficiently to develop your project ideas. In Week 7, we will discuss the benefits and limitations of these tools, along with various strategies and student examples of integration. Any use of AI tools is expected to be [cited](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Ellen-06#citation-guidelines) (see below) to share and learn best practices from one another.
 
 ### Citation Guidelines
 
