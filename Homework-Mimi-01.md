@@ -2,7 +2,6 @@
 * RESOURCES FROM CLASS:
    - [p5 Reference](https://p5js.org/reference/)
    - [Order of Operations Example](https://editor.p5js.org/icm4.0/sketches/azqQs05hz)
-   - [One Perfect Cube](http://www.florianjenett.de/one-perfect-cube/)
 
 * SET UP:
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
