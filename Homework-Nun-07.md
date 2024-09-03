@@ -38,7 +38,7 @@
    - Julia 
    - Henry 
    - Sammy 
-   - Sofia 
+   - Sofia [Blog], [Sketch]
    - Ian 
    - Rachel 
    - Ray 
