@@ -122,23 +122,25 @@ and how you used the model.
 - [Learning to Learn (to
   program)](https://teachinglondoncomputing.org/learning-to-learn-to-program/)
   by Paul Curzon
+- [Digital Color Meter](https://support.apple.com/guide/digital-color-meter/welcome/mac) on Macs
 
 ### Examples
 
 - HTML, CSS, JavaScript / p5.js [Website Demos](https://ellennickles.github.io/demos/) | [Code](https://github.com/ellennickles/demos)
-- p5 getting started sketch(add link)
+- [p5 getting started sketch](https://editor.p5js.org/enickles/sketches/cfSRBWTQz)
 
 ### Assignment due the night before our next class
 
-- DO
-  - If you haven't already, complete a *very quick* [pre-class survey](https://forms.gle/tUgMKEuhLdtbPgP8A) (NYU login required) to tell me a little bit about yourself.
+- DO (if you haven't already)
+  - Complete a *very quick* [pre-class survey](https://forms.gle/tUgMKEuhLdtbPgP8A) (NYU login required) to tell me a little bit about yourself.
   - Create a [p5 web editor](https://editor.p5js.org/) account.
   - Have a place online to document your creative assignments. This could be a website/blog, Notion page, or even a Google document. If you’re not sure what to use, please reach out to me for help.
 - WATCH (BEFORE EXERCISES) • [Coding Train videos 1.1-1.6](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) ~1hr 20min
 - PRACTICE • [Week 1 Worksheet](https://docs.google.com/document/d/1pAy6SDXdA-NihXX1kt3S0eTYFkiMRlQ6VWy2MpgzhKg/edit)
 - CREATE • SELF-PORTRAIT
   - Think about what a self-portrait means to you. Is it a depiction of what you look like? A bridge between your private and public regard? Or a collection of your lived experiences?
-  - Consult the [p5 Reference](https://p5js.org/reference/). Add comments to your code to describe the different parts.
+  - Consult the [p5 Reference](https://p5js.org/reference/). 
+  - Add comments to your code to describe the different parts.
   - Submit your documentation on [our homework form](https://forms.gle/6W29Go6EjeHbt8vC8).
 - WATCH (AFTER EXERCISES) • [Coding Train Videos
   2.1-2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
