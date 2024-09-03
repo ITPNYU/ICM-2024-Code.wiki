@@ -129,11 +129,12 @@ and how you used the model.
 ### Examples
 
 - HTML, CSS, JavaScript / p5.js [Website Demos](https://ellennickles.github.io/demos/) | [Code](https://github.com/ellennickles/demos)
-- [p5 getting started sketch](https://editor.p5js.org/enickles/sketches/PV2BFVl6-)
+- p5 getting started sketch(add link)
 
 ### Assignment
 
 - DO
+  - If you haven't already, complete a *very quick* [pre-class survey](https://forms.gle/tUgMKEuhLdtbPgP8A) (NYU login required) to tell me a little bit about yourself.
   - Create a [p5 web editor](https://editor.p5js.org/) account.
   - Have a place online to document your creative assignments. This could be a website/blog, Notion page, or even a Google document. If you’re not sure what to use, please reach out to me for help.
 - WATCH (BEFORE EXERCISES) • [Coding Train videos 1.1-1.6](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) ~1hr 20min
