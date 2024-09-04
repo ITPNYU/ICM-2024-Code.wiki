@@ -1,24 +1,26 @@
 # ICM Code 2024 Homework and Class Review - David Stein
 
-##Thursday, September 5
+## Thursday, September 5
 
-###Homework 1 - Due 11:59pm September 11
+### Homework 1 - Due 11:59pm September 11
+***
 
-##Thursday, September 12
+## Thursday, September 12
 
-###Homework 2 - Due 11:59pm September 18
+### Homework 2 - Due 11:59pm September 18
+***
 
-##Thursday, September 19
+## Thursday, September 19
 
-###Homework 3 - Due 11:59pm September 25
+### Homework 3 - Due 11:59pm September 25
 
-##Thursday, September 26
+## Thursday, September 26
 
-###Homework 3 - Due 11:59pm October 2
+### Homework 3 - Due 11:59pm October 2
 
-##Thursday, October 3
+## Thursday, October 3
 
-###Homework 4 - Due 11:59pm October 9
+### Homework 4 - Due 11:59pm October 9
 ***
 
 ##Thursday, October 10
