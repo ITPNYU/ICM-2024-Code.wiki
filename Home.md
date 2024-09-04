@@ -11,4 +11,4 @@ Welcome to the ICM-2024-Code wiki!
 * 07 [Nun](https://github.com/ITPNYU/ICM-2024-Code/blob/master/sections/07_Nun.md) | [Homework](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Nun-07)
 
 ## Inspiration
-[Inspiration Page - Add your Inspirations](https://github.com/ITPNYU/ICM-2024-Code/wiki/Inspiration)
+[Inspiration Page - Feel free to Contribute!](https://github.com/ITPNYU/ICM-2024-Code/wiki/Inspiration)
