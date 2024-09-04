@@ -40,7 +40,7 @@
    - Sammy 
    - Sofia [Blog], [Sketch]
    - Ian 
-   - Rachel 
+   - Rachel [Blog](https://rachelshin.works/blog), [Sketch](https://editor.p5js.org/rachelshin.works/sketches)
    - Ray 
    - Julia 
    - Yilin 
