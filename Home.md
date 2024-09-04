@@ -2,7 +2,7 @@ Welcome to the ICM-2024-Code wiki!
 
 ## Section Info
 
-* 01 [Mimi](/blob/master/sections/01_Mimi.md) | [Homework](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Mimi-01)
+* 01 [Mimi](https://github.com/ITPNYU/ICM-2024-Code/blob/master/sections/01_Mimi.md) | [Homework](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Mimi-01)
 * 02 [Dave](sections/02_Dave.md) | [Homework](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Dave-02)
 * 03 [Mimi](sections/03_Mimi.md) | [Homework](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Mimi-03)
 * 04 [Allison Parrish](sections/04_Allison.md) | [Homework](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Allison-04)
