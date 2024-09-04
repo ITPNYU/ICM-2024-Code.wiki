@@ -4,7 +4,7 @@
 
 ### Homework 1 - Due 11:59pm September 11
 
-* Bao, Chen -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Bao, Chen -- [Title of Blog Post](http://www.news.com/), [Title of Sketch](https://editor.p5js.org/)
 * Chen, Luna -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Choi, Jenn -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Culleton, Michael -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
