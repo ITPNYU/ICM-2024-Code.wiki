@@ -2,7 +2,8 @@
 * RESOURCES FROM CLASS:
    - [p5 Editor](https://editor.p5js.org/) 
    - [p5 Reference](https://p5js.org/reference/)
-   - [Order of Operations Example](https://editor.p5js.org/icm4.0/sketches/azqQs05hz)
+   - Class Notes: 
+   - Class Examples:
 
 * SET UP:
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
