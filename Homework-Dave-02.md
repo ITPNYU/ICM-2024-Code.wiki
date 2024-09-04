@@ -2,6 +2,8 @@
 
 ## Thursday, September 5
 
+[Dave's Class Notes](Link to Class Notes)
+
 ### Homework 1 - Due 11:59pm September 11
 
 * Bao, Chen -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
