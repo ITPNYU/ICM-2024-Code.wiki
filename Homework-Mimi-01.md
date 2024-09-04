@@ -15,8 +15,8 @@
 
 * READ AND WATCH:
    - Follow the **TO THE LESSON** Link:
-      - Watch *before* HW: [Videos 1.1 - 1.6](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/1-intro/1-intro)(~1h 15m)
-      - Watch *after* HW: [Videos 2.1 - 2.3](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/1-mouseX-mouseY)(~30m) 
+      - Watch *before* HW: [Getting Started Videos 1.1 - 1.6](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/1-intro/1-intro)(~1h 15m)
+      - Watch *after* HW: [Variable Videos 2.1 - 2.3](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/1-mouseX-mouseY)(~30m) 
    - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
 
 * ASK
