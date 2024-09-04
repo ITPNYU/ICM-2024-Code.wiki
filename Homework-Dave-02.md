@@ -3,6 +3,22 @@
 ## Thursday, September 5
 
 ### Homework 1 - Due 11:59pm September 11
+
+* Bao, Chen
+* Chen, Luna
+* Choi, Jenn
+* Culleton, Michael
+* Fang, Laurel
+* Jia, Vivian
+* Kotwal, Rajeshwari Ranjeet
+* Lee, Olivia
+* Li, Yushin
+* Lu, Siming
+* Seo, Sky
+* Yu, Tina
+* Zhang, Junqi
+* Zhang, Yao
+
 ***
 
 ## Thursday, September 12
