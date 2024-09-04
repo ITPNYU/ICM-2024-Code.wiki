@@ -17,16 +17,17 @@
 
 ## Thursday, September 26
 
-### Homework 3 - Due 11:59pm October 2
+### Homework 4 - Due 11:59pm October 2
+***
 
 ## Thursday, October 3
 
-### Homework 4 - Due 11:59pm October 9
+### Homework 5 - Due 11:59pm October 9
 ***
 
 ##Thursday, October 10
 
-### Homework 5 - Due 11:59pm October 16
+### Homework 6 - Due 11:59pm October 16
 ***
 
 ## Thursday, October 17
