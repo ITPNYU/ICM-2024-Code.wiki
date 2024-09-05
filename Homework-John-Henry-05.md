@@ -41,7 +41,7 @@ All assignments are **due the night before class**
 
 - [p5 Reference](https://p5js.org/reference/)
 
-- [Order of Operations Example](https://editor.p5js.org/icm4.0/sketches/azqQs05hz)
+<!-- - [Order of Operations Example](https://editor.p5js.org/icm4.0/sketches/azqQs05hz) -->
 
 - [Nun's CLASS NOTES](https://icm-nun-f24.notion.site/Week-1-Notes-c2d421ba4dc54652bb590d04a0f8b960?pvs=4)
 
