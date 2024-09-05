@@ -2,7 +2,7 @@
 
 ## Thursday, September 5
 
-[Dave's Class Notes](Link to Class Notes)
+[Dave's Class Notes](https://www.notion.so/colonelpanix/Week-1-6d3098746e5e4cbbb81eaf4db0c9dcd5)
 
 # Week 1
 * RESOURCES FROM CLASS:
