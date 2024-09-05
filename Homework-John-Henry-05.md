@@ -45,6 +45,8 @@ All assignments are **due the night before class**
 
 - [Nun's CLASS NOTES](https://icm-nun-f24.notion.site/Week-1-Notes-c2d421ba4dc54652bb590d04a0f8b960?pvs=4)
 
+- [Digital Color Meter](https://support.apple.com/guide/digital-color-meter/welcome/mac) on Macs
+
 ### Assignment due the night before our next class:
 
 - DO
