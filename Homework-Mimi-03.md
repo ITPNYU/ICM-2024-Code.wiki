@@ -25,4 +25,5 @@
 
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
+
     Taigen -[NYU-ICM] https://slash-emu-5ca.notion.site/NYU-ICM-8f776d92a4914c3fb8f0dceb2f5b7783?pvs=4
