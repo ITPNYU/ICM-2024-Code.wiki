@@ -39,20 +39,11 @@ All assignments are **due the night before class**
 
 - [p5 getting started](https://editor.p5js.org/)
 
-### Components of a Web Page
+- [p5 Reference](https://p5js.org/reference/)
 
-- HTML, CSS, JavaScript / p5.js [Website Demos](https://ellennickles.github.io/demos/) | [Code](https://github.com/ellennickles/demos)
+- [Order of Operations Example](https://editor.p5js.org/icm4.0/sketches/azqQs05hz)
 
-### Comparing Java | p5js | plain JavaScript
-
-- Layers of Abstraction
-
-[processing Java - storeinput](https://processing.org/examples/storinginput.html)
-
-[p5js JavaScript - storinginput](https://editor.p5js.org/jht9629-nyu/sketches/xM9WSCoMi)
-
-[plain JavaScript - Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Drawing_shapes)
-[javascript documentation from mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+- [Nun's CLASS NOTES](https://icm-nun-f24.notion.site/Week-1-Notes-c2d421ba4dc54652bb590d04a0f8b960?pvs=4)
 
 ### Assignment due the night before our next class:
 
