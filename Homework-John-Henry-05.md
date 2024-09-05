@@ -4,7 +4,7 @@ ICM Section 05 • Thursdays 12:10PM - 2:40PM EST in Room 407
 
 ## Contacting John Henry
 
-- [Office Hours](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UUdFT1BmNTVfLW5BfGRlZmF1bHR8YmZmMzM3NDFjYjFmMGE4NDI1YTFlNWEzNGQwMGY3NTk)
+- [Office Hours](https://calendar.app.google/jKKcXZgNYMk7F2mY8)
 
 ## Homework Form
 
@@ -16,9 +16,9 @@ All assignments are **due the night before class**
 
 ## Sketches from class
 
-[Sketches from class](https://editor.p5js.org/jht9629-nyu/sketches)
+[My Sketches from class](https://editor.p5js.org/jht9629-nyu/sketches)
 
-## Week 1 • Sept 11 • Introduction and Drawing in p5.js
+## Week 1 • Sept 5 • Introduction and Drawing in p5.js
 
 ### [Week 1 Slides](https://docs.google.com/presentation/d/1OzKYybkiRhLeAIJHtvKIMnLuCV6TnCnIgRyieBbyQ_8/edit#slide=id.p)
 
@@ -35,7 +35,7 @@ All assignments are **due the night before class**
 
 ### Resources
 
-- [Week 1 Syllabus Resources](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/01_intro.md)
+- [Week 1 Syllabus Resources](https://github.com/ITPNYU/ICM-2024-Code/blob/master/weeks/01_intro.md)
 
 - [p5 getting started](https://editor.p5js.org/)
 
