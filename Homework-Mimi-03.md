@@ -28,3 +28,4 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
 
     Taigen -[NYU-ICM] https://slash-emu-5ca.notion.site/NYU-ICM-8f776d92a4914c3fb8f0dceb2f5b7783?pvs=4
+    Sana - [ICM - My North Star and Start of Process](https://saalimohamed17.wixsite.com/portfolio/post/icm-my-north-star-and-start-of-process), [Bubble Play](https://editor.p5js.org/saalimoo/full/tyE6NWBN3)
