@@ -32,7 +32,7 @@
 * ASSIGNMENT LINKS
    - Nun [Blog](https://www.google.com/), [Sketch](https://editor.p5js.org/)
    - Henry 
-   - Billy 
+   - Billy [Blog], [[Sketch]](https://editor.p5js.org/billybil30/sketches)
    - Kyung Jin 
    - Alyssa 
    - Julia 
