@@ -26,4 +26,4 @@
 
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
-   * Amelia Yang -- [Title of Blog Post](Link to Blog Post), [My 2D ID photo](https://editor.p5js.org/Amelia_Yang/sketches/y8R1ESMCy) -- any other
+   * Amelia Yang -- [Title of Blog Post](Link to Blog Post), [[My 2D ID photo]](https://editor.p5js.org/Amelia_Yang/sketches/y8R1ESMCy)
