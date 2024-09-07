@@ -12,7 +12,7 @@ Submit all assignments using [our homework form](https://forms.gle/hKcFygpJhZ2bo
 
 All assignments are **due the night before class**
 
-#### [Homework Form (Responses)](https://docs.google.com/forms/d/12FnhgsVidDo6Q4c8iJASo4NEeIqLtMGsJq5GfIsV7hU/edit#responses)
+#### [Homework Form (Responses)](https://docs.google.com/spreadsheets/d/1xeH7UJTx8ftW65tXip9si3kS7v8KEQQUoEOx4O0NZiE/edit?resourcekey=&gid=233931314#gid=233931314)
 
 ## Sketches from class
 
