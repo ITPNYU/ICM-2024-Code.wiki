@@ -32,7 +32,7 @@
 * ASSIGNMENT LINKS
    - Nun [Blog](https://www.google.com/), [Sketch](https://editor.p5js.org/)
    - Henry 
-   - Billy 
+   - Billy [Blog], [[Sketch]](https://editor.p5js.org/billybil30/sketches)
    - Kyung Jin 
    - Alyssa 
    - Julia 
@@ -40,7 +40,7 @@
    - Sammy 
    - Sofia [Blog], [Sketch]
    - Ian 
-   - Rachel [Blog](https://rachelshin.works/blog), [Sketch](https://editor.p5js.org/rachelshin.works/sketches)
+   - Rachel [Blog](https://www.notion.so/FALL-2024-2dca2c29cc8b4180b5d1b5e2c0845dcb?pvs=4), [Sketch](https://editor.p5js.org/rachelshin.works/sketches)
    - Ray 
    - Julia 
    - Yilin 
