@@ -30,5 +30,5 @@
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Amelia Yang -- [Title of Blog Post], [[My 2D ID photo]](https://editor.p5js.org/Amelia_Yang/sketches/y8R1ESMCy)
-   * Luna Park -- [Title of Blog Post](Link to Blog Post),[Usual Expression](https://editor.p5js.org/LUNAPARK1/sketches/_nN7nA_30)
+   * Luna Park -- [WEEK1](https://www.notion.so/Week-1-5fafff23f3b2421fb597f498f3f4d470),[Usual Expression](https://editor.p5js.org/LUNAPARK1/sketches/_nN7nA_30)
 
