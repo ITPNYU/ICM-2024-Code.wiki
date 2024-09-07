@@ -34,7 +34,7 @@
    - Henry 
    - Billy [Blog], [[Sketch]](https://editor.p5js.org/billybil30/sketches)
    - Kyung Jin 
-   - Alyssa 
+   - Alyssa
    - Julia 
    - Henry 
    - Sammy 
