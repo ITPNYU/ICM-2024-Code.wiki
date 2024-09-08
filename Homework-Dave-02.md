@@ -37,7 +37,7 @@
 
 * Bao, Chen -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Chen, Luna -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-* Choi, Jenn -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Choi, Jenn -- Intro to comp media(https://jennwchoiblog.cargo.site/intro-to-comp-media-1), Jenn's face(https://editor.p5js.org/wonjchoi313/sketches/6_I5DIsxB)
 * Culleton, Michael -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Fang, Laurel -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Jia, Vivian -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
