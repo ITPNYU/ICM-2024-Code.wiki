@@ -42,7 +42,7 @@
 * Fang, Laurel -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Jia, Vivian -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Kotwal, Rajeshwari Ranjeet -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-* Lee, Olivia -- [Title of Blog Post](Link to Blog Post), [Self-Sketch](https://editor.p5js.org/oliviaemlee/sketches/__-XlQIxw)
+* Lee, Olivia -- [ICM: Week 1](https://docblog-olee.glitch.me/icm/week1/), [Self-Sketch](https://editor.p5js.org/oliviaemlee/sketches/__-XlQIxw)
 * Li, Yushin -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Lu, Siming -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Seo, Sky -- [weekly documentation & coding activities](https://sky-itp.cargo.site/fall-2024), [SKY - ICM 2024 -class 1_Portrait](https://editor.p5js.org/seosky0601/sketches/SY_tm4H5J)
