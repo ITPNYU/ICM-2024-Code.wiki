@@ -27,7 +27,8 @@
 * ASK
    - Post 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Name (optional) - Question: Why is it that this is like this and that is like that?
-   - Name (optional) - Question: Why is it that this is like this and that is like that?
+   - Alyssa - Why are the ellipse and the rect the only ones that have CENTER modes? I wish the quad had this
+
 
 * ASSIGNMENT LINKS
    - Nun [Blog](https://www.google.com/), [Sketch](https://editor.p5js.org/)
