@@ -35,7 +35,7 @@
    - Billy [Blog], [[Sketch]](https://editor.p5js.org/billybil30/sketches)
    - Kyung Jin 
    - Alyssa
-   - Julia 
+   - Julia [Blog](https://www.notion.so/ICM-adb55c297b2e475cbf21267229297119?pvs=4), [Sketch](https://editor.p5js.org/Jdx7635/sketches/euVgP7p9t)
    - Henry 
    - Sammy 
    - Sofia [Blog](https://www.notion.so/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [Sketch](https://editor.p5js.org/spss-ssps/sketches/sfzMIFp-U)
