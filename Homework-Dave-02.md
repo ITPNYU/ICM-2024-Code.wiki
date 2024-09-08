@@ -31,7 +31,7 @@
                separately?
    - Sky Seo : Can I use Hex Code in p5.JS? I don't see the option for hex code in 'colorMode()'.
    - Sky Seo : IS the color RGB based or RGB'A' based?  --- solved. RGBA based, but all the scales are 0 - 255 including 'Alpha' value.
-
+ - Tina Yu -- Question: Is there a more efficient way to determine your desired color and position for a shape requiring less guesswork?
 
 ### Homework 1 - Due 11:59pm September 11
 
@@ -46,7 +46,7 @@
 * Li, Yushin -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Lu, Siming -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Seo, Sky -- [weekly documentation & coding activities](https://sky-itp.cargo.site/fall-2024), [SKY - ICM 2024 -class 1_Portrait](https://editor.p5js.org/seosky0601/sketches/SY_tm4H5J)
-* Yu, Tina -- [Title of Blog Post](Link to Blog Post), [TINA'S SELF PORTRAIT](https://editor.p5js.org/tinaaayu/sketches/a8GnN09ev)
+* Yu, Tina -- [ICM: week 1](https://tinayuitp.notion.site/week-1-2c2209b69b3e493c821b8bd5aba644d8?pvs=4), [TINA'S SELF PORTRAIT](https://editor.p5js.org/tinaaayu/sketches/a8GnN09ev)
 * Zhang, Junqi -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Zhang, Yao -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 
