@@ -27,6 +27,11 @@
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
+   - Sky Seo : How can I group the individual shapes to change the position of them together without changing all the shapes' position 
+               separately?
+   - Sky Seo : Can I use Hex Code in p5.JS? I don't see the option for hex code in 'colorMode()'.
+   - Sky Seo : IS the color RGB based or RGB'A' based?  --- solved. RGBA based, but all the scales are 0 - 255 including 'Alpha' value.
+
 
 ### Homework 1 - Due 11:59pm September 11
 
@@ -40,7 +45,7 @@
 * Lee, Olivia -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Li, Yushin -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Lu, Siming -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-* Seo, Sky -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Seo, Sky -- [weekly documentation & coding activities](https://sky-itp.cargo.site/fall-2024), [SKY - ICM 2024 -class 1_Portrait](https://editor.p5js.org/seosky0601/sketches/SY_tm4H5J)
 * Yu, Tina -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Zhang, Junqi -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Zhang, Yao -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
