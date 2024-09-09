@@ -32,8 +32,6 @@
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
 
-    Taigen -[NYU-ICM] https://slash-emu-5ca.notion.site/NYU-ICM-8f776d92a4914c3fb8f0dceb2f5b7783?pvs=4
-
     *Sana - [ICM - My North Star and Start of Process](https://saalimohamed17.wixsite.com/portfolio/post/icm-my-north-star-and-start-of-process), [Bubble Play](https://editor.p5js.org/saalimoo/sketches/tyE6NWBN3) -- Password to blog: ITP
 
      Noah -- [How coding applies to me/Self portrait](https://noahdorazio.notion.site/How-coding-applies-to-me-Self-portrait-2ea0b94f6b3f4a30a6cc0dd016769b8f?pvs=4)[Blockhead](https://editor.p5js.org/nbdorazio/sketches/Rb20Gd2W7)
