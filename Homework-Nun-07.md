@@ -43,5 +43,5 @@
    - Ian 
    - Rachel [Blog](https://handy-raja-adf.notion.site/ITP-Blog-679ddc80347749f9b1b8456e18782946?pvs=4), [Sketch](https://editor.p5js.org/rachelshin.works/sketches)
    - Ray 
-   - Julia 
+   - Julia [Blog](https://www.notion.so/Week-1-4fd5e49f071d4347922fadbc4f9ffc13?pvs=4),[Sketch](https://editor.p5js.org/jmy-k/sketches/j5ErEObRR)
    - Yilin 
