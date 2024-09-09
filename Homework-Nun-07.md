@@ -31,7 +31,7 @@
    - Julia Xu - Is there a better way to rotate a shape? It would be easier for me to rotate the rectangle shape 4 times to create the p5.js logo.
    - Julia Xu - Are there any other ways to create a curved line by using the arc( ) function?
    - Ray - Is there a way of drawing a set of shapes by a single code? (for example: ten triangles connect with each other side by side)
-   - Ray - When I wrote colorMode as RGB, its color is so vivid that it didn’t match with the original one. So I altered into HSB mode to conduct the color saturation precisely… AM I DOING RIGHT HERE ?!?! HUGE QUESTION MARK.
+   - Rachel - When I wrote colorMode as RGB, its color is so vivid that it didn’t match with the original one. So I altered into HSB mode to conduct the color saturation precisely… AM I DOING RIGHT HERE ?!?! HUGE QUESTION MARK.
 
 
 
