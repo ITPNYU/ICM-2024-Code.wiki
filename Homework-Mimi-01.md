@@ -35,5 +35,5 @@
    * Amelia Yang -- [Week1](https://amelia-itp.cargo.site/icm-01-1), [My 2D ID photo](https://editor.p5js.org/Amelia_Yang/sketches/y8R1ESMCy)
    * Luna Park -- [WEEK1](https://www.notion.so/Week-1-5fafff23f3b2421fb597f498f3f4d470),[Usual Expression](https://editor.p5js.org/LUNAPARK1/sketches/_nN7nA_30)
    * Marven Ma -- [Title of Blog Post](Link to Blog Post), [:)](https://editor.p5js.org/MarvenMa/sketches/vcXLWf_l5)
-   * Ranjani R -- [Title of Blog Post] (Link to Blog Post), [Paint Party](https://editor.p5js.org/ranjanir/sketches/EGYAQRVRo)
+   * Ranjani R -- [Week-1] ([Link to Blog Post](https://www.notion.so/Week-1-91a58c95bc7f45eb983d3ed891268896?pvs=4)), [Paint Party](https://editor.p5js.org/ranjanir/sketches/EGYAQRVRo)
 
