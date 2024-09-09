@@ -25,8 +25,7 @@
    - Amelia Yang -- When recreating an image and inputting the RGB values for 'fill()', I have been entering random values first and then adjusting them one by one to get as close as possible to the desired color. I find this method quite inefficient. Is there a more efficient way to quickly extract the RGB values of a specific color? Would using Photoshop or other tools be the best approach?
    - Luna Park -- During the using of arc(), (using PI, HALF_PI and Quarter_PI,) at the reference, some examples are put + sign with two PI, and some are not. I am not sure when I have to put + sign during use of arc()
    - Marven Ma -- Is there a way to notate the coordinates on the graph or have some kind of referencing points so it could be easier to figure out the what I should put in the parameter for x and y, especially when the graph gets larger and I want to get into the very details in my graph?
-
-
+   - Audrey Oh: If you wanted to draw a square frame, I can think of many ways of doing this: You could 1) create an unfilled rectangle with a thick stroke, 2) create a rectangle and erase a smaller one from the inside, 3) create a rectangle and overlay on top another rectangle that has the same color as the background. 4) Four rectangles as each sides of the frame. What would be the most efficient way to complete this action? Is it how many lines of code? How do you calculate efficieny in coding?
 
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
