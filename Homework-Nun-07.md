@@ -36,7 +36,7 @@
    - Kyung Jin [Blog](https://www.notion.so/NAVIGATING-THE-SELF-THROUGH-COMPUTATION-b7124d76c2304b98aad8642870711fe2?pvs=4), [Sketch](https://editor.p5js.org/oddie/sketches/PxVnsVdzf)
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/09/07/icm-week-1-hw/), [Sketch](https://editor.p5js.org/alyssakalbus/sketches/IEkjlTKfK)
    - Julia [Blog](https://www.notion.so/ICM-adb55c297b2e475cbf21267229297119?pvs=4), [Sketch](https://editor.p5js.org/Jdx7635/sketches/euVgP7p9t)
-   - Henry [Blog], [Sketch](https://editor.p5js.org/HenriiiWeb/sketches/U26xRxEoh)
+   - Henry [Blog](https://www.notion.so/How-Computation-Applies-to-Me-974496c5f59d4706a0bb90e103928fd7?pvs=4), [Sketch](https://editor.p5js.org/HenriiiWeb/sketches/U26xRxEoh)
    - Sammy 
    - Sofia [Blog](https://www.notion.so/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [Sketch](https://editor.p5js.org/spss-ssps/sketches/sfzMIFp-U)
    - Ian 
