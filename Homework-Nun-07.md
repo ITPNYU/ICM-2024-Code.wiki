@@ -41,7 +41,7 @@
    - Sammy 
    - Sofia [Blog](https://www.notion.so/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [Sketch](https://editor.p5js.org/spss-ssps/sketches/sfzMIFp-U)
    - Ian 
-   - Rachel [Blog](https://www.notion.so/FALL-2024-2dca2c29cc8b4180b5d1b5e2c0845dcb?pvs=4), [Sketch](https://editor.p5js.org/rachelshin.works/sketches)
+   - Rachel [Blog](https://www.notion.so/ITP-Blog-679ddc80347749f9b1b8456e18782946?pvs=4), [Sketch](https://editor.p5js.org/rachelshin.works/sketches)
    - Ray 
    - Julia 
    - Yilin 
