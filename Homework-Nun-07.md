@@ -43,4 +43,4 @@
    - Rachel [Blog](https://handy-raja-adf.notion.site/ITP-Blog-679ddc80347749f9b1b8456e18782946?pvs=4), [Sketch](https://editor.p5js.org/rachelshin.works/sketches)
    - Ray [Blog](https://changeable-shock-cef.notion.site/Intro-to-Comp-Media-6a521da6bfa8427688e9fd594512d96e?pvs=4), [Sketch]( https://editor.p5js.org/RayRayRule/sketches/f-88NF4OR)
    - Julia [Blog](https://www.notion.so/Week-1-4fd5e49f071d4347922fadbc4f9ffc13?pvs=4),[Sketch](https://editor.p5js.org/jmy-k/sketches/j5ErEObRR)
-   - Yilin [Blog] (https://yilinprogress.cargo.site/intro-to-computational-media), [Sketch] (https://editor.p5js.org/yy4724/sketches)
+   - Yilin [[Blog](https://yilinprogress.cargo.site/intro-to-computational-media)][Sketch](https://editor.p5js.org/yy4724/sketches)
