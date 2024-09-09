@@ -27,7 +27,7 @@
 * ASK
    - Post 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Name (optional) - Question: Why is it that this is like this and that is like that?
-   - Alyssa - Is there a better way to center shapes that are not the ellipse and the rectange? I'm wondering why those are the only ones with CENTER modes.
+   - Alyssa - Is there a better way to center shapes that are not the ellipse and the rectangLe? I'm wondering why those are the only ones with CENTER modes.
 
 
 * ASSIGNMENT LINKS
