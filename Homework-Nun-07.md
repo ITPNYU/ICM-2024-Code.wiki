@@ -28,6 +28,11 @@
    - Post 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Name (optional) - Question: Why is it that this is like this and that is like that?
    - Alyssa - Is there a better way to center shapes that are not the ellipse and the rectangle? I'm wondering why those are the only ones with CENTER modes.
+   - Julia Xu - Is there a better way to rotate a shape? It would be easier for me to rotate the rectangle shape 4 times to create the p5.js logo.
+   - Julia Xu - Are there any other ways to create a curved line by using the arc( ) function?
+   - Ray - Is there a way of drawing a set of shapes by a single code? (for example: ten triangles connect with each other side by side)
+
+
 
 
 * ASSIGNMENT LINKS
