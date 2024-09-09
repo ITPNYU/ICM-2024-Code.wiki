@@ -34,7 +34,7 @@
    - Nun [Blog](https://www.google.com/), [Sketch](https://editor.p5js.org/)
    - Henry 
    - Billy [[Blog]](https://billybil30itpday.notion.site/How-Computation-Affects-Me-bff8be7662f6470a8d7c39c937ff7692?pvs=4), [[Sketch]](https://editor.p5js.org/billybil30/sketches)
-   - Kyung Jin [Blog] (https://editor.p5js.org/oddie/sketches/PxVnsVdzf), [Sketch]
+   - Kyung Jin [] (https://editor.p5js.org/oddie/sketches/PxVnsVdzf), [Sketch]
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/09/07/icm-week-1-hw/), [Sketch](https://editor.p5js.org/alyssakalbus/sketches/IEkjlTKfK)
    - Julia [Blog](https://www.notion.so/ICM-adb55c297b2e475cbf21267229297119?pvs=4), [Sketch](https://editor.p5js.org/Jdx7635/sketches/euVgP7p9t)
    - Henry 
