@@ -2,6 +2,56 @@
 |---------|
 | - [Syllabus first half](https://github.com/ITPNYU/ICM-2024-Code)<br>- [Syllabus second half](https://github.com/ITPNYU/ICM-2024-media)<br>- [Video lecture on Coding Train](https://thecodingtrain.com/tracks/code-programming-with-p5-js)<br>- [Class resources and assignments](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Nun-07)<br>- [p5.js Web Editor](https://editor.p5js.org/)<br>- [p5.js References](https://p5js.org/reference/)<br>- [Office hours (Nun)](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1xTExAA8o8yddvli9hl358F5XaPOsHZjkR7bapOd6bP4qEBGoCz2aCCSlHIV17WjPKcdaEC70q) |
 
+## Week 2
+### Resources from class:
+* [CLASS NOTES](https://icm-nun-f24.notion.site/Week-2-Notes-d9599ed280724cd3a34331b568fb933e?pvs=4)
+### Assignments:
+* DO: 
+   * Consider the following cliches / pearls of wisdom: [No man is an island.](https://allpoetry.com/No-man-is-an-island) [There is no such thing as a new idea.](https://www.goodreads.com/quotes/843880-there-is-no-such-thing-as-a-new-idea-it) [Everything is related to everything else.](https://gisgeography.com/tobler-first-law-of-geography/) [It’s all relative.](https://www.amnh.org/exhibitions/einstein/time/its-all-relative) The world is defined through relationships and those relationships shape our perspectives. Use variables to build in some relationships between two or more elements in your sketch and think about how the perception of what’s happening is different depending on which element's perspective you take on. Think about:
+      * What’s related to what?
+      * How are they related? 
+         * Is it a positive or negative relationship? [Example sketch.](https://editor.p5js.org/icm4.0/sketches/GmzxUn0VB)
+         * Is it an amplifying or diminishing relationship? [Example sketch.](https://editor.p5js.org/icm4.0/sketches/1nRJqSAqK)
+   * You should definitely take a mathematical approach to answering these questions but you can also take a figurative, metaphorical approach. 
+   * The elements common to all of your sketches are: position, dimensions, stroke thickness, color values. Can you relate one or more of these elements to:
+      * itself over time (so it changes over time)
+      * a different element in your sketch
+      * frameCount (which frame of animation is now)
+      * mouseX or mouseY or the combined (mouseX, mouseY) mouse position
+      * or something else!
+   * You can revisit your self-portrait to build relationships (link the eyeballs together!) or create something new.
+
+* WATCH, READ, RUN CODE:
+   * Watch Conditionals [3.1 - 3.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * Getting Started with p5: Chapter 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
+   * Go further with Transformations (Optional)
+      * [Video Tutorials 9.1-9.3](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md#tutorials-transformations)
+      * Getting Started with p5: Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
+
+* ASK
+   - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   - Sahal -- I had difficulty understanding easing—particularly the expression used to calculate it. Is there a simpler way of explaining it?
+   - Octavio -- Documentation for the keyTyped function recommended adding 'return false;' at the end of the function, why?
+   - Chienn -- this is outside of our current content, but will we get a chance to talk a little bit about FFT? 
+   - Josh Sun -- When I change variables within push() and pop(), the variables outside of that still get affected. Is there a way for me to reset the variables when they are out of the push & pop space so I don't have to create a bunch of them to use?
+   - Xinyu -- How can we upload photos from our computer to a web-based editor? I've tried using URL uploads, but it seems to fail every time.
+
+
+
+* ASSIGNMENT LINKS:
+   - Nun [Blog](https://www.google.com/), [Sketch](https://editor.p5js.org/)
+   - Billy
+   - Kyung Jin
+   - Alyssa
+   - Julia
+   - Henry
+   - Sammy
+   - Sofia
+   - Ian 
+   - Rachel
+   - Ray
+   - Julia
+   - Yilin
 
 
 ## Week 1
