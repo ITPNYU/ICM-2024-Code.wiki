@@ -43,7 +43,7 @@
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/09/07/icm-week-1-hw/), [Sketch](https://editor.p5js.org/alyssakalbus/sketches/IEkjlTKfK)
    - Julia [Blog](https://www.notion.so/ICM-adb55c297b2e475cbf21267229297119?pvs=4), [Sketch](https://editor.p5js.org/Jdx7635/sketches/euVgP7p9t)
    - Henry [Blog](https://www.notion.so/How-Computation-Applies-to-Me-974496c5f59d4706a0bb90e103928fd7?pvs=4), [Sketch](https://editor.p5js.org/HenriiiWeb/sketches/U26xRxEoh)
-   - Sammy [Blog](https://www.notion.so/Introduction-to-Computational-Media-ICM-f68a67becf114f73be350082346ec592)[Sketch](https://editor.p5js.org/so939/sketches/hYOWq_Smx)
+   - Sammy [Blog](https://www.notion.so/Introduction-to-Computational-Media-ICM-f68a67becf114f73be350082346ec592), [Sketch](https://editor.p5js.org/so939/sketches/hYOWq_Smx)
    - Sofia [Blog](https://www.notion.so/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [Sketch](https://editor.p5js.org/spss-ssps/sketches/sfzMIFp-U)
    - Ian 
    - Rachel [Blog](https://handy-raja-adf.notion.site/ITP-Blog-679ddc80347749f9b1b8456e18782946?pvs=4), [Sketch](https://editor.p5js.org/rachelshin.works/sketches)
