@@ -30,7 +30,10 @@
   - Ranjani Ramakrishnan: Similar to the RGB values, I had a question regarding (X,Y) coordinates. I have been eyeballing the values so far which takes quite a lot of time. I also found a line of code which displays the coordinates wherever you point your mouse which was pretty helpful. Wouldn't it be more efficient if p5 had some sort of a ruler to figure out the exact coordinates?
 
 
-* Homework Links:Please make sure your posts are publicly accessible by testing them in an [Incognito (Chrome)](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DDesktop) or [Private Browser (Safari)](https://support.apple.com/guide/safari/browse-privately-ibrw1069/mac#:~:text=In%20the%20Safari%20app%20on,Browse%20as%20you%20normally%20would).
+* Homework Links 
+
+### Please make sure your posts are publicly accessible by testing them in an [Incognito (Chrome)](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DDesktop) or [Private Browser (Safari)](https://support.apple.com/guide/safari/browse-privately-ibrw1069/mac#:~:text=In%20the%20Safari%20app%20on,Browse%20as%20you%20normally%20would).
+
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Amelia Yang -- [Week1](https://amelia-itp.cargo.site/icm-01-1), [My 2D ID photo](https://editor.p5js.org/Amelia_Yang/sketches/y8R1ESMCy)
    * Luna Park -- [WEEK1](https://www.notion.so/Week-1-5fafff23f3b2421fb597f498f3f4d470),[Usual Expression](https://editor.p5js.org/LUNAPARK1/sketches/_nN7nA_30)
