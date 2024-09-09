@@ -25,6 +25,7 @@
    - Sana -- For Worksheet 001, Question 2, how does "&& mouseX < x + 50" effect the if statement?
    - Amanda -- For Worksheet 001, Question 2, How I could have only keep white square shape while it's moving right direction without having the black rectangle produced?
    - Noah -- When working with the 'arc' function, in what way are the angles oriented for the last two mandatory attributes?
+   - Xueyu -- Is there a way to quickly see the coordinates of each point? For example, when the mouse points to a specific spot, the corresponding coordinates would appear.
 
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
