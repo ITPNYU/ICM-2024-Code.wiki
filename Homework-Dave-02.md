@@ -33,6 +33,7 @@
    - Sky Seo : IS the color RGB based or RGB'A' based?  --- solved. RGBA based, but all the scales are 0 - 255 including 'Alpha' value.
    - Tina Yu -- Question: Is there a more efficient way to determine your desired color and position for a shape requiring less guesswork?
    - Junqi : What is an efficient way to understand the xy coordinate, especially when creating arc and curves. It was very hard to make the curve I want.
+   - Junqi : When I have a lot of variation in stroke/fill/color, what is the best approach to achieve a clean code?
 
 ### Homework 1 - Due 11:59pm September 11
 
