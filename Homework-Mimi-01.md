@@ -29,6 +29,7 @@
   - Yafira Martinez: When it comes to color, RGB values are widely used. Is it more efficient than using Hex color codes? If so, why? (following up with Amelia's question, I also wish to know if there's an easier way to be more comfortable with using RGB values instead of adjusting them one by one)
   - Ranjani Ramakrishnan: Similar to the RGB values, I had a question regarding (X,Y) coordinates. I have been eyeballing the values so far which takes quite a lot of time. I also found a line of code which displays the coordinates wherever you point your mouse which was pretty helpful. Wouldn't it be more efficient if p5 had some sort of a ruler to figure out the exact coordinates?
    - Jinnie Shim -- Question: If x and y starts at a certain point why doesn’t it belong in the setup() but before that? Also, I did my version control on the web editor. How might I do that on gitHub?
+   - Chris Toh: How do we draw irregular shapes? For example, I had this idea to draw hair for my character, but I realized I get stuck thinking about how to do it. Also quite similar to previous question asked - I find myself guessing the coordinates to place different elements, is there an easier method to do this?
 
 ### Please make sure your posts are publicly accessible by testing them in an [Incognito (Chrome)](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DDesktop) or [Private Browser (Safari)](https://support.apple.com/guide/safari/browse-privately-ibrw1069/mac#:~:text=In%20the%20Safari%20app%20on,Browse%20as%20you%20normally%20would).
 
@@ -41,4 +42,5 @@
    * Jinnie Shim -- [ICM Essay 01](https://berry-forest-8c7.notion.site/ICM-Essay-01-59cc00f0222148db99dbff955ae76230?pvs=74), [Sketch Work Log](https://berry-forest-8c7.notion.site/ICM-Assignment-01-10d518d8aab94e0b88cf2c5cee0d2b2d?pvs=74), [Jinnie Shim Self Portrait](https://editor.p5js.org/jinnie75/sketches/Aic517m18) 
   * Yafira Martinez -- [Computation and the Artful Web](https://electrocuteitp.wordpress.com/2024/09/05/computation-and-the-artful-web/), [W1: self portrait](https://editor.p5js.org/electrocute/sketches/2BYicRbtA), [Self Portrait in p5.js](https://electrocuteitp.wordpress.com/2024/09/08/self-portrait-in-p5-js/)
   * Audrey Oh -- [Incomplete for a reason](https://skitter-brownie-1c8.notion.site/Week-1-Self-Portrait-Documentation-871fa8076bd34e5f9c674bafb65df744?pvs=4), [Reason explained](https://editor.p5js.org/AudreyDahyungOh/sketches/RJFedroNT)
+  * Chris Toh -- [ICM Week 1](https://cautious-pine-5c5.notion.site/ICM-Week-1-53a0b800dab34b0cbb3277da70c2a066?pvs=4), [Say Cheese](https://editor.p5js.org/Chris-ITP/sketches/KSCTDSEzz)
 
