@@ -26,8 +26,7 @@
    - Amanda -- For Worksheet 001, Question 2, How I could have only keep white square shape while it's moving right direction without having the black rectangle produced?
    - Noah -- When working with the 'arc' function, in what way are the angles oriented for the last two mandatory attributes?
    - Xueyu -- Is there a way to quickly see the coordinates of each point? For example, when the mouse points to a specific spot, the corresponding coordinates would appear.
-   - Queenie -- In Worksheet 1, Question 2, When trying to center the ellipse with ellipseMode(CENTER), why didn't the ellipse go to the center, even though there was no error code?
-
+   - Queenie --  When trying to rotate a rectangle, why does the rect() function not rotate as expected when combined with rotate()?
 
 
 ### Please make sure your posts are publicly accessible by testing them in an [Incognito (Chrome)](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DDesktop) or [Private Browser (Safari)](https://support.apple.com/guide/safari/browse-privately-ibrw1069/mac#:~:text=In%20the%20Safari%20app%20on,Browse%20as%20you%20normally%20would).
