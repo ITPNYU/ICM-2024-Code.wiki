@@ -146,3 +146,36 @@ and how you used the model.
 - WATCH (AFTER EXERCISES) • [Coding Train Videos
   2.1-2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   about variables, `random()`, and `map()` ~1hr
+
+## Week 2 • Sept 10 • Animation with Variables
+
+### In class
+
+- Share our homework
+- Logging values to the Console
+- Introduction to variables
+- `setup()` vs `draw()`
+- Animating shapes
+- Variable scope
+- p5 system variables
+
+### Examples
+
+- [Week 2 Syllabus Resources](https://github.com/ITPNYU/ICM-2024-Code/blob/master/weeks/02_animation.md)
+- [console.log with variables](https://editor.p5js.org/enickles/sketches/UQh2UiBt1)
+- [animated shape](https://editor.p5js.org/enickles/sketches/Xa1rQnj7R)
+- [variable scope](https://editor.p5js.org/enickles/sketches/vA7UHu9a8)
+- [style settings in `draw()`](https://editor.p5js.org/enickles/sketches/FPuVzWFjl)
+- [responsive rect](https://editor.p5js.org/enickles/sketches/AxZEdZ6Ga)
+- Other self portraits [Garbage Selfie by Jenny Odell](https://www.jennyodell.com/garbage.html) | [Data Selfie by Hang Do Thi Duc and Regina Flores](https://dataselfie.it/#/about) | [Stranger Visions by Heather Dewey-Hagborg](https://deweyhagborg.com/projects/stranger-visions) | [Weird Faces by Matthias Dörfelt](https://www.mokafolio.de/works/Weird-Faces) | [parametric expression by Mike Pelletier](https://mikepelletier.net/Parametric-Expression) | [Emoji Script by Travess Smalley](https://www.folia.app/works/2/) | [Más Que la Cara by Zach Lieberman](https://zachlieberman.medium.com/m%C3%A1s-que-la-cara-overview-48331a0202c0) | [Aspire Mirror by Joy Buolamwini](https://medium.com/mit-media-lab/incoding-in-the-beginning-4e2a5c51a45d)
+
+### Assignment due the night before our next class
+
+- WATCH (OPTIONAL) • [Coding Train Videos 16.1-16.2](https://www.youtube.com/watch?v=q8SHaDQdul0) about keywords let, var, and const ~20 min
+- PRACTICE • [Week 2 Worksheet](https://docs.google.com/document/d/1CilIMvx0t_vQRTNZPZD-ErpU0u9ig_9gl-i61ZFF5wE/edit)
+- CREATE • OPPOSITES
+  - Choose a pair of words with opposite meanings, such as “order” and “chaos,” “ascend” and “descend,” “empty” and “full.” Create one sketch to represent the pair of your choice.
+  - Consider illustrating the opposite meanings through composition of elements, selection of colors, or any time-based change or movement.
+  - Think about what you can do to make your audience sense or think of the two words without having to spell them out.
+  - Submit on [our homework form](https://forms.gle/6W29Go6EjeHbt8vC8).
+- WATCH • [Coding Train Videos 3.1-3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about conditional statements ~1hr
