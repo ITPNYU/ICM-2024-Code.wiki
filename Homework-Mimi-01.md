@@ -45,5 +45,5 @@
   * Audrey Oh -- [Incomplete for a reason](https://skitter-brownie-1c8.notion.site/Week-1-Self-Portrait-Documentation-871fa8076bd34e5f9c674bafb65df744?pvs=4), [Reason explained](https://editor.p5js.org/AudreyDahyungOh/sketches/RJFedroNT)
   * Chris Toh -- [ICM Week 1](https://cautious-pine-5c5.notion.site/ICM-Week-1-53a0b800dab34b0cbb3277da70c2a066?pvs=4), [Say Cheese](https://editor.p5js.org/Chris-ITP/sketches/KSCTDSEzz)
   * Will Xuan -- [WEEK1 ESSAY](https://060047.cargo.site/week1icm), [ME,WILL](https://editor.p5js.org/willxuan99/sketches/wfKFEGEzK), [WEEK1 WORKSHEET](https://editor.p5js.org/willxuan99/sketches/BkT_0g8Rp)
-
+Ping Lin -- [ICM 01](https://editor.p5js.org/cl7743/sketches/BX9DeSWrr4), [Sketch Work Log](https://editor.p5js.org/cl7743/sketches/ejX2rA24S), Self Portrait
 
