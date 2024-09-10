@@ -27,6 +27,7 @@
    - Noah -- When working with the 'arc' function, in what way are the angles oriented for the last two mandatory attributes?
    - Xueyu -- Is there a way to quickly see the coordinates of each point? For example, when the mouse points to a specific spot, the corresponding coordinates would appear.
    - Queenie --  When trying to rotate a rectangle, why does the rect() function not rotate as expected when combined with rotate()?
+   - Devan -- Is there a way to group multiple functions as a single unit and make changes to their collective placement/attributes/etc. instead of editing them one by one?
 
 
 ### Please make sure your posts are publicly accessible by testing them in an [Incognito (Chrome)](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DDesktop) or [Private Browser (Safari)](https://support.apple.com/guide/safari/browse-privately-ibrw1069/mac#:~:text=In%20the%20Safari%20app%20on,Browse%20as%20you%20normally%20would).
