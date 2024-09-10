@@ -38,3 +38,5 @@
     *Sana - [ICM - My North Star and Start of Process](https://saalimohamed17.wixsite.com/portfolio/post/icm-my-north-star-and-start-of-process), [Bubble Play](https://editor.p5js.org/saalimoo/sketches/tyE6NWBN3) -- Password to blog: ITP
 
      Noah -- [How coding applies to me/Self portrait](https://noahdorazio.notion.site/How-coding-applies-to-me-Self-portrait-2ea0b94f6b3f4a30a6cc0dd016769b8f?pvs=4)[Blockhead](https://editor.p5js.org/nbdorazio/sketches/Rb20Gd2W7)
+
+    * Queenie -- [I'm just a girl trying to code - why am I doing it? (https://www.notion.so/I-m-just-a-girl-trying-to-code-why-am-I-doing-it-6e63b4c08267430597043b6463ee7979?pvs=4), [why do i look so fake] (https://editor.p5js.org/qh-archives/sketches/gS04_zb3s)
