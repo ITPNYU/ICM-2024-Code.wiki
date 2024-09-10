@@ -174,6 +174,11 @@ and how you used the model.
   - Programming Design Systems [curve animations](https://programmingdesignsystems.com/shape/custom-shapes/index.html#custom-shapes-pANLh0l) (scroll down)
 - Rotating and drawing custom shapes (and using the `translate()` function)
   - [Coding Train Videos 9.1-9.3](https://www.youtube.com/watch?v=o9sgjuh-CBM) and [9.22](https://www.youtube.com/watch?v=76fiD5DvzeQ)
+  - Rotating shapes p5 example demo series
+     - [`translate()`](https://editor.p5js.org/enickles/sketches/iO6eLwHF5)
+     - [`translate()` + `rotate()`](https://editor.p5js.org/enickles/sketches/AG1qUgCeq)
+     - [`translate()` + `rotate()` + `push()` + `pop()`](https://editor.p5js.org/enickles/sketches/BXOH0Rr2F)
+     - [`translate()` + `rotate()` with multicolor squares](https://editor.p5js.org/enickles/sketches/nQ64Yb-kG)
 - Other self portraits [Garbage Selfie by Jenny Odell](https://www.jennyodell.com/garbage.html) | [Data Selfie by Hang Do Thi Duc and Regina Flores](https://dataselfie.it/#/about) | [Stranger Visions by Heather Dewey-Hagborg](https://deweyhagborg.com/projects/stranger-visions) | [Weird Faces by Matthias Dörfelt](https://www.mokafolio.de/works/Weird-Faces) | [parametric expression by Mike Pelletier](https://mikepelletier.net/Parametric-Expression) | [Emoji Script by Travess Smalley](https://www.folia.app/works/2/) | [Más Que la Cara by Zach Lieberman](https://zachlieberman.medium.com/m%C3%A1s-que-la-cara-overview-48331a0202c0) | [Aspire Mirror by Joy Buolamwini](https://medium.com/mit-media-lab/incoding-in-the-beginning-4e2a5c51a45d)
 
 ### Assignment due the night before our next class
