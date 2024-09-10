@@ -167,6 +167,13 @@ and how you used the model.
 - [variable scope](https://editor.p5js.org/enickles/sketches/vA7UHu9a8)
 - [style settings in `draw()`](https://editor.p5js.org/enickles/sketches/FPuVzWFjl)
 - [responsive rect](https://editor.p5js.org/enickles/sketches/AxZEdZ6Ga)
+- Drawing arcs and curves
+  - [p5 Learn: Arcs and Curves](https://archive.p5js.org/learn/curves.html)
+  - [How to Draw Arcs in p5.js](https://www.youtube.com/watch?v=IWLpIJMVRtg)
+  - Allison Parrish's [`quadraticVertex()`](https://editor.p5js.org/allison.parrish/sketches/HysPl9FT7) and [`bezier()`](https://editor.p5js.org/allison.parrish/sketches/H1QQ3Nt67) demos
+  - Programming Design Systems [curve animations](https://programmingdesignsystems.com/shape/custom-shapes/index.html#custom-shapes-pANLh0l) (scroll down)
+- Rotating and drawing custom shapes (and using the `translate()` function)
+  - [Coding Train Videos 9.1-9.3](https://www.youtube.com/watch?v=o9sgjuh-CBM) and [9.22](https://www.youtube.com/watch?v=76fiD5DvzeQ)
 - Other self portraits [Garbage Selfie by Jenny Odell](https://www.jennyodell.com/garbage.html) | [Data Selfie by Hang Do Thi Duc and Regina Flores](https://dataselfie.it/#/about) | [Stranger Visions by Heather Dewey-Hagborg](https://deweyhagborg.com/projects/stranger-visions) | [Weird Faces by Matthias Dörfelt](https://www.mokafolio.de/works/Weird-Faces) | [parametric expression by Mike Pelletier](https://mikepelletier.net/Parametric-Expression) | [Emoji Script by Travess Smalley](https://www.folia.app/works/2/) | [Más Que la Cara by Zach Lieberman](https://zachlieberman.medium.com/m%C3%A1s-que-la-cara-overview-48331a0202c0) | [Aspire Mirror by Joy Buolamwini](https://medium.com/mit-media-lab/incoding-in-the-beginning-4e2a5c51a45d)
 
 ### Assignment due the night before our next class
