@@ -40,4 +40,5 @@
    * Ranjani R -- [Week1](https://ranjanir.notion.site/Week-1-91a58c95bc7f45eb983d3ed891268896?pvs=4), [Paint Party](https://editor.p5js.org/ranjanir/sketches/EGYAQRVRo)
    * Jinnie Shim -- [ICM Essay 01](https://berry-forest-8c7.notion.site/ICM-Essay-01-59cc00f0222148db99dbff955ae76230?pvs=74), [Sketch Work Log](https://berry-forest-8c7.notion.site/ICM-Assignment-01-10d518d8aab94e0b88cf2c5cee0d2b2d?pvs=74), [Jinnie Shim Self Portrait](https://editor.p5js.org/jinnie75/sketches/Aic517m18) 
   * Yafira Martinez -- [Computation and the Artful Web](https://electrocuteitp.wordpress.com/2024/09/05/computation-and-the-artful-web/), [W1: self portrait](https://editor.p5js.org/electrocute/sketches/2BYicRbtA), [Self Portrait in p5.js](https://electrocuteitp.wordpress.com/2024/09/08/self-portrait-in-p5-js/)
+  * Audrey Oh -- [Incomplete for a reason](https://skitter-brownie-1c8.notion.site/Week-1-Self-Portrait-Documentation-871fa8076bd34e5f9c674bafb65df744?pvs=4), [Reason explained] (https://editor.p5js.org/AudreyDahyungOh/sketches/RJFedroNT)
 
