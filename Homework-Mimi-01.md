@@ -28,8 +28,7 @@
    - Audrey Oh: If you wanted to draw a square frame, I can think of many ways of doing this: You could 1) create an unfilled rectangle with a thick stroke, 2) create a rectangle and erase a smaller one from the inside, 3) create a rectangle and overlay on top another rectangle that has the same color as the background. 4) Four rectangles as each sides of the frame. What would be the most efficient way to complete this action? Is it how many lines of code? How do you calculate efficieny in coding?
   - Yafira Martinez: When it comes to color, RGB values are widely used. Is it more efficient than using Hex color codes? If so, why? (following up with Amelia's question, I also wish to know if there's an easier way to be more comfortable with using RGB values instead of adjusting them one by one)
   - Ranjani Ramakrishnan: Similar to the RGB values, I had a question regarding (X,Y) coordinates. I have been eyeballing the values so far which takes quite a lot of time. I also found a line of code which displays the coordinates wherever you point your mouse which was pretty helpful. Wouldn't it be more efficient if p5 had some sort of a ruler to figure out the exact coordinates?
-
-
+   - Jinnie Shim -- Question: If x and y starts at a certain point why doesn’t it belong in the setup() but before that? Also, I did my version control on the web editor. How might I do that on gitHub?
 
 ### Please make sure your posts are publicly accessible by testing them in an [Incognito (Chrome)](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DDesktop) or [Private Browser (Safari)](https://support.apple.com/guide/safari/browse-privately-ibrw1069/mac#:~:text=In%20the%20Safari%20app%20on,Browse%20as%20you%20normally%20would).
 
@@ -39,4 +38,5 @@
    * Luna Park -- [WEEK1](https://www.notion.so/Week-1-5fafff23f3b2421fb597f498f3f4d470),[Usual Expression](https://editor.p5js.org/LUNAPARK1/sketches/_nN7nA_30)
    * Marven Ma -- [Title of Blog Post](Link to Blog Post), [:)](https://editor.p5js.org/MarvenMa/sketches/vcXLWf_l5)
    * Ranjani R -- [Week1](https://www.notion.so/Week-1-91a58c95bc7f45eb983d3ed891268896?pvs=4), [Paint Party](https://editor.p5js.org/ranjanir/sketches/EGYAQRVRo)
+   * Jinnie Shim -- [ICM Essay 01](https://berry-forest-8c7.notion.site/ICM-Essay-01-59cc00f0222148db99dbff955ae76230?pvs=74), [Sketch Work Log](https://berry-forest-8c7.notion.site/ICM-Assignment-01-10d518d8aab94e0b88cf2c5cee0d2b2d?pvs=74), [Jinnie Shim Self Portrait](https://editor.p5js.org/jinnie75/sketches/Aic517m18) 
 
