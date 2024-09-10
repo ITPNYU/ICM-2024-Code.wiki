@@ -39,4 +39,4 @@
 
      Noah -- [How coding applies to me/Self portrait](https://noahdorazio.notion.site/How-coding-applies-to-me-Self-portrait-2ea0b94f6b3f4a30a6cc0dd016769b8f?pvs=4)[Blockhead](https://editor.p5js.org/nbdorazio/sketches/Rb20Gd2W7)
 
-    * Queenie -- [I'm just a girl trying to code](https://www.notion.so/I-m-just-a-girl-trying-to-code-why-am-I-doing-it-6e63b4c08267430597043b6463ee7979?pvs=4), [bowl cut version of me](https://editor.p5js.org/qh-archives/sketches/gS04_zb3s)
+    * Queenie -- [I'm just a girl trying to code](https://pushy-verse-b28.notion.site/I-m-just-a-girl-trying-to-code-why-am-I-doing-it-6e63b4c08267430597043b6463ee7979?pvs=4), [bowl cut version of me](https://editor.p5js.org/qh-archives/sketches/gS04_zb3s)
