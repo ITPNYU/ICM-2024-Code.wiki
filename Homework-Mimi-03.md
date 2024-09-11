@@ -55,6 +55,9 @@
      rect(x, y, 50, 50);
    }
    ```
+- Taigen -- how do I draw irregular arcs? For example, I've thought about drawing hair , but I don't know how to do it. I can only put circles and ellipses together.
+When using arc() (with PI, HALF_PI and Quarter_PI) is the + sign mandatory? Because I realized that some of the examples in the reference don't have the + sign.
+
 
 ### Please make sure your posts are publicly accessible by testing them in an [Incognito (Chrome)](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DDesktop) or [Private Browser (Safari)](https://support.apple.com/guide/safari/browse-privately-ibrw1069/mac#:~:text=In%20the%20Safari%20app%20on,Browse%20as%20you%20normally%20would).
 
@@ -72,3 +75,4 @@
   * Xueyu -- [WEEK 1](https://xueyuli.notion.site/WEEK-1-e7e89b705af94222be15cd60aeefcb37?pvs=4), [week1:portait](https://editor.p5js.org/Xueyu333/sketches/wwIiOQX57)
 
   * B -- [Computation and me](https://www.bethanylwu.com/nyu-itp/icm-week1), [B's Self Portrait](https://editor.p5js.org/wethanybu/sketches/ssifrCm2L)
+ * Taigen -- [The intersection of creativity and computation](https://slash-emu-5ca.notion.site/Week-1-a7f80be5adaa441eb3ddad980ef2a3cf), [Self Portrait](https://editor.p5js.org/Taigen2457/sketches/VgHUvSqYt)
