@@ -1,10 +1,8 @@
 # ICM Code 2024 Homework and Class Review - David Stein
 
-## Thursday, September 5
+## Week 1 - Thursday, September 5 (HW Due Sept 11, 11:59pm)
 
-[Dave's Class Notes](https://colonelpanix.notion.site/Week-1-6d3098746e5e4cbbb81eaf4db0c9dcd5?pvs=4)
-
-# Week 1
+* [Dave's Class Notes](https://colonelpanix.notion.site/Week-1-6d3098746e5e4cbbb81eaf4db0c9dcd5?pvs=4)
 * RESOURCES FROM CLASS:
    - [p5 Editor](https://editor.p5js.org/) 
    - [p5 Reference](https://p5js.org/reference/)
