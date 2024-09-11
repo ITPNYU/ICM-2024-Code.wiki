@@ -34,6 +34,8 @@
    - Tina Yu -- Question: Is there a more efficient way to determine your desired color and position for a shape requiring less guesswork?
    - Junqi : What is an efficient way to understand the xy coordinate, especially when creating arc and curves. It was very hard to make the curve I want.
    - Junqi : When I have a lot of variation in stroke/fill/color, what is the best approach to achieve a clean code?
+   - Laurel Fang: If I want to change the position of the hair clip altogether, is there a way to group all elements together and tilt the whole thing in one go?
+   - Laurel Fang: Can I change the brush properties, such as make it like a spray paint or has neon effect or a calligraphy pen?
 
 ### Homework 1 - Due 11:59pm September 11
 
@@ -41,7 +43,7 @@
 * Chen, Luna -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Choi, Jenn -- Intro to comp media(https://jennwchoiblog.cargo.site/intro-to-comp-media-1), Jenn's face(https://editor.p5js.org/wonjchoi313/sketches/6_I5DIsxB)
 * Culleton, Michael -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-* Fang, Laurel -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Fang, Laurel -- [ITP ICM Laurel's Blog](https://rose-sandalwood-9a8.notion.site/ITP-ICM-Laurel-s-Blog-35522ad86387485e948ec2d35a31167f?pvs=4), [Self-Portrait](https://editor.p5js.org/tf2103/sketches/-yanpJaIM)
 * Jia, Vivian -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Kotwal, Rajeshwari Ranjeet -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Lee, Olivia -- [ICM: Week 1](https://docblog-olee.glitch.me/icm/week1/), [Self-Sketch](https://editor.p5js.org/oliviaemlee/sketches/__-XlQIxw)
