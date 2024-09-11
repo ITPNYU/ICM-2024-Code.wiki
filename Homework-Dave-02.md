@@ -47,7 +47,7 @@
 * Jia, Vivian -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Kotwal, Rajeshwari Ranjeet -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Lee, Olivia -- [ICM: Week 1](https://docblog-olee.glitch.me/icm/week1/), [Self-Sketch](https://editor.p5js.org/oliviaemlee/sketches/__-XlQIxw)
-* Li, Yushin -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Li, Yushin -- [Intro to Comp Media Blog](https://yl8688.wordpress.com/comp-media/), [My panda skin](https://editor.p5js.org/Kuroihitsuji/sketches/6xkkTwC05, [a pixel version](https://editor.p5js.org/Kuroihitsuji/sketches/sRejdCj8t))
 * Lu, Siming -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Seo, Sky -- [weekly documentation & coding activities](https://sky-itp.cargo.site/fall-2024), [SKY - ICM 2024 -class 1_Portrait](https://editor.p5js.org/seosky0601/sketches/SY_tm4H5J)
 * Yu, Tina -- [ICM: week 1](https://tinayuitp.notion.site/week-1-2c2209b69b3e493c821b8bd5aba644d8?pvs=4), [TINA'S SELF PORTRAIT](https://editor.p5js.org/tinaaayu/sketches/a8GnN09ev)
