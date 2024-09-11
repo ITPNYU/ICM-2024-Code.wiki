@@ -36,6 +36,7 @@
    - Junqi : When I have a lot of variation in stroke/fill/color, what is the best approach to achieve a clean code?
    - Laurel Fang: If I want to change the position of the hair clip altogether, is there a way to group all elements together and tilt the whole thing in one go?
    - Laurel Fang: Can I change the brush properties, such as make it like a spray paint or has neon effect or a calligraphy pen?
+   - Yushin Li: How can I apply transformations like scaling or rotating to a group of shapes together more efficiently instead of doing each shape manually? 
 
 ### Homework 1 - Due 11:59pm September 11
 
