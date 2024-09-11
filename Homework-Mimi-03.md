@@ -45,4 +45,4 @@
 
   * Xueyu -- [WEEK 1](https://xueyuli.notion.site/WEEK-1-e7e89b705af94222be15cd60aeefcb37?pvs=4), [week1:portait](https://editor.p5js.org/Xueyu333/sketches/wwIiOQX57)
 
- * B -- [Computation and me](https://www.bethanylwu.com/nyu-itp/icm-week1), [B's Self Portrait](https://editor.p5js.org/wethanybu/sketches/ssifrCm2L) -- any other
+  * B -- [Computation and me](https://www.bethanylwu.com/nyu-itp/icm-week1), [B's Self Portrait](https://editor.p5js.org/wethanybu/sketches/ssifrCm2L) -- any other
