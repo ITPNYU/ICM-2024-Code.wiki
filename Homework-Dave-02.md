@@ -36,6 +36,7 @@
    - Laurel Fang: Can I change the brush properties, such as make it like a spray paint or has neon effect or a calligraphy pen?
    - Yushin Li: How can I apply transformations like scaling or rotating to a group of shapes together more efficiently instead of doing each shape manually? 
    - Olivia Lee: I find that centering objects can be pretty difficult, is there some sort of function that can help with that?
+   - Jenn Choi: I was struggling making my top hair with oval shape + rotating. Is there any easier way to rotate them?
 
 
 
