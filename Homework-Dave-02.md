@@ -74,7 +74,8 @@
     3. One element that is different every time you run the sketch.
 
   - You can choose to build off of your week 1 design, but I suggest starting fresh and working with one or two simple shapes in order to emphasize practicing with variables. See if you can eliminate all (or as much as you can) hard-coded* numbers from the sketch.
-  *A hard coded number is something like fill(150). Better practice is to save 150 in a variable, for example myGreyColour, then use fill(myGreyColour).*
+
+  * A hard coded number is something like fill(150). Better practice is to save 150 in a variable, for example myGreyColour, then use fill(myGreyColour).*
 
 
 
