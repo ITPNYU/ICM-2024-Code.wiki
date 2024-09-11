@@ -75,4 +75,5 @@ When using arc() (with PI, HALF_PI and Quarter_PI) is the + sign mandatory? Beca
   * Xueyu -- [WEEK 1](https://xueyuli.notion.site/WEEK-1-e7e89b705af94222be15cd60aeefcb37?pvs=4), [week1:portait](https://editor.p5js.org/Xueyu333/sketches/wwIiOQX57)
 
   * B -- [Computation and me](https://www.bethanylwu.com/nyu-itp/icm-week1), [B's Self Portrait](https://editor.p5js.org/wethanybu/sketches/ssifrCm2L)
- * Taigen -- [The intersection of creativity and computation](https://slash-emu-5ca.notion.site/Week-1-a7f80be5adaa441eb3ddad980ef2a3cf), [Self Portrait](https://editor.p5js.org/Taigen2457/sketches/VgHUvSqYt)
+ 
+  * Taigen -- [The intersection of creativity and computation](https://slash-emu-5ca.notion.site/Week-1-a7f80be5adaa441eb3ddad980ef2a3cf), [Self Portrait](https://editor.p5js.org/Taigen2457/sketches/VgHUvSqYt)
