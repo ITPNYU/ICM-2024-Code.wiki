@@ -28,7 +28,33 @@
    - Xueyu -- Is there a way to quickly see the coordinates of each point? For example, when the mouse points to a specific spot, the corresponding coordinates would appear.
    - Queenie --  When trying to rotate a rectangle, why does the rect() function not rotate as expected when combined with rotate()?
    - Devan -- When changing the location of an image drawn by multiple functions, is there a way to group the functions as a unit so that you can adjust the location of the unit instead of having to adjust the coordinate of each function individually (i.e. something like the "group" option in image editing software)?
+   - B -- in Worksheet 001, Question 2, I changed "x++" to "x = x - 1". Why is it that the square stops at x=0 when I do not interact with the square? Why does the square stop at varying x values when the mouse interacts with the square? Why does the square continue moving off the canvas only when I approach the square from the right?
+   ```js
+     // Code that describes the starting position of a shape that will move
+     let x = 50;
+     let y = 50;
 
+   function setup() {
+     // Code to create a 400x400 canvas
+    createCanvas(400, 400);
+   }
+   
+   function draw() {
+     // Code to draw a gray background
+     background(220);
+   
+     // Code that changes the position of the shape over time
+     x = x - 1;  // <-- OMG LOOK HERE
+  
+     // Code that describes mouse interaction
+     if(mouseX > x && mouseX < x + 50){
+     x = mouseX;
+     }
+
+     // Code to draw the shape
+     rect(x, y, 50, 50);
+   }
+   ```
 
 ### Please make sure your posts are publicly accessible by testing them in an [Incognito (Chrome)](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DDesktop) or [Private Browser (Safari)](https://support.apple.com/guide/safari/browse-privately-ibrw1069/mac#:~:text=In%20the%20Safari%20app%20on,Browse%20as%20you%20normally%20would).
 
