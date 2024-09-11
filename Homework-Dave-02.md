@@ -69,12 +69,12 @@
 
   - As an exercise try to include all of the following. Don’t worry if you have trouble including all three, just make sure to talk about your process in your forum post!
 
-    ..1. One element controlled by the mouse.
-    ..2. One element that changes over time, independently of the mouse.
-    ..3. One element that is different every time you run the sketch.
+    1. One element controlled by the mouse.
+    2. One element that changes over time, independently of the mouse.
+    3. One element that is different every time you run the sketch.
 
   - You can choose to build off of your week 1 design, but I suggest starting fresh and working with one or two simple shapes in order to emphasize practicing with variables. See if you can eliminate all (or as much as you can) hard-coded* numbers from the sketch.
-*A hard coded number is something like fill(150). Better practice is to save 150 in a variable, for example myGreyColour, then use fill(myGreyColour).*
+  *A hard coded number is something like fill(150). Better practice is to save 150 in a variable, for example myGreyColour, then use fill(myGreyColour).*
 
 
 
