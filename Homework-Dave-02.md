@@ -90,7 +90,7 @@
 * Bao, Han -- [Han's ICM blog](https://hushed-wednesday-c70.notion.site/Han-s-ICM-Blog-d98eca803c6e4b7b82fb4a229934ab1b?pvs=4), [Han's Self Portait](https://editor.p5js.org/HanBao/sketches/8BgPeLGxM)
 * Chen, Luna -- [Week 1 Self Portrait](https://lunachen-itp-nyu.notion.site/Week-1-Self-Portrait-793e66f9f14e4b71a04630cce53703c2), [Self Portrait Luna](https://editor.p5js.org/LunaChen/sketches/xP43MmBbk)
 * Choi, Jenn -- Intro to comp media(https://jennwchoiblog.cargo.site/intro-to-comp-media-1), Jenn's face(https://editor.p5js.org/wonjchoi313/sketches/6_I5DIsxB)
-* Culleton, Michael -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Culleton, Michael -- [Comp Media](https://miro.com/app/board/uXjVKikLceg=/?share_link_id=694627340263), [Self Portrait](https://editor.p5js.org/glaseagle/sketches/M675QrsIF)
 * Fang, Laurel -- [ITP ICM Laurel's Blog](https://rose-sandalwood-9a8.notion.site/ITP-ICM-Laurel-s-Blog-35522ad86387485e948ec2d35a31167f?pvs=4), [Self-Portrait](https://editor.p5js.org/tf2103/sketches/-yanpJaIM)
 * Jia, Vivian -- [ICM_week1_blog](https://www.notion.so/blog-41aba7c9ba47475d8e412984fd34339e?pvs=4),[ICM_week1_self_portrait](https://editor.p5js.org/Ayanoriri/sketches/GmFJBbKJJ)
 * Kotwal, Rajeshwari Ranjeet -- [Rajeshwari_Week 1 blog](https://www.notion.so/ICM-Week-1-9d90862cc5af4dd8b491f2870ab0fb8e?pvs=4), [rajeshwari_Week 1 Assignment 2](https://editor.p5js.org/RajKotwal/sketches/xgldzX1d9)
