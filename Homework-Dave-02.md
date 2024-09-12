@@ -96,7 +96,7 @@
 ### Homework 2 - Due 11:59pm September 18
 
   * Homework Links: (Enter your Blog Post URL)
-  David Stein -- [blog post](url to blog), [zoog]
+  * David Stein -- [blog post](url to blog), [zoog]
 
 
 
