@@ -32,6 +32,7 @@
 
 * ASK
    - Name (optional) -- Question
+   - Ian - Is there a way to group lines of code so they only affect a section of the code?
 
 
 * ASSIGNMENT LINKS:
@@ -79,8 +80,6 @@
    - Ray - Is there a way of drawing a set of shapes by a single code? (for example: ten triangles connect with each other side by side)
    - Rachel - When I wrote colorMode as RGB, its color is so vivid that it didn’t match with the original one. So I altered into HSB mode to conduct the color saturation precisely… AM I DOING RIGHT HERE ?!?! HUGE QUESTION MARK.
    - Sammy - How do I make an arc from two endpoints and not the center?
-   - Ian - Is there a way to group lines of code so they only affect a section of the code?
-
 
 
 
