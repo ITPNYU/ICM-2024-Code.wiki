@@ -45,7 +45,7 @@
 ### Homework 1 - Due 11:59pm September 11
 
 * Bao, Han -- [Han's ICM blog](https://hushed-wednesday-c70.notion.site/Han-s-ICM-Blog-d98eca803c6e4b7b82fb4a229934ab1b?pvs=4), [Han's Self Portait](https://editor.p5js.org/HanBao/sketches/8BgPeLGxM)
-* Chen, Luna -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Chen, Luna -- [Week 1 Self Portrait](https://lunachen-itp-nyu.notion.site/Week-1-Self-Portrait-793e66f9f14e4b71a04630cce53703c2), [Self Portrait Luna](https://editor.p5js.org/LunaChen/sketches/xP43MmBbk)
 * Choi, Jenn -- Intro to comp media(https://jennwchoiblog.cargo.site/intro-to-comp-media-1), Jenn's face(https://editor.p5js.org/wonjchoi313/sketches/6_I5DIsxB)
 * Culleton, Michael -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Fang, Laurel -- [ITP ICM Laurel's Blog](https://rose-sandalwood-9a8.notion.site/ITP-ICM-Laurel-s-Blog-35522ad86387485e948ec2d35a31167f?pvs=4), [Self-Portrait](https://editor.p5js.org/tf2103/sketches/-yanpJaIM)
