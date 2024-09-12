@@ -50,7 +50,7 @@
 * Culleton, Michael -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Fang, Laurel -- [ITP ICM Laurel's Blog](https://rose-sandalwood-9a8.notion.site/ITP-ICM-Laurel-s-Blog-35522ad86387485e948ec2d35a31167f?pvs=4), [Self-Portrait](https://editor.p5js.org/tf2103/sketches/-yanpJaIM)
 * Jia, Vivian -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
-* Kotwal, Rajeshwari Ranjeet -- [Rajeshwari_Week 1 blog](https://www.notion.so/ICM-Week-1-9d90862cc5af4dd8b491f2870ab0fb8e?showMoveTo=true&saveParent=true), [rajeshwari_Week 1 Assignment 2](https://editor.p5js.org/RajKotwal/sketches/xgldzX1d9)
+* Kotwal, Rajeshwari Ranjeet -- [Rajeshwari_Week 1 blog](https://www.notion.so/ICM-Week-1-9d90862cc5af4dd8b491f2870ab0fb8e?pvs=4), [rajeshwari_Week 1 Assignment 2](https://editor.p5js.org/RajKotwal/sketches/xgldzX1d9)
 * Lee, Olivia -- [ICM: Week 1](https://docblog-olee.glitch.me/icm/week1/), [Self-Sketch](https://editor.p5js.org/oliviaemlee/sketches/__-XlQIxw)
 * Li, Yushin -- [Intro to Comp Media Blog](https://yl8688.wordpress.com/comp-media/), [My panda skin](https://editor.p5js.org/Kuroihitsuji/sketches/6xkkTwC05 / [a pixel version](https://editor.p5js.org/Kuroihitsuji/sketches/sRejdCj8t))
 * Lu, Siming -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
