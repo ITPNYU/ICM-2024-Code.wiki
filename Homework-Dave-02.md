@@ -4,7 +4,7 @@
 
 ## Week 2 - Thursday, September 12 (HW Due Sept 18, 11:59pm)
 
-* [Dave's Week 2 Class Notes - coming soon]()
+* [Dave's Week 2 Class Notes](https://colonelpanix.notion.site/ICM-Fall-2024-Week-2-b90c51bdb6fc465ca9f9973ffbb76e64?pvs=4)
 * [ICM Code Syllabus Week 2 - Animation & Variables](https://github.com/ITPNYU/ICM-2024-Code/blob/master/weeks/02_animation.md)
 * RESOURCES FROM CLASS:
    - [Coolors.co Palette Generator](https://coolors.co/) 
