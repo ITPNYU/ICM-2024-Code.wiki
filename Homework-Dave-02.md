@@ -84,17 +84,16 @@
 
 * WATCH, READ, RUN CODE:
 
-- Watch Conditionals [3.1 - 3.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr
-- Getting Started with p5: Chapter 5 (Response). | [Chapter 5 Code](https://github.com/lmccart/gswp5.js-code)
-- Learn about Transformations (Optional)
-[Transformations Video Tutorials](https://thecodingtrain.com/tracks/transformations-in-p5)
-Getting Started with p5: Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
+  * Watch Conditionals [3.1 - 3.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr
+  * Getting Started with p5: Chapter 5 (Response). | [Chapter 5 Code](https://github.com/lmccart/gswp5.js-code)
+  * Learn about Transformations (Optional) [Transformations Video Tutorials](https://thecodingtrain.com/tracks/transformations-in-p5)
+  * Getting Started with p5: Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
 
 * ASK
 
-Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
+  * Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
 
-Homework Links: (Enter your Blog Post URL)
+*  Homework Links: (Enter your Blog Post URL)
 David Stein -- [blog post](url to blog), [zoog]
 
 
