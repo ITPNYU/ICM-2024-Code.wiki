@@ -200,6 +200,7 @@ Grouping variables into object literals and passing to functions as parameter va
   - Submit your assignment on [our homework form](https://forms.gle/hKcFygpJhZ2boUR5A).
   <!-- - Copy your sketch link, blog entry link and questions to this document:
     - [Wk02 Links and Questions](https://docs.google.com/document/d/1cgBm0nl9t3MdfX_tsj7FLlZqe6OGPnS4DZ51akJcX_8/edit) -->
+  - [Example-Questions](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
 
 - WATCH, READ, RUN CODE:
 
