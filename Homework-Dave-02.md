@@ -70,17 +70,15 @@
 * TEST YOURSELF: [Worksheet](https://docs.google.com/document/d/1ZMEba0qIwdilsQPKyuBTicQNUDLlH9KN/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true) Post a url to your answers on the Google Doc.
 
 * DO:
-- Create an animated sketch! 
+  * Create an animated sketch! 
 
-  - As an exercise include all of the following. 
+    * As an exercise include all of the following. 
 
-    1. One element controlled by the mouse.
-    2. One element that changes over time, independently of the mouse.
-    3. One element that is different every time you run the sketch.
+      1. One element controlled by the mouse.
+      2. One element that changes over time, independently of the mouse.
+      3. One element that is different every time you run the sketch.
 
-  - You can choose to build off of your week 1 design, but I suggest starting fresh and working with one or two simple shapes in order to emphasize practicing with variables. See if you can eliminate all (or as much as you can) hard-coded* numbers from the sketch.
-
-  * A hard coded number is something like fill(150). Better practice is to save 150 in a variable, for example myGreyColour, then use fill(myGreyColour).
+    * See if you can eliminate all (or as much as you can) hard-coded* numbers from the sketch. *A hard coded number is something like fill(150). Better practice is to save 150 in a variable, for example myGreyColour, then use fill(myGreyColour)*
 
 * WATCH, READ, RUN CODE:
 
