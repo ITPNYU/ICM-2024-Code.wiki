@@ -67,10 +67,12 @@
 * RESOURCES FROM CLASS:
    - [Coolors.co Palette Generator](https://coolors.co/) 
 
+* TEST YOURSELF: [Worksheet](https://docs.google.com/document/d/1ZMEba0qIwdilsQPKyuBTicQNUDLlH9KN/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true) Post a url to your answers on the Google Doc.
+
 * DO:
 - Create an animated sketch! 
 
-  - As an exercise try to include all of the following. Don’t worry if you have trouble including all three, just make sure to talk about your process in your forum post!
+  - As an exercise include all of the following. 
 
     1. One element controlled by the mouse.
     2. One element that changes over time, independently of the mouse.
