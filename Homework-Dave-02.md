@@ -1,5 +1,6 @@
 # ICM Code 2024 Homework and Class Review - David Stein
 
+***
 
 ## Week 2 - Thursday, September 12 (HW Due Sept 18, 11:59pm)
 
@@ -37,7 +38,7 @@
   * David Stein -- [blog post](url to blog), [zoog]
 
 
-
+***
 
 
 
@@ -100,52 +101,6 @@
 * Zhang, Junqi -- [How computation applies to my interests](https://fuzzy-mask-71e.notion.site/How-computation-applies-to-my-interests-3a19ed5e9695422a8a54e9ca755f8ac6?pvs=4), [W1 Self Portrait](https://editor.p5js.org/Junqi.Z/full/q-LNgTTTQ)
 * Zhang, Yao -- (What's the point of P5? Why do we draw in code instead of by hand?), [self portrait](https://editor.p5js.org/yaoooo11/sketches/Ay0G9kCbQ)
 
-***
-
-## Week 2 - Thursday, September 12 (HW Due Sept 18, 11:59pm)
-
-* [Dave's Week 2 Class Notes - coming soon]()
-* RESOURCES FROM CLASS:
-   - [Coolors.co Palette Generator](https://coolors.co/) 
-
-* TEST YOURSELF: [Worksheet](https://docs.google.com/document/d/1ZMEba0qIwdilsQPKyuBTicQNUDLlH9KN/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true) Post a url to your answers on the Google Doc.
-
-* DO:
-  * Create an animated sketch! 
-
-    * As an exercise include all of the following. 
-
-      1. One element controlled by the mouse.
-      2. One element that changes over time, independently of the mouse.
-      3. One element that is different every time you run the sketch.
-
-    * See if you can eliminate all (or as much as you can) hard-coded* numbers from the sketch. *A hard coded number is something like fill(150). Better practice is to save 150 in a variable, for example myGreyColour, then use fill(myGreyColour)*
-
-* WATCH, READ, RUN CODE:
-
-  * Watch Conditionals [3.1 - 3.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr
-  * Getting Started with p5: Chapter 5 (Response). | [Chapter 5 Code](https://github.com/lmccart/gswp5.js-code)
-  * Learn about Transformations (Optional) [Transformations Video Tutorials](https://thecodingtrain.com/tracks/transformations-in-p5)
-  * Getting Started with p5: Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
-
-* ASK
-
-  * Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
-
-### Homework 2 - Due 11:59pm September 18
-
-  * Homework Links: (Enter your Blog Post URL)
-  * David Stein -- [blog post](url to blog), [zoog]
-
-
-
-
-
-
-
-## Thursday, September 12
-
-### Homework 2 - Due 11:59pm September 18
 ***
 
 ## Thursday, September 19
