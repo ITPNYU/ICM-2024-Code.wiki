@@ -3,9 +3,12 @@ ICM Section 05 • Thursdays 12:10PM - 2:40PM EST in Room 407
 - [Week 1 • Sept 5 • Introduction and Drawing in p5.js](#week-1--sept-5--introduction-and-drawing-in-p5js)
 - [Week 2 • Sept 12 • Animation with Variables](#week-2--sept-12--animation-with-variables)
 
-## Contacting John Henry
+## Support Contacting John Henry
 
-- [Office Hours](https://calendar.app.google/jKKcXZgNYMk7F2mY8)
+- [My Office Hours](https://calendar.app.google/jKKcXZgNYMk7F2mY8)
+- [Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule)
+- [The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)
+- [How to ask code-related questions (examples)](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
 
 ## Homework Form
 
