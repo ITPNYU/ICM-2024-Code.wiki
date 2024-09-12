@@ -39,6 +39,7 @@
    - Jenn Choi: I was struggling making my top hair with oval shape + rotating. Is there any easier way to rotate them?
    - Rajeshwari Kotwal : How do I make waves in p5? I tried doing that to my portrait for hair but could not achieve it
    - Rajeshwari Kotwal : How do I select multiple objects and rotate them together?
+   - Vivian Jia: How does mirroring work with the arc() function?
    
 
 ### Homework 1 - Due 11:59pm September 11
