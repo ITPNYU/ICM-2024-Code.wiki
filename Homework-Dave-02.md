@@ -56,6 +56,7 @@
 * Seo, Sky -- [weekly documentation & coding activities](https://sky-itp.cargo.site/fall-2024), [SKY - ICM 2024 -class 1_Portrait](https://editor.p5js.org/seosky0601/sketches/SY_tm4H5J)
 * Yu, Tina -- [ICM: week 1](https://tinayuitp.notion.site/week-1-2c2209b69b3e493c821b8bd5aba644d8?pvs=4), [TINA'S SELF PORTRAIT](https://editor.p5js.org/tinaaayu/sketches/a8GnN09ev)
 * Zhang, Junqi -- [How computation applies to my interests](https://fuzzy-mask-71e.notion.site/How-computation-applies-to-my-interests-3a19ed5e9695422a8a54e9ca755f8ac6?pvs=4), [W1 Self Portrait](https://editor.p5js.org/Junqi.Z/full/q-LNgTTTQ)
+* Jia, Vivian -- [ICM_week1_blog](),[ICM_week1_self_portrait](https://editor.p5js.org/Ayanoriri/sketches/GmFJBbKJJ)
 * Zhang, Yao -- (What's the point of P5? Why do we draw in code instead of by hand?), [self portrait](https://editor.p5js.org/yaoooo11/sketches/Ay0G9kCbQ)
 
 ***
