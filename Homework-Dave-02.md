@@ -44,7 +44,7 @@
 
 ### Homework 1 - Due 11:59pm September 11
 
-* Bao, Chen -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Bao, Han -- [Han's ICM blog](https://hushed-wednesday-c70.notion.site/Han-s-ICM-Blog-d98eca803c6e4b7b82fb4a229934ab1b?pvs=4), [Han's Self Portait](https://editor.p5js.org/HanBao/sketches/8BgPeLGxM)
 * Chen, Luna -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 * Choi, Jenn -- Intro to comp media(https://jennwchoiblog.cargo.site/intro-to-comp-media-1), Jenn's face(https://editor.p5js.org/wonjchoi313/sketches/6_I5DIsxB)
 * Culleton, Michael -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
@@ -53,7 +53,7 @@
 * Kotwal, Rajeshwari Ranjeet -- [Rajeshwari_Week 1 blog](https://www.notion.so/ICM-Week-1-9d90862cc5af4dd8b491f2870ab0fb8e?pvs=4), [rajeshwari_Week 1 Assignment 2](https://editor.p5js.org/RajKotwal/sketches/xgldzX1d9)
 * Lee, Olivia -- [ICM: Week 1](https://docblog-olee.glitch.me/icm/week1/), [Self-Sketch](https://editor.p5js.org/oliviaemlee/sketches/__-XlQIxw)
 * Li, Yushin -- [Intro to Comp Media Blog](https://yl8688.wordpress.com/comp-media/), [My panda skin](https://editor.p5js.org/Kuroihitsuji/sketches/6xkkTwC05 / [a pixel version](https://editor.p5js.org/Kuroihitsuji/sketches/sRejdCj8t))
-* Lu, Siming -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
+* Lu, Siming -- [Intro to Computing Media](https://editor.p5js.org/HanBao/sketches/8BgPeLGxM), [ICM-Siming-1](https://editor.p5js.org/Siming2024/sketches/dMK48ZopQ)
 * Seo, Sky -- [weekly documentation & coding activities](https://sky-itp.cargo.site/fall-2024), [SKY - ICM 2024 -class 1_Portrait](https://editor.p5js.org/seosky0601/sketches/SY_tm4H5J)
 * Yu, Tina -- [ICM: week 1](https://tinayuitp.notion.site/week-1-2c2209b69b3e493c821b8bd5aba644d8?pvs=4), [TINA'S SELF PORTRAIT](https://editor.p5js.org/tinaaayu/sketches/a8GnN09ev)
 * Zhang, Junqi -- [How computation applies to my interests](https://fuzzy-mask-71e.notion.site/How-computation-applies-to-my-interests-3a19ed5e9695422a8a54e9ca755f8ac6?pvs=4), [W1 Self Portrait](https://editor.p5js.org/Junqi.Z/full/q-LNgTTTQ)
