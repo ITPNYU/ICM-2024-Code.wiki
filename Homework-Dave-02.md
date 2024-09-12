@@ -6,6 +6,7 @@
 
 * [Dave's Week 2 Class Notes](https://colonelpanix.notion.site/ICM-Fall-2024-Week-2-b90c51bdb6fc465ca9f9973ffbb76e64?pvs=4)
 * [ICM Code Syllabus Week 2 - Animation & Variables](https://github.com/ITPNYU/ICM-2024-Code/blob/master/weeks/02_animation.md)
+* [Sketches from Class](https://editor.p5js.org/des8963/collections/Mt85MBH83)
 * RESOURCES FROM CLASS:
    - [Coolors.co Palette Generator](https://coolors.co/) 
 
