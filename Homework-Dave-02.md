@@ -25,7 +25,6 @@
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
-- Siming: Is there any way to find the values corresponding to the positions more easily?
    - Sky Seo : How can I group the individual shapes to change the position of them together without changing all the shapes' position 
                separately?
    - Sky Seo : Can I use Hex Code in p5.JS? I don't see the option for hex code in 'colorMode()'.
@@ -40,6 +39,7 @@
    - Jenn Choi: I was struggling making my top hair with oval shape + rotating. Is there any easier way to rotate them?
    - Rajeshwari Kotwal : How do I make waves in p5? I tried doing that to my portrait for hair but could not achieve it
    - Rajeshwari Kotwal : How do I select multiple objects and rotate them together?
+   - Siming: Is there any way to find the values corresponding to the positions more easily?
 
 ### Homework 1 - Due 11:59pm September 11
 
