@@ -58,6 +58,7 @@
   - Taigen -- how do I draw irregular arcs? For example, I've thought about drawing hair , but I don't know how to do it. I can only put circles and ellipses together.
 When using arc() (with PI, HALF_PI and Quarter_PI) is the + sign mandatory? Because I realized that some of the examples in the reference don't have the + sign.
   - Mark -- Is it possible to use hex codes for color? When I add the hex code, p5 recognizes it by adding the corresponding colored box next to it but it still shows a syntax error.
+  - Fatma -- I can't remember how to //comment out a bunch of line at once. I also don't know why in W1, Q2 why whatever value I put in for y, the box does not move as suggested in the rest of the code.
 
 
 ### Please make sure your posts are publicly accessible by testing them in an [Incognito (Chrome)](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DDesktop) or [Private Browser (Safari)](https://support.apple.com/guide/safari/browse-privately-ibrw1069/mac#:~:text=In%20the%20Safari%20app%20on,Browse%20as%20you%20normally%20would).
