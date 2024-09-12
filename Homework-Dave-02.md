@@ -20,7 +20,7 @@
    - Follow the **TO THE LESSON** Link:
       - Watch *before* HW: [Videos 1.1 - 1.6](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/1-intro/1-intro)(~1h 15m)
       - Watch *after* HW: [Videos 2.1 - 2.3](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/1-mouseX-mouseY)(~30m) 
-   - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
+   - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728)
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
@@ -80,16 +80,17 @@
 
   - You can choose to build off of your week 1 design, but I suggest starting fresh and working with one or two simple shapes in order to emphasize practicing with variables. See if you can eliminate all (or as much as you can) hard-coded* numbers from the sketch.
 
-  * A hard coded number is something like fill(150). Better practice is to save 150 in a variable, for example myGreyColour, then use fill(myGreyColour).*
+  * A hard coded number is something like fill(150). Better practice is to save 150 in a variable, for example myGreyColour, then use fill(myGreyColour).
 
-WATCH, READ, RUN CODE:
+* WATCH, READ, RUN CODE:
 
 - Watch Conditionals [3.1 - 3.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr
 - Getting Started with p5: Chapter 5 (Response). | [Chapter 5 Code](https://github.com/lmccart/gswp5.js-code)
 - Learn about Transformations (Optional)
 [Transformations Video Tutorials](https://thecodingtrain.com/tracks/transformations-in-p5)
 Getting Started with p5: Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
-ASK
+
+* ASK
 
 Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
 
