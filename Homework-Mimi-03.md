@@ -30,7 +30,7 @@
    - Devan -- When changing the location of an image drawn by multiple functions, is there a way to group the functions as a unit so that you can adjust the location of the unit instead of having to adjust the coordinate of each function individually (i.e. something like the "group" option in image editing software)?
    - Devan again -- In the code below, the circle completely disappears from view if I move my mouse off the canvas to Y>300, but stays stuck at Y=0 if I move my mouse off the canvas to Y<0. I think I understand why, but is there a way to move the circle into what would currently be "negative Y"?
    ```js
-   let circleX = -2;
+   let circleX = 100;
 
    function setup() {
      createCanvas(400, 300);
