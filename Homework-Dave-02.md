@@ -39,9 +39,7 @@
    - Jenn Choi: I was struggling making my top hair with oval shape + rotating. Is there any easier way to rotate them?
    - Rajeshwari Kotwal : How do I make waves in p5? I tried doing that to my portrait for hair but could not achieve it
    - Rajeshwari Kotwal : How do I select multiple objects and rotate them together?
- - Siming Lu: Is there any way to find the values corresponding to the positions more easily? (same question as Tina's)
-
-
+- Siming: Is there any way to find the values corresponding to the positions more easily?
 
 ### Homework 1 - Due 11:59pm September 11
 
