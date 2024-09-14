@@ -31,8 +31,9 @@
   * Getting Started with p5: Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
 
 * ASK
-
+ 
   * Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
+  * Tina Yu - Is there a way to control frame rates for individual components within one project?
 
 ### Homework 2 - Due 11:59pm September 18
 
