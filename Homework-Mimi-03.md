@@ -31,6 +31,9 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
+-For my portrait, I created an eye-tracking animation using conditionals with mouseX and mouseY. I thought I created four conditions: left, right, up, and down. However, I sometimes trigger this type of pupil configuration based on my x-axis and I'm not sure why:
+![image](https://github.com/user-attachments/assets/6befe366-d6d4-43e6-b0e3-6ae3434483f3)
+
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
