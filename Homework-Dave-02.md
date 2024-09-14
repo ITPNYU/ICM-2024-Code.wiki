@@ -39,7 +39,7 @@
 
   * Homework Links: (Enter your Blog Post URL)
   * David Stein -- [blog post](url to blog), [zoog]
-
+  * Tina Yu -- [WEEK 2](https://tinayuitp.notion.site/week-2-009b061cc8e647288ee3dd13d24ab06b?pvs=4)
 
 ***
 
