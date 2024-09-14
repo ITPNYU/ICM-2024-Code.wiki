@@ -32,7 +32,9 @@
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
 
--For my portrait, I created an eye-tracking animation (lines 68 to 98) using conditionals with mouseX and mouseY. I thought I created four conditions: left, right, up, and down. However, based on my x-axist movement when around 300, I sometimes trigger an alternate type of pupil configuration that appears to be a mixture of my variables across conditions and I'm not sure why. 
+-Sana: For my portrait, I created an eye-tracking animation (lines 68 to 98) using conditionals with mouseX and mouseY. I thought I created four conditions: left, right, up, and down. However, based on my x-axis movement when around 300, I sometimes trigger an alternate type of pupil configuration that appears to be a mixture of my variables across conditions and I'm not sure why. 
+-Sana: Can you assign a variable to a shape? i.e. x = ellipse(30,30,50,50)?
+-Sana: I'd like to go over the mousePressed function in class. For some reason, I cannot trigger that action (as evidenced through a print function that is supposed to print when the function is run) though I believe I'm mechanically clicking.
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
