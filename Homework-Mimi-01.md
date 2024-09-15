@@ -35,6 +35,8 @@
 #### Homework Links
    * Amelia Yang -- [Week02](https://amelia-itp.cargo.site/icm-02), [portrait develop](https://editor.p5js.org/Amelia_Yang/sketches/_6-L21iIm)
    * Marven Ma --  [I'm watching you](https://editor.p5js.org/MarvenMa/sketches/xVTQTtWXK)
+   * Jinnie Shim --  [My Hair Only Varies in Length, Yes It Does](https://editor.p5js.org/jinnie75/sketches/wbg8eWyDv), [Blog](https://berry-forest-8c7.notion.site/ICM-Assignment-02-100e8d2bab5d80b38d2dc6b91e5ff917?pvs=4)
+
 ***
 
 # Week 1
