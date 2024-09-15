@@ -40,7 +40,7 @@
   * Homework Links: (Enter your Blog Post URL)
   * David Stein -- [blog post](url to blog), [zoog]
   * Tina Yu -- [WEEK 2](https://tinayuitp.notion.site/week-2-009b061cc8e647288ee3dd13d24ab06b?pvs=4)
-  * Junqi Zhang -- [Rainbow Stripes](https://editor.p5js.org/JaceyLynn/sketches/m-d5FE_ho),[Cool Iteration: Rainbow Weave](https://editor.p5js.org/JaceyLynn/sketches/0WBTVDGM4),
+  * Junqi Zhang -- [Rainbow Stripes](https://editor.p5js.org/JaceyLynn/sketches/m-d5FE_ho),[ & Iteration Version: Rainbow Weave](https://editor.p5js.org/JaceyLynn/sketches/0WBTVDGM4),
 
 ***
 
