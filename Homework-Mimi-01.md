@@ -76,7 +76,7 @@
 
 * Homework Links 
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
-   * Amelia Yang -- [Week1](https://amelia-itp.cargo.site/icm-01-1), [My 2D ID photo](https://editor.p5js.org/Amelia_Yang/sketches/y8R1ESMCy)
+   * Amelia Yang -- [Week01](https://amelia-itp.cargo.site/icm-01-1), [My 2D ID photo](https://editor.p5js.org/Amelia_Yang/sketches/y8R1ESMCy)
    * Luna Park -- [WEEK1](https://www.notion.so/Week-1-5fafff23f3b2421fb597f498f3f4d470),[Usual Expression](https://editor.p5js.org/LUNAPARK1/sketches/_nN7nA_30)
    * Marven Ma -- [BP1](https://www.notion.so/Week-1-d0e2bce7babb493787ed4d0e8f74fb85?pvs=4), [:)](https://editor.p5js.org/MarvenMa/sketches/vcXLWf_l5)
    * Ranjani R -- [Week1](https://ranjanir.notion.site/Week-1-91a58c95bc7f45eb983d3ed891268896?pvs=4), [Paint Party](https://editor.p5js.org/ranjanir/sketches/EGYAQRVRo)
