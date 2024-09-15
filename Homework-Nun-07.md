@@ -36,7 +36,7 @@
 
 
 * ASSIGNMENT LINKS:
-   - Nun [Blog](https://www.google.com/), [Sketch](https://editor.p5js.org/)
+   - Nun [Blog](https://www.google.com/), [Title of Sketch](https://editor.p5js.org/)
    - Billy
    - Kyung Jin
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/09/14/icm-week-2/), [Sketch](https://editor.p5js.org/alyssakalbus/sketches/yb8rpB7A8)
