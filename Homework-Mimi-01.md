@@ -33,7 +33,7 @@
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
 
 #### Homework Links
-   * Boaty McBoatface -- [blog post](url to blog), [zoog]
+   * Amelia Yang -- [Week02](https://amelia-itp.cargo.site/icm-02), [portrait develop](https://editor.p5js.org/Amelia_Yang/sketches/_6-L21iIm)
 
 ***
 
