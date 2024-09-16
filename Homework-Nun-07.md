@@ -46,7 +46,7 @@
    - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [Sketch](https://editor.p5js.org/spss-ssps/sketches/NEM-gRk1H)
    - Ian 
    - Rachel
-   - Ray
+   - Ray [Blog](https://editor.p5js.org/RayRayRule/sketches/Dm_-iu6iJ), [Title of Sketch](https://changeable-shock-cef.notion.site/Intro-to-Comp-Media-6a521da6bfa8427688e9fd594512d96e?pvs=4)
    - Julia
    - Yilin
 
