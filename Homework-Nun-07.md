@@ -40,7 +40,7 @@
    - Billy Blog | [Sketch](https://editor.p5js.org/billybil30/sketches) 
    - Kyung Jin
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/09/14/icm-week-2/), [Sketch](https://editor.p5js.org/alyssakalbus/sketches/yb8rpB7A8)
-   - Julia
+   - Julia [Blog](https://www.notion.so/ICM-adb55c297b2e475cbf21267229297119?pvs=4), [Sketch](https://editor.p5js.org/Jdx7635/sketches/LDgm8R87_)
    - Henry
    - Sammy
    - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [Sketch](https://editor.p5js.org/spss-ssps/sketches/NEM-gRk1H)
