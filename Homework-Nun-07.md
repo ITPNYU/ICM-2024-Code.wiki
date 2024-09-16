@@ -43,7 +43,7 @@
    - Julia
    - Henry
    - Sammy
-   - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/physical-computing-6983fb1f2fdc4974b19e7590a4e6b8de?pvs=4), [Sketch](https://editor.p5js.org/spss-ssps/sketches/NEM-gRk1H)
+   - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [Sketch](https://editor.p5js.org/spss-ssps/sketches/NEM-gRk1H)
    - Ian 
    - Rachel
    - Ray
