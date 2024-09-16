@@ -33,7 +33,7 @@
 * ASK
    - Name (optional) -- Question
    - Ian - Is there a way to group lines of code so they only affect a section of the code?
-
+   - Billy - why -- and -- or ++ and ++ and so on gives different direction? I kinda find figure it just by trying but don't find good reason behind it
 
 * ASSIGNMENT LINKS:
    - Nun [Blog](https://www.google.com/), [Title of Sketch](https://editor.p5js.org/)
