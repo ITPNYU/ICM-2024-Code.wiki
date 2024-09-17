@@ -13,7 +13,6 @@
    - What internal or external factors influence the choice? How do others’ choices affect your choices?
    - What choices surprise you with unexpected outcomes?
    - Can you combine choices to create hard-to-predict results? (Hint: Use && and ||) 
-   - *Work in Pairs* Can you divide an idea into two parts and combine those parts?  (e.g. One of you codes the input behaviors (if statement) and the other one codes the output behaviors (what to do if it’s true.) Can you swap sketches and riff off of your partner's work? Provide 1 sketch link per pair, however clearly describe who did what in the code.   
 
 * READ / WATCH
    * [Videos 4.1-4.2](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for)(~25min) in the learning p5.js series. 
