@@ -7,7 +7,7 @@
 * [CLASS NOTES](https://icm-nun-f24.notion.site/Week-3-Notes-104d23c9b53b807a94ffd2c1705cdafb?pvs=4)
 ### Assignments:
 * DO: 
-1. [Complete this worksheet.](https://docs.google.com/document/d/13L5l4tweO6eKdtL5VtVPjoa7iWh28f6s/edit?usp=sharing&ouid=102559464937393604018&rtpof=true&sd=true). Our weekly worksheet become the basis for the next class.
+1. [Complete this worksheet.](https://docs.google.com/document/d/13L5l4tweO6eKdtL5VtVPjoa7iWh28f6s/edit?usp=sharing&ouid=102559464937393604018&rtpof=true&sd=true) Our weekly worksheet become the basis for the next class.
 2. [Two roads diverged in a yellow wood, And sorry I could not travel both...](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) Life is full of difficult choices, use conditional statements to control the flow of your programs. Create a sketch that asks people to make difficult choices that have surprising consequences. 
    - Which choices are easier, harder? Which choices are false choices?
    - What internal or external factors influence the choice? How do others’ choices affect your choices?
