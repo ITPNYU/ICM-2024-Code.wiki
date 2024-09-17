@@ -38,7 +38,7 @@
    * Jinnie Shim --  [My Hair Only Varies in Length, Yes It Does](https://editor.p5js.org/jinnie75/sketches/wbg8eWyDv), [Blog](https://berry-forest-8c7.notion.site/ICM-Assignment-02-100e8d2bab5d80b38d2dc6b91e5ff917?pvs=4)
   * Luna Park -- [Changing Usual Expression](https://www.notion.so/Week-2-103ba5a31b1680dc8f37d1da7f11376d), [Updated Usual Expression](https://editor.p5js.org/LUNAPARK1/sketches/YbAevJ5nF)
   * Audrey Dahyung Oh -- [Click on Me](https://editor.p5js.org/AudreyDahyungOh/sketches/RJFedroNT) 
-
+  * Will Xuan -- [CHANGE NOW!](https://editor.p5js.org/willxuan99/sketches/qYlFy0CqF)
 ***
 
 # Week 1
