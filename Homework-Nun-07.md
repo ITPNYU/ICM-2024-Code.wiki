@@ -34,6 +34,7 @@
    - Name (optional) -- Question
    - Ian - Is there a way to group lines of code so they only affect a section of the code?
    - Billy - why -- and -- or ++ and ++ and so on gives different direction? I kinda find figure it just by trying but don't find good reason behind it
+   - Jin -- I defined my own variable and used "if" statements for my sketch, but there are a lot of repetitions in my codes. Is there a way to simplify it? I am also still a bit confused about the "on = !on". I think I could've implemented in my sketch, but was confused on how to approach it. 
 
 * ASSIGNMENT LINKS:
    - Nun [Blog](https://www.google.com/), [Title of Sketch](https://editor.p5js.org/)
