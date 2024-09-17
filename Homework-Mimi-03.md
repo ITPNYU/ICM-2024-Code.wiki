@@ -35,7 +35,7 @@
    - Sana: Can you assign a variable to a shape? i.e. x = ellipse(30,30,50,50)? ANSWER: No, you can't.
    - Sana: I'd like to go over the mousePressed function in class. For some reason, I cannot trigger that action (as evidenced through a print function that is supposed to print when the function is run) though I believe I'm mechanically clicking. ANSWER: It was because mousePressed / mouseClicked ONLY works with booleans.
    - B -- Why do variables work even when they are not "declared"?
-   - B -- The nose in my self portrait is made up of a line and an arc. I was able to relate the two elements so that they would move in a unit and chase mouseX/mouseY, however, I don't believe I have done it correctly. 
+   - B -- The nose in my self portrait is made up of a line and an arc. I was able to relate the two elements so that they would move in a unit and chase mouseX/mouseY, however, I don't believe I have done it correctly. The lower the mouseY value, the further "noseY2" and "noseY3"  get from mouseY rather than maintaining the fixed distance, and vice versa (the higher the mouseY value, the closer "noseY2" and "noseY3" are from mouseY)
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
