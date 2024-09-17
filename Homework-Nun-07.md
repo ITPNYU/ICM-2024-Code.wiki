@@ -15,9 +15,10 @@
    - Can you combine choices to create hard-to-predict results? (Hint: Use && and ||) 
 
 * READ / WATCH
-   * [Videos 4.1-4.2](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for)(~25min) in the learning p5.js series. 
+   * [Loops 4.1-4.2](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for)(~25min) in the learning p5.js series. 
    * Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
-
+   * (Optional) Review [Conditionals 3.1-3.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr 
+      * Getting Started with p5: Chapter 5 (Response). 
 * ASK
    - Name (optional) -- Question
 
