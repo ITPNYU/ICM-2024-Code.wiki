@@ -206,8 +206,8 @@ and how you used the model.
 - [Week 3 Syllabus
   Resources](https://github.com/ITPNYU/ICM-2024-Code/blob/master/weeks/03_interaction.md)
 - p5 Reference tutorial:
-  [Interactivity](https://p5js.org/learn/interactivity.html) with the mouse and
-  keyboard
+  [Interactivity](https://archive.p5js.org/learn/interactivity.html) with the mouse and
+  keyboard events (mousePressed vs mouseClicked, etc.)
 
 ### Examples
 
