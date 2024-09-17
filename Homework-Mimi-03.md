@@ -40,6 +40,7 @@
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * Sana Alimohamed -- [ICM - Week 2](https://saalimohamed17.wixsite.com/portfolio/post/icm-week-2), [Bubble Play...for real](https://editor.p5js.org/saalimoo/sketches/khFrJc4me) -- password for blog: ITP
+   * B Wu -- [What isn't relative?](https://www.bethanylwu.com/nyu-itp/icm-week2), [B's Interactive Portrait](https://editor.p5js.org/wethanybu/sketches/YiiC7Wevd)
 
 ***
 
