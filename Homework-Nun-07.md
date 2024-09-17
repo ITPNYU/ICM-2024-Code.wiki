@@ -38,7 +38,7 @@
 * ASSIGNMENT LINKS:
    - Nun [Blog](https://www.google.com/), [Title of Sketch](https://editor.p5js.org/)
    - Billy [Blog](https://billybil30itpday.notion.site/Hardly-getting-there-but-I-survive-7c089035a1ad4e55bcad80c169fe6b15?pvs=4)| [Sketch](https://editor.p5js.org/billybil30/sketches) 
-   - Kyung Jin
+   - Kyung Jin [Blog], [Sketch](https://editor.p5js.org/oddie/sketches/dP6ZnPNC8)
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/09/14/icm-week-2/), [Sketch](https://editor.p5js.org/alyssakalbus/sketches/yb8rpB7A8)
    - Julia [Blog](https://www.notion.so/ICM-adb55c297b2e475cbf21267229297119?pvs=4), [Sketch](https://editor.p5js.org/Jdx7635/sketches/LDgm8R87_)
    - Sammy
