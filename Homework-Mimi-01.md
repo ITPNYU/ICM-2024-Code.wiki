@@ -38,7 +38,7 @@
    * Marven Ma --  [I'm watching you](https://editor.p5js.org/MarvenMa/sketches/xVTQTtWXK)
    * Jinnie Shim --  [My Hair Only Varies in Length, Yes It Does](https://editor.p5js.org/jinnie75/sketches/wbg8eWyDv), [Blog](https://berry-forest-8c7.notion.site/ICM-Assignment-02-100e8d2bab5d80b38d2dc6b91e5ff917?pvs=4)
   * Luna Park -- [Changing Usual Expression](https://www.notion.so/Week-2-103ba5a31b1680dc8f37d1da7f11376d), [Updated Usual Expression](https://editor.p5js.org/LUNAPARK1/sketches/YbAevJ5nF)
-  * Audrey Dahyung Oh -- [Click on Me](https://editor.p5js.org/AudreyDahyungOh/sketches/RJFedroNT) 
+  * Audrey Dahyung Oh -- [Click on Me](https://editor.p5js.org/AudreyDahyungOh/sketches/RJFedroNT), [Blog Post](https://skitter-brownie-1c8.notion.site/Worksheet-2-Documentation-10450145f384804ea3e3fab391a1fba9?pvs=4)
   * Will Xuan -- [CHANGE NOW!](https://editor.p5js.org/willxuan99/sketches/qYlFy0CqF), [Blog](https://060047.cargo.site/week2icm-1)
   * Ping Lin -- [Blog ](https://natural-origami-7df.notion.site/Week-2-104e2a20970580e49ecae86a7c43e927?pvs=4), [Self Portrait](https://editor.p5js.org/cl7743/sketches/CeaGhsRvn)
 ***
