@@ -40,6 +40,7 @@
   * Luna Park -- [Changing Usual Expression](https://www.notion.so/Week-2-103ba5a31b1680dc8f37d1da7f11376d), [Updated Usual Expression](https://editor.p5js.org/LUNAPARK1/sketches/YbAevJ5nF)
   * Audrey Dahyung Oh -- [Click on Me](https://editor.p5js.org/AudreyDahyungOh/sketches/RJFedroNT) 
   * Will Xuan -- [CHANGE NOW!](https://editor.p5js.org/willxuan99/sketches/qYlFy0CqF), [Blog](https://060047.cargo.site/week2icm-1)
+  * Ping Lin -- [Blog ](https://natural-origami-7df.notion.site/Week-2-104e2a20970580e49ecae86a7c43e927?pvs=4), [Self Portrait](https://editor.p5js.org/cl7743/sketches/CeaGhsRvn)
 ***
 
 # Week 1
