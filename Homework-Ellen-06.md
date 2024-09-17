@@ -191,3 +191,50 @@ and how you used the model.
   - Think about what you can do to make your audience sense or think of the two words without having to spell them out.
   - Submit on [our homework form](https://forms.gle/6W29Go6EjeHbt8vC8).
 - WATCH • [Coding Train Videos 3.1-3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about conditional statements ~1hr
+
+## Week 3 • Sept 17 • Interaction with Conditionals
+
+### In class
+
+- Share our homework
+- Relational expressions and conditional statements
+- Boolean variables
+- Combining expressions
+
+### Resources
+
+- [Week 3 Syllabus
+  Resources](https://github.com/ITPNYU/ICM-2024-Code/blob/master/weeks/03_interaction.md)
+- p5 Reference tutorial:
+  [Interactivity](https://p5js.org/learn/interactivity.html) with the mouse and
+  keyboard
+
+### Examples
+
+- [random number generator](https://editor.p5js.org/enickles/sketches/0XQTkFy8g)
+- [opposites: order vs chaos with
+  reset](https://editor.p5js.org/enickles/sketches/j5pTKCnDL)
+- [checking multiple conditions, hover
+  columns](https://editor.p5js.org/enickles/sketches/SLG5RnBtS)
+- [Boolean variables with if
+  statements](https://editor.p5js.org/enickles/sketches/_NgiD9Sgl)
+- [toggle switch](https://editor.p5js.org/enickles/sketches/zvrB3dbyL)
+
+### Assignment due the night before our next class
+
+- PRACTICE • [Week 3 Worksheet](https://docs.google.com/document/d/1CwEWOH2cBaeiQ-4z7usXL_woBRlMLgWsLzmBWGiHMT8/edit)
+- CREATE • CHOICES
+  - [Two roads diverged in a yellow wood, And sorry I could not travel
+    both...](https://www.poetryfoundation.org/poems/44272/the-road-not-taken)
+    Life is full of difficult choices, use conditional statements to control the
+    flow of your programs. Create a sketch that asks people to make difficult
+    choices that have surprising consequences.
+  - Which choices are easier, harder? Which choices are false choices?
+  - What internal or external factors influence the choice? How do others’ choices affect your choices?
+  - What choices surprise you with unexpected outcomes?
+  - Can you combine choices to create hard-to-predict results? (Hint: Use `&&`
+    and `||`)
+  - Submit on [our homework form](https://forms.gle/6W29Go6EjeHbt8vC8). Due the night before our next class.
+- WATCH • [Coding Train Videos
+  4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+  about loops ~25min
