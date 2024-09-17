@@ -219,6 +219,7 @@ and how you used the model.
 - [Boolean variables with if
   statements](https://editor.p5js.org/enickles/sketches/_NgiD9Sgl)
 - [toggle switch](https://editor.p5js.org/enickles/sketches/zvrB3dbyL)
+- [Are you sure? with input field](https://editor.p5js.org/enickles/sketches/D0pEnZM1y)
 
 ### Assignment due the night before our next class
 
