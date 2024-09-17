@@ -32,7 +32,7 @@
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
    * Audrey Dahyung Oh - When you draw a rectangle with four lines like no.2 of the worksheet, is there a way to "fill in" the rectangle without drawing an additional one that fits exactly with the line? In other words, can Javascript read four right angle lines that close into a shape a rectangle?
-
+  * In worksheet No.6, the square suppose to follow the mouse like the circle did before, but square never stops moving even passing the mouse. The only variable is that I define the if section with the center of each line rather than center of the square, but the lines are already in relationship with the center in code. What is the reason for square not follow the movement of mouse? 
 #### Homework Links
    * Amelia Yang -- [Week02](https://amelia-itp.cargo.site/icm-02), [portrait develop](https://editor.p5js.org/Amelia_Yang/sketches/_6-L21iIm)
    * Marven Ma --  [I'm watching you](https://editor.p5js.org/MarvenMa/sketches/xVTQTtWXK)
