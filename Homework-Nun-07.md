@@ -2,6 +2,40 @@
 |---------|
 | - [Syllabus first half](https://github.com/ITPNYU/ICM-2024-Code)<br>- [Syllabus second half](https://github.com/ITPNYU/ICM-2024-media)<br>- [Video lecture on Coding Train](https://thecodingtrain.com/tracks/code-programming-with-p5-js)<br>- [Class resources and assignments](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Nun-07)<br>- [p5.js Web Editor](https://editor.p5js.org/)<br>- [p5.js References](https://p5js.org/reference/)<br>- [Office hours (Nun)](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1xTExAA8o8yddvli9hl358F5XaPOsHZjkR7bapOd6bP4qEBGoCz2aCCSlHIV17WjPKcdaEC70q) |
 
+## Week 3
+### Resources from class:
+* [CLASS NOTES](https://icm-nun-f24.notion.site/Week-3-Notes-104d23c9b53b807a94ffd2c1705cdafb?pvs=4)
+### Assignments:
+* DO: 
+1. [Complete this worksheet.](https://docs.google.com/document/d/13L5l4tweO6eKdtL5VtVPjoa7iWh28f6s/edit?usp=sharing&ouid=102559464937393604018&rtpof=true&sd=true). Our weekly worksheet become the basis for the next class.
+2. [Two roads diverged in a yellow wood, And sorry I could not travel both...](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) Life is full of difficult choices, use conditional statements to control the flow of your programs. Create a sketch that asks people to make difficult choices that have surprising consequences. 
+   - Which choices are easier, harder? Which choices are false choices?
+   - What internal or external factors influence the choice? How do others’ choices affect your choices?
+   - What choices surprise you with unexpected outcomes?
+   - Can you combine choices to create hard-to-predict results? (Hint: Use && and ||) 
+   - *Work in Pairs* Can you divide an idea into two parts and combine those parts?  (e.g. One of you codes the input behaviors (if statement) and the other one codes the output behaviors (what to do if it’s true.) Can you swap sketches and riff off of your partner's work? Provide 1 sketch link per pair, however clearly describe who did what in the code.   
+
+* READ / WATCH
+   * [Videos 4.1-4.2](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for)(~25min) in the learning p5.js series. 
+   * Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
+
+* ASK
+   - Name (optional) -- Question
+
+#### Homework Links:
+   - Nun [Blog](https://www.google.com/), [Title of Sketch](https://editor.p5js.org/)
+   - Billy 
+   - Jin 
+   - Alyssa 
+   - Julia
+   - Sammy
+   - Sofia
+   - Ian 
+   - Rachel 
+   - Ray 
+   - Julia 
+   - Yilin
+
 ## Week 2
 ### Resources from class:
 * [CLASS NOTES](https://icm-nun-f24.notion.site/Week-2-Notes-d9599ed280724cd3a34331b568fb933e?pvs=4)
