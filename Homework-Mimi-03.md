@@ -36,12 +36,17 @@
    - Sana: I'd like to go over the mousePressed function in class. For some reason, I cannot trigger that action (as evidenced through a print function that is supposed to print when the function is run) though I believe I'm mechanically clicking. ANSWER: It was because mousePressed / mouseClicked ONLY works with booleans.
    - B -- Why do variables work even when they are not "declared"?
    - B -- The nose in my self portrait is made up of a line and an arc. I was able to relate the two elements so that they would move in a unit and chase mouseX/mouseY, however, I don't believe I have done it correctly. The lower the mouseY value, the further "noseY2" and "noseY3"  get from mouseY rather than maintaining the fixed distance, and vice versa (the higher the mouseY value, the closer "noseY2" and "noseY3" are from mouseY)
+    Taigen--In the sun works, I try to determine the position of the mouse X. Asked classmates and ICM help session. learnt to set constrain. constrain is for interval range.But still confused about the range of values (0,1).
+  code:let percentage = constrain(mouseX / width, 0, 1);
+    Taigen--Done with help but still confused about sin(angle)height0.5.
+  code:sunY = height - sin(angle) * height * 0.5; // Maximum sun height is half of the canvas.
 
+     
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * Sana Alimohamed -- [ICM - Week 2](https://saalimohamed17.wixsite.com/portfolio/post/icm-week-2), [Bubble Play...for real](https://editor.p5js.org/saalimoo/sketches/khFrJc4me) -- password for blog: ITP
    * B Wu -- [What isn't relative?](https://www.bethanylwu.com/nyu-itp/icm-week2), [B's Interactive Portrait](https://editor.p5js.org/wethanybu/sketches/YiiC7Wevd)
-
+   *Taigen --[Sunrise and sunset](https://www.notion.so/Week-2-101154fb8e578091be12f546f6751c77)，[Self]（https://editor.p5js.org/Taigen2457/sketches/VgHUvSqYt）
 ***
 
 # Week 1
