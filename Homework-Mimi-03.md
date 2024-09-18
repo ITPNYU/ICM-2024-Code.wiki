@@ -47,6 +47,7 @@ code:sunY = height - sin(angle) * height * 0.5; // Maximum sun height is half of
    * Sana Alimohamed -- [ICM - Week 2](https://saalimohamed17.wixsite.com/portfolio/post/icm-week-2), [Bubble Play...for real](https://editor.p5js.org/saalimoo/sketches/khFrJc4me) -- password for blog: ITP
    * B Wu -- [What isn't relative?](https://www.bethanylwu.com/nyu-itp/icm-week2), [B's Interactive Portrait](https://editor.p5js.org/wethanybu/sketches/YiiC7Wevd)
    * Taigen --[Sunrise and sunset](https://www.notion.so/Week-2-101154fb8e578091be12f546f6751c77)，[Self](https://editor.p5js.org/Taigen2457/sketches/VgHUvSqYt)
+  * Amanda -- [My planet, my universe](https://persistent-verbena-276.notion.site/Week2-My-planet-my-universe-8ce57bfa54aa42e5b1ddaa644ad956e0?pvs=4), Portrait followup
 ***
 
 # Week 1
