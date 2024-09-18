@@ -97,7 +97,7 @@ Allison's notes:
 
 For this assignment, you'll be working in pairs. Make a rule-based animation that incorporates motion and interaction and includes a user interface element of your own design. Things to try:
 
-* Make a rollover, a button, or a slider from scratch. Compare your code to the examples in "Examples" below. Later we'll look at how this compare to interface elements we'll get for free from the browser.
+* Make a rollover, a button, or a slider from scratch. (Later we'll look at how this compare to interface elements we'll get for free from the browser.)
 * Create an algorithmic design with simple parameters. Make your interface element control the appearance or behavior of the algorithmic design.
 * When working in teams, try working separately and then combining your work together. Overlay your sketches, or have the interface element you created control your partner's algorithmic design (and vice versa). Trade sketches and riff on your partner's work. Or, sit next to each other at one keyboard and take turns coding while looking over each other's shoulder.
 
