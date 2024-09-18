@@ -40,6 +40,7 @@
 code:let percentage = constrain(mouseX / width, 0, 1);
    - Taigen--Done with help but still confused about sin(angle)height0.5.
 code:sunY = height - sin(angle) * height * 0.5; // Maximum sun height is half of the canvas.
+   - Amanda -- Workhseet 02 challenge 6: What I wanted to do is actually putting the rectangle exist at the beginning at the bottom low (to set it at Q3) and get it follow the mouse movement -> Then actually the x, y of rect should not be fixed. But how to set the starting point not (0, 0) but (0, height)?   
    - Amanda -- Is there no way to draw triangle based on the center position like we can do with recMode(CENTER)? Wanted to use triangle shape as well as type of planets in assingment 1 but it was hard to set the right initial position by defining x1, y1, x2, y2, x3, y3
    - Amanda -- Is there any way to get canvas size flexible (e.g. width and height getting +1 as each frame counted). As createCanvas() always should be called at setup(), I'm curious how we could do it if possible as part of an animation idea. 
    - Amanda -- While setting up a flexible color palatte for a shape's fill, how we could constrain it to certain range of color? For example what if I want to let the hair highlight color has relationship with mouse position yet always changing within light~dark pink color.
