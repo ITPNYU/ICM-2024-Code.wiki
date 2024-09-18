@@ -47,6 +47,9 @@
   * Ping Lin -- [Blog ](https://natural-origami-7df.notion.site/Week-2-104e2a20970580e49ecae86a7c43e927?pvs=4), [Self Portrait](https://editor.p5js.org/cl7743/sketches/CeaGhsRvn)
   * Yafira Martinez -- [Self Portrait v2, Blog Post](https://electrocuteitp.wordpress.com/2024/09/17/self-portrait-edited-in-p5/), [Self Portrait v2, Code](https://editor.p5js.org/electrocute/sketches/u1Zh8AocP)
   * Chris Toh -- [Week 2 Blog](https://cautious-pine-5c5.notion.site/ICM-Week-2-105641f8a5e680949c86d1803a73b227?pvs=4), [reach for the skies](https://editor.p5js.org/Chris-ITP/sketches/Ya5p9hfcvl)
+
+  * Ranjani Ramakrishnan -- [Self Portrait Ver2] (https://editor.p5js.org/ranjanir/sketches/dTnXjDjgS)
+
 ***
 
 # Week 1
