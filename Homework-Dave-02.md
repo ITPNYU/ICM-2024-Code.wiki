@@ -34,6 +34,7 @@
  
   * Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
   * Tina Yu - Is there a way to control frame rates for individual components within one project?
+  * Olivia Lee - Can we specifically take some time with the last challenge question from the worksheet?
 
 ### Homework 2 - Due 11:59pm September 18
 
