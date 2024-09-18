@@ -35,6 +35,7 @@
 - When x value increases by 1 (x++;), what is the way to make the increase stop when x hits a certain point? How do you define floor and ceiling ranges for conditional increments?
   * Will Xuan - In worksheet No.6, the square suppose to follow the mouse like the circle did before, but square never stops moving even passing the mouse. The only variable is that I define the if section with the center of each line rather than center of the square, but the lines are already in relationship with the center in code. What is the reason for square not following the movement of mouse? 
   * Luna Park - When mouse is off to campus I want the “mouseX” stop following but I am not sure how to do it. 
+  * Jinnie Shim - Can I define a series of numbers (e.g. (x, y)) that could go as part of the arguments of a certain function (e.g. rect((x, y), w, h))? How is defining a variable with let/initializing in setup different from declaring variable and initializing from the beginning?
 
 #### Homework Links
    * Amelia Yang -- [Week02](https://amelia-itp.cargo.site/icm-02), [portrait develop](https://editor.p5js.org/Amelia_Yang/sketches/_6-L21iIm)
