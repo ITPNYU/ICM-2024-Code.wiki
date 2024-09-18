@@ -44,6 +44,7 @@ code:sunY = height - sin(angle) * height * 0.5; // Maximum sun height is half of
    - Amanda -- Is there no way to draw triangle based on the center position like we can do with recMode(CENTER)? Wanted to use triangle shape as well as type of planets in assingment 1 but it was hard to set the right initial position by defining x1, y1, x2, y2, x3, y3
    - Amanda -- Is there any way to get canvas size flexible (e.g. width and height getting +1 as each frame counted). As createCanvas() always should be called at setup(), I'm curious how we could do it if possible as part of an animation idea. 
    - Amanda -- While setting up a flexible color palatte for a shape's fill, how we could constrain it to certain range of color? For example what if I want to let the hair highlight color has relationship with mouse position yet always changing within light~dark pink color.
+  - Devan -- How can I preserve transparency of a shape's fill without having to keep it in setup()?
 
      
 #### Homework Links
@@ -52,6 +53,7 @@ code:sunY = height - sin(angle) * height * 0.5; // Maximum sun height is half of
    * B Wu -- [What isn't relative?](https://www.bethanylwu.com/nyu-itp/icm-week2), [B's Interactive Portrait](https://editor.p5js.org/wethanybu/sketches/YiiC7Wevd)
    * Taigen --[Sunrise and sunset](https://www.notion.so/Week-2-101154fb8e578091be12f546f6751c77)，[Self](https://editor.p5js.org/Taigen2457/sketches/VgHUvSqYt)
   * Amanda -- [My planet, my universe](https://persistent-verbena-276.notion.site/Week2-My-planet-my-universe-8ce57bfa54aa42e5b1ddaa644ad956e0?pvs=4), [Portrait with interactivity](https://editor.p5js.org/JK-Amanda-Goo/sketches/qTwLGfWbJ)
+  * Devan -- [let's move!](https://devankws.notion.site/let-s-move-week-2-1009b2008339804bbdf1d7128113e6f7?pvs=74), [Self-Portrait++](https://editor.p5js.org/dkitp/sketches/R_qrB_MaY)
 ***
 
 # Week 1
