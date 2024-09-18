@@ -1,7 +1,7 @@
 # Week 3
 
 * RESOURCES FROM CLASS:
-   * [Move line-rect towards mouse](https://editor.p5js.org/icm4.0/sketches/o5_TuxeE6)
+   * [Move line-rect towards mouse](https://editor.p5js.org/icm4.0/sketches/lFDDYWtnI)
    * [3 columns](https://editor.p5js.org/icm4.0/sketches/dwXop30AH)
    * [Bouncing Ball - Doesn't Work](https://editor.p5js.org/icm4.0/sketches/-n5HtqVlL)
    * [Bouncing Ball - Works](https://editor.p5js.org/icm4.0/sketches/NSAcBdhia)
