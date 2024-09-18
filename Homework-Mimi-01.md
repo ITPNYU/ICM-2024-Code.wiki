@@ -41,7 +41,7 @@
   * Audrey Dahyung Oh -- [Click on Me](https://editor.p5js.org/AudreyDahyungOh/sketches/RJFedroNT), [Blog Post](https://skitter-brownie-1c8.notion.site/Worksheet-2-Documentation-10450145f384804ea3e3fab391a1fba9?pvs=4)
   * Will Xuan -- [CHANGE NOW!](https://editor.p5js.org/willxuan99/sketches/qYlFy0CqF), [Blog](https://060047.cargo.site/week2icm-1)
   * Ping Lin -- [Blog ](https://natural-origami-7df.notion.site/Week-2-104e2a20970580e49ecae86a7c43e927?pvs=4), [Self Portrait](https://editor.p5js.org/cl7743/sketches/CeaGhsRvn)
-  * Yafira Martinez -- [Self Portrait, Blog Post](https://electrocuteitp.wordpress.com/2024/09/17/self-portrait-edited-in-p5/), [Self Portrait, Code](https://editor.p5js.org/electrocute/sketches/u1Zh8AocP)
+  * Yafira Martinez -- [Self Portrait v2, Blog Post](https://electrocuteitp.wordpress.com/2024/09/17/self-portrait-edited-in-p5/), [Self Portrait v2, Code](https://editor.p5js.org/electrocute/sketches/u1Zh8AocP)
 ***
 
 # Week 1
