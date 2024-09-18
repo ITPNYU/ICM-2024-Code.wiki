@@ -43,6 +43,8 @@
   * Junqi Zhang -- [Rainbow Stripes](https://editor.p5js.org/JaceyLynn/sketches/m-d5FE_ho),[ & Iteration Version: Rainbow Weave](https://editor.p5js.org/JaceyLynn/sketches/7j0I-OBru),
   * Culleton, Michael -- [Comp Media Week 2](https://miro.com/app/board/uXjVKikLceg=/?share_link_id=694627340263), [Block Layer Painter](https://editor.p5js.org/glaseagle/sketches/izP5r0IKt)
   * Laurel Fang --- [[Blog Post](https://rose-sandalwood-9a8.notion.site/ITP-ICM-Laurel-s-Blog-35522ad86387485e948ec2d35a31167f)],[[Color Changing Lines](https://editor.p5js.org/tf2103/sketches/cLVcDx1sX)]
+  * Jenn Choi --- https://editor.p5js.org/wonjchoi313/sketches/O-S77zkBe
+                  https://jennwchoiblog.cargo.site/intro-to-comp-media-1
 
 ***
 
