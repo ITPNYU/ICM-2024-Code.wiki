@@ -57,6 +57,7 @@ code:sunY = height - sin(angle) * height * 0.5; // Maximum sun height is half of
   * Devan -- [let's move!](https://devankws.notion.site/let-s-move-week-2-1009b2008339804bbdf1d7128113e6f7?pvs=74), [Self-Portrait++](https://editor.p5js.org/dkitp/sketches/R_qrB_MaY)
  * Mark -- [On The Seriousness of Ultraviolet Rays](https://lush-drop-67e.notion.site/ICM-W2-Lab-1066bb0c05a5808894e2ecdf43f1bcf2?pvs=4), [Interactive Self Portrait](https://editor.p5js.org/mc5859/sketches/dsFsKZIm8)
  * Noah -- [ICM Week 2](https://noahdorazio.notion.site/Week-2-1061cea3fe1280a0a0acc95bc255c93f?pvs=4)  [Self Portrait Animated](https://editor.p5js.org/nbdorazio/sketches/Rb20Gd2W7)
+* Xueyu --[ WEEK 2](https://xueyuli.notion.site/WEEK-2-6acb7d36ade34e5fa363ef95995b80ee?pvs=4) [portrait move](https://editor.p5js.org/Xueyu333/sketches/xpqqspjJp)
 
 ***
 
@@ -163,6 +164,8 @@ When using arc() (with PI, HALF_PI and Quarter_PI) is the + sign mandatory? Beca
 
 
   * Mark -- [The Invisible Computation That Controls Us](https://lush-drop-67e.notion.site/Computational-Media-W1-Lab-3fcaaab5a7904071b75135081c0b4f91?pvs=4) [Self Portrait](https://editor.p5js.org/mc5859/sketches/5mTb8yyD6)
+
+  
 
 
 
