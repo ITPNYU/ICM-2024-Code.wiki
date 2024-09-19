@@ -54,6 +54,8 @@ code:sunY = height - sin(angle) * height * 0.5; // Maximum sun height is half of
    * Taigen --[Sunrise and sunset](https://www.notion.so/Week-2-101154fb8e578091be12f546f6751c77)，[Self](https://editor.p5js.org/Taigen2457/sketches/VgHUvSqYt)
   * Amanda -- [My planet, my universe](https://persistent-verbena-276.notion.site/Week2-My-planet-my-universe-8ce57bfa54aa42e5b1ddaa644ad956e0?pvs=4), [Portrait with interactivity](https://editor.p5js.org/JK-Amanda-Goo/sketches/qTwLGfWbJ)
   * Devan -- [let's move!](https://devankws.notion.site/let-s-move-week-2-1009b2008339804bbdf1d7128113e6f7?pvs=74), [Self-Portrait++](https://editor.p5js.org/dkitp/sketches/R_qrB_MaY)
+ * Mark -- [On The Seriousness of Ultraviolet Rays](https://lush-drop-67e.notion.site/ICM-W2-Lab-1066bb0c05a5808894e2ecdf43f1bcf2?pvs=4), [Interactive Self Portrait](https://editor.p5js.org/mc5859/sketches/dsFsKZIm8)
+
 ***
 
 # Week 1
