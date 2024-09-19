@@ -54,7 +54,7 @@
   * Sky Seo----[WeekTwo](https://editor.p5js.org/seosky0601/sketches/W4vO-hJtS)
   * Keyi Ding ---[WeekTwo](https://editor.p5js.org/kd3262/sketches/G2SLoUIQw)
   * Han Bao ---[Week 2](https://editor.p5js.org/HanBao/sketches/DWKV-oE9e)
-  * Yao Zhang ——-[https://editor.p5js.org/yaoooo11/sketches/3Ipvs2x0J]
+  * Yao Zhang ——-[Homework 2](https://editor.p5js.org/yaoooo11/sketches/3Ipvs2x0J)
 
                   
 
