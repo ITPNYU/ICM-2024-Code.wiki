@@ -37,6 +37,7 @@
   * Olivia Lee - Can we specifically take some time with the last challenge question from the worksheet?
   * Rajeshwari Kotwal - How can I add background to the line moving at the top of my sketch, which has a gradient?
   * Rajeshwari Kotwal - Can you please explain the function - Noise?
+  * Laurel Fang - Can we incorporate some pre-existing 2D/3D artworks/virtual fashion into P5?
 
 ### Homework 2 - Due 11:59pm September 18
 
