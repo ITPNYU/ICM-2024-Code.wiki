@@ -38,6 +38,7 @@
   * Rajeshwari Kotwal - How can I add background to the line moving at the top of my sketch, which has a gradient?
   * Rajeshwari Kotwal - Can you please explain the function - Noise?
   * Laurel Fang - Can we incorporate some pre-existing 2D/3D artworks/virtual fashion into P5?
+  * Vivian Jia - How to control the moving element from moving outside of the frame, can we use if() now in our assignments?
 
 ### Homework 2 - Due 11:59pm September 18
 
