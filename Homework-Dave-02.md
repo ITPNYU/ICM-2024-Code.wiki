@@ -127,6 +127,27 @@
 ## Thursday, September 19
 
 ### Homework 3 - Due 11:59pm September 25
+
+
+* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1-j3qai0cCpvQuDyF27zdeb-gI1qvC5KG/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true)
+
+* DO: 
+
+* READ / WATCH
+   * [Videos 4.1-4.2](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for)(~25min) in the learning p5.js series. | [Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
+
+* ASK
+   - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+ 
+#### Homework Links: 1 Sketch Per Pair
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
+
+
+***
+
+
 ***
 
 ## Thursday, September 26
