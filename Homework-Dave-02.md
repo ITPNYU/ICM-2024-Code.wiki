@@ -35,6 +35,8 @@
   * Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
   * Tina Yu - Is there a way to control frame rates for individual components within one project?
   * Olivia Lee - Can we specifically take some time with the last challenge question from the worksheet?
+  * Rajeshwari Kotwal - How can I add background to the line moving at the top of my sketch, which has a gradient?
+  * Rajeshwari Kotwal - Can you please explain the function - Noise?
 
 ### Homework 2 - Due 11:59pm September 18
 
