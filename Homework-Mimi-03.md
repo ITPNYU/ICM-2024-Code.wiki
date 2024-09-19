@@ -47,6 +47,7 @@ code:sunY = height - sin(angle) * height * 0.5; // Maximum sun height is half of
   - Devan -- How can I preserve transparency of a shape's fill without having to keep it in setup()?
   - Mark -- Why does function mousePressed need to be a function? Why can't it just be like mouseIsPressed? And so when a click occurs, does p5 skip everything in draw immediately to run the code in function mousePressed?
   - - Noah -- How would I go about containing a shape following the mouse in a specific area of the canvas?
+  - Noah -- super super simple question but I am confused by what is being asked for in the first question of this week's worksheet. Also I would love to see how some people solved the last one. 
      
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
