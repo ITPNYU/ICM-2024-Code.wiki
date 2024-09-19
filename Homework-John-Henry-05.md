@@ -2,6 +2,7 @@ ICM Section 05 • Thursdays 12:10PM - 2:40PM EST in Room 407
 
 - [Week 1 • Sept 5 • Introduction and Drawing in p5.js](#week-1--sept-5--introduction-and-drawing-in-p5js)
 - [Week 2 • Sept 12 • Animation with Variables](#week-2--sept-12--animation-with-variables)
+- [Week 3 • Sept 19 • Interaction with Conditionals](#week-3--sept-19--interaction-with-conditionals)
 
 ## Support
 
@@ -219,5 +220,79 @@ Grouping variables into object literals and passing to functions as parameter va
   - Getting Started with p5: Chapter 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
 
   - [Interaction: Conditionals Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/03_interaction.md)
+
+---
+
+## Week 3 • Sept 19 • Interaction with Conditionals
+
+### [Week 3 Slides](https://docs.google.com/presentation/d/1ku4bvz2yIxrFeuO3MDTodRkS8g-BkuiMwtAB02Tyc30/edit#slide=id.p)
+
+### [Week 3 Syllabus Resources](https://github.com/ITPNYU/ICM-2024-Code/blob/master/weeks/03_interaction.md)
+
+### Additional p5js Resources
+
+- [Expressions, variables and loops](https://creative-coding.decontextualize.com/expressions-variables-and-loops/)
+- [p5js summary](https://bmoren.github.io/p5js-cheat-sheet/)
+  - Make your own!
+- Modulo Operator
+  - example: a % b
+  - [Guest Tutorial #6: The Modulo Operator with Golan Levin](https://www.youtube.com/watch?v=r5Iy3v1co0A)
+  -
+- Object Literals
+  - example: let a = { b: 1, c: "two" }
+  - [Video Tutorial Objects Literals](https://www.youtube.com/watch?v=-e5h4IGKZRY) | ~9mins
+  - [sketch](https://editor.p5js.org/codingtrain/sketches/6J5VPMbW)
+  - [Object Literal documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer)
+  -
+- Remix Examples:
+  - [Interaction: Conditionals Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/03_interaction.md)
+  - [DOM Slider UI - 3.5 circleX slider](https://editor.p5js.org/jht9629-nyu/sketches/h64xxtnIM)
+  -
+- Boolean logic truth tables
+  - AND &&
+  - OR ||
+  - NOT !
+  - [Boolean Algebra Truth Tables](https://www.electronics-tutorials.ws/boolean/bool_7.html)
+  -
+
+### Remix class activity
+
+- [Coding Train Videos 3.2 bouncing](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/2-bouncing)
+  - [the bouncing ball](https://editor.p5js.org/codingtrain/sketches/Xm4cmQvU)
+- [Coding Train Videos 3.4 boolean](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/4-boolean)
+
+  - [3.4_1_p5.js_Boolean_variables](https://editor.p5js.org/jht9629-nyu/sketches/1OY9mWiG4)
+
+### Assignment due the 24-hours before our next class:
+
+- PRACTICE • [Week 3 Worksheet](https://docs.google.com/document/d/1tVK3iKBifjxMig-Ix7MJb7pYBVTP96ww/edit#heading=h.gjdgxs)
+
+- CREATE • Assignment #3
+
+  <!-- - [Two roads diverged in a yellow wood, And sorry I could not travel both...](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) Life is full of difficult choices, use conditional statements to control the flow of your programs. In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own scenario.
+  - Try making a rollover, button, or slider from scratch. Compare your code to [these interface element examples](https://editor.p5js.org/icm/collections/eWjdZG1-a).
+  - Create an algorithmic design with simple parameters. One example is [10PRINT](http://10print.org/), see: [10PRINT code example](https://editor.p5js.org/codingtrain/sketches/qtunbzeNb) and this [accompanying video](https://thecodingtrain.com/challenges/76-10Print).
+  - Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch. -->
+  <!-- Make a rule-based animation that incorporates motion and interaction. You can use the ideas below or invent your own!
+  - Try making a rollover, button, or slider from scratch that controls the visual design or behavior of other elements in the sketch.
+  - And / or try working with keyboard events: keyIsPressed, key, keyCode, keyPressed(), keyReleased(), keyTyped(), and keyIsDown(). -->
+
+  - [Two roads diverged in a yellow wood, And sorry I could not travel both...](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) Life is full of difficult choices, use conditional statements to control the flow of your programs. Create a sketch that asks people to make difficult choices that have surprising consequences.
+  - Which choices are easier, harder? Which choices are false choices?
+  - What internal or external factors influence the choice? How do others’ choices affect your choices?
+  - What choices surprise you with unexpected outcomes?
+  - Can you combine choices to create hard-to-predict results? (Hint: Use && and ||)
+  - _Work in Pairs_ Can you divide an idea into two parts and combine those parts? (e.g. One of you codes the input behaviors (if statement) and the other one codes the output behaviors (what to do if it’s true.) Can you swap sketches and riff off of your partner's work? Provide 1 sketch link per pair, however clearly describe who did what in the code.
+
+  - Be sure to cite the source of any material / code you use.
+  - Submit your assignment on [our homework form](https://forms.gle/hKcFygpJhZ2boUR5A).
+  -
+
+- WATCH, READ, RUN CODE:
+  - [Coding Train Videos 4.1 - while for ](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for)
+  - [Coding Train Videos 4.1 - loop nested](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/2-nested)
+    - ~23min | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+  - Getting Started with p5: Chapter 4.5-4.13 (Variables). | [Get Code](https://github.com/lmccart/gswp5.js-code)
+  - [Repetition: Loops Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/04_loops.md)
 
 ---
