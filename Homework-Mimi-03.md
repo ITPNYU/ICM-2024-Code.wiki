@@ -65,6 +65,7 @@ code:sunY = height - sin(angle) * height * 0.5; // Maximum sun height is half of
  * Noah -- [ICM Week 2](https://noahdorazio.notion.site/Week-2-1061cea3fe1280a0a0acc95bc255c93f?pvs=4)  [Self Portrait Animated](https://editor.p5js.org/nbdorazio/sketches/Rb20Gd2W7)
 * Xueyu --[ WEEK 2](https://xueyuli.notion.site/WEEK-2-6acb7d36ade34e5fa363ef95995b80ee?pvs=4) [portrait move](https://editor.p5js.org/Xueyu333/sketches/xpqqspjJp)
 * Queenie Hsiao -- [Week 2: Eyeball Moving & Finger Moving](https://queeniehsiao.notion.site/Week-2-Eyeball-Moving-Finger-Moving-1064c874b6ea80a6bd62f04214fea5c7?pvs=4), [Eyes Move](https://editor.p5js.org/qh-archives/sketches/uVYwrIiJI)
+* Fatma -- [WEEK 2](https://fatma-alhashimi.notion.site/WEEK-2-4e718ef16c4345358d395cc2b4166b60?pvs=4), [The Hermit: Unleashed](https://editor.p5js.org/fatma-hashimi/sketches/hhP2bt8M1)
 
 ***
 
