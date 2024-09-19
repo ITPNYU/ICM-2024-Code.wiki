@@ -50,6 +50,9 @@ code:sunY = height - sin(angle) * height * 0.5; // Maximum sun height is half of
   - Xueyu -- How can I avoid writing such a long statement:if ((mouseX < 340 && mouseX > 270 && mouseY > 350 && mouseY < 410) ||
     (mouseX > 460 && mouseX < 520 && mouseY > 350 && mouseY < 410) ),Is there a quicker way to define this range?
   - Xueyu -- How to make a ball automatically move left by a specified number of units and then stop?
+  - Queenie -- In my self portrait, I want the black pupil and white pupil to be linked together and maintain a synchronized movement, right now only the white is moved but I wasn't able to link both the black and white together but also make sure they stay in the white eyeballs, how do I do that
+  - Queenie -- In my code, I'm using if statements to manually limit the movement of the pupils inside the eyes. How can I make these if statements more efficient or streamlined? Are there alternative methods to handle multiple conditions like this, especially if I want to handle more constraints, such as the two layers of pupils?
+
   
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
