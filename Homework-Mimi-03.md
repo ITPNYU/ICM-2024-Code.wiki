@@ -45,7 +45,7 @@ code:sunY = height - sin(angle) * height * 0.5; // Maximum sun height is half of
    - Amanda -- Is there any way to get canvas size flexible (e.g. width and height getting +1 as each frame counted). As createCanvas() always should be called at setup(), I'm curious how we could do it if possible as part of an animation idea. 
    - Amanda -- While setting up a flexible color palatte for a shape's fill, how we could constrain it to certain range of color? For example what if I want to let the hair highlight color has relationship with mouse position yet always changing within light~dark pink color.
   - Devan -- How can I preserve transparency of a shape's fill without having to keep it in setup()?
-
+  - Mark -- Why does function mousePressed need to be a function? Why can't it just be like mouseIsPressed? And so when a click occurs, does p5 skip everything in draw immediately to run the code in function mousePressed?
      
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
