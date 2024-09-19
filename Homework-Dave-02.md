@@ -39,6 +39,7 @@
   * Rajeshwari Kotwal - Can you please explain the function - Noise?
   * Laurel Fang - Can we incorporate some pre-existing 2D/3D artworks/virtual fashion into P5?
   * Vivian Jia - How can we control moving elements to ensure they stay within the frame? Can we use if() statements in our assignments yet?
+  * Luna Chen - Can we get a summarize of certain function? Like moving objects(without mouse interaction): speed, frameCount, target, easing.... Summary like these.... I'm confused everytime when I need to move a object, and also can't figuring out how to make the object back to original point automatically when the interaction is done.
 
 ### Homework 2 - Due 11:59pm September 18
 
