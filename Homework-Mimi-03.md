@@ -46,6 +46,7 @@ code:sunY = height - sin(angle) * height * 0.5; // Maximum sun height is half of
    - Amanda -- While setting up a flexible color palatte for a shape's fill, how we could constrain it to certain range of color? For example what if I want to let the hair highlight color has relationship with mouse position yet always changing within light~dark pink color.
   - Devan -- How can I preserve transparency of a shape's fill without having to keep it in setup()?
   - Mark -- Why does function mousePressed need to be a function? Why can't it just be like mouseIsPressed? And so when a click occurs, does p5 skip everything in draw immediately to run the code in function mousePressed?
+  - - Noah -- How would I go about containing a shape following the mouse in a specific area of the canvas?
      
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
