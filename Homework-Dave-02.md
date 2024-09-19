@@ -56,6 +56,7 @@
   * Keyi Ding ---[WeekTwo](https://editor.p5js.org/kd3262/sketches/G2SLoUIQw)
   * Han Bao ---[Week 2](https://editor.p5js.org/HanBao/sketches/DWKV-oE9e)
   * Yao Zhang ——-[Homework 2](https://editor.p5js.org/yaoooo11/sketches/3Ipvs2x0J)
+  * Luna Chen -- [week2 Make an Art Using Animation](https://lunachen-itp-nyu.notion.site/Week-2-Make-an-Art-Using-Animation-7f03f21104b84dc595ea6f9c3991ef5f), [p5animationgraph](https://editor.p5js.org/LunaChen/sketches/ZnvpK4nF1)
 
                   
 
