@@ -47,7 +47,10 @@ code:sunY = height - sin(angle) * height * 0.5; // Maximum sun height is half of
   - Mark -- Why does function mousePressed need to be a function? Why can't it just be like mouseIsPressed? And so when a click occurs, does p5 skip everything in draw immediately to run the code in function mousePressed?
   - - Noah -- How would I go about containing a shape following the mouse in a specific area of the canvas?
   - Noah -- super super simple question but I am confused by what is being asked for in the first question of this week's worksheet. Also I would love to see how some people solved the last one. 
-     
+  - Xueyu -- How can I avoid writing such a long statement:if ((mouseX < 340 && mouseX > 270 && mouseY > 350 && mouseY < 410) ||
+    (mouseX > 460 && mouseX < 520 && mouseY > 350 && mouseY < 410) ),Is there a quicker way to define this range?
+  - Xueyu -- How to make a ball automatically move left by a specified number of units and then stop?
+  
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * Sana Alimohamed -- [ICM - Week 2](https://saalimohamed17.wixsite.com/portfolio/post/icm-week-2), [Bubble Play...for real](https://editor.p5js.org/saalimoo/sketches/khFrJc4me) -- password for blog: ITP
