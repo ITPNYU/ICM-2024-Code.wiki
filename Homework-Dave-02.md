@@ -133,6 +133,7 @@
 
 ### Homework 3 - Due 11:59pm September 25
 
+* [Class Notes](https://colonelpanix.notion.site/ICM-Fall-2024-Week-3-Expressions-Conditions-Loops-1061fa2e49d9805ba625e1da761c8bbe?pvs=4)
 
 * TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1-j3qai0cCpvQuDyF27zdeb-gI1qvC5KG/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true)
 
