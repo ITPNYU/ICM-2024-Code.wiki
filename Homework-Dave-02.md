@@ -2,6 +2,69 @@
 
 ***
 
+## Thursday, September 19
+
+* [Class Notes](https://colonelpanix.notion.site/ICM-Fall-2024-Week-3-Expressions-Conditions-Loops-1061fa2e49d9805ba625e1da761c8bbe?pvs=4)
+* [Code from Class](https://editor.p5js.org/des8963/collections/Mt85MBH83)
+
+### Homework 3 - Due 11:59pm September 25
+
+* TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1-j3qai0cCpvQuDyF27zdeb-gI1qvC5KG/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true)
+
+* DO: For this week’s assignment, you have 4 options to choose from. Pick one or many! 
+
+    * Option 1:
+    Create your own version of a “bouncing ball” sketch. 
+    What kinds of events can you trigger when the “ball” hits the edge of the window (changing size, changing color, changing speed).
+    What other types of physics can you simulate? Can you add gravity to the bouncing ball?
+
+        - Bouncing ball sketch references:
+          - Bouncing ball tutorial: https://youtu.be/LO3Awjn_gyU, [code](https://editor.p5js.org/icm/sketches/BJKWv5Tn)
+          - Bouncing DVD logo tutorial: https://youtu.be/0j86zuqqTlQ, [code](https://editor.p5js.org/codingtrain/sketches/Ya1K1ngtFk)
+
+
+    * Option 2:
+    Try making a rollover, button, or slider from scratch. You are welcome to use the examples below as guides and inspiration:
+        - [circle rollover](https://editor.p5js.org/icm/sketches/H1kCSqah)
+        - [square rollover](https://editor.p5js.org/icm/sketches/rkLfL56h)
+        - [button hold down](https://editor.p5js.org/icm/sketches/S16-H9pn)
+        - [button switch](https://editor.p5js.org/icm/sketches/Sywrrqa2)
+        - [quadrant rollover](https://editor.p5js.org/icm/sketches/Hki1I5ah)
+        - [rollover with fade](https://editor.p5js.org/icm/sketches/SkPsHcph)
+        - [draggable](https://editor.p5js.org/icm/sketches/B13wH5T3)
+        - [knob](https://editor.p5js.org/icm/sketches/HkfFHcp2)
+        - [slider](https://editor.p5js.org/icm/sketches/H1LXU9ah)
+
+
+
+    * Option 3:
+    Create an algorithmic design with simple parameters. You may use any inspiration, but here is one of the earliest pieces of computer art as a starting point:
+        - 10PRINT [video](https://youtu.be/bEyTZ5ZZxZs)
+        - 10PRINT [code](https://editor.p5js.org/codingtrain/sketches/qtunbzeNb)
+
+    * Option 4
+    Tie any of the above together! Can you create an interface element that controls the visual design or behavior of other elements in your sketch? For example, could a button start and stop the 10PRINT generation? Or could a slider alter the speed of a bouncing ball?
+
+* READ / WATCH
+   * [Videos 4.1-4.2](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for)(~25min) in the learning p5.js series. | [Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
+
+* ASK
+   - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+ 
+#### Homework Links: 1 Sketch Per Pair
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
+
+***
+
+
+
+
+
+
+***
+
 ## Week 2 - Thursday, September 12 (HW Due Sept 18, 11:59pm)
 
 * [Dave's Week 2 Class Notes](https://colonelpanix.notion.site/ICM-Fall-2024-Week-2-b90c51bdb6fc465ca9f9973ffbb76e64?pvs=4)
