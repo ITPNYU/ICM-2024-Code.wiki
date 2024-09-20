@@ -82,7 +82,7 @@
    - Rachel [Blog](https://handy-raja-adf.notion.site/Week-2-47c00cdf3eaa4b52812fb794050280b8?pvs=4), [Sketch](https://editor.p5js.org/rachelshin.works/full/Wzgaf2UJu)
    - Ray [Blog](https://editor.p5js.org/RayRayRule/sketches/Dm_-iu6iJ), [Sketch](https://changeable-shock-cef.notion.site/Intro-to-Comp-Media-6a521da6bfa8427688e9fd594512d96e?pvs=4)
    - Julia [Blog](https://adaptable-uncle-778.notion.site/Week-2-103bda527a508064a1bbcf31b64b5348?pvs=4), [Sketch](https://editor.p5js.org/jmy-k/sketches/0yawUDjBh)
-   - Yilin
+   - Yilin [Blog] (), [Sketch] (https://editor.p5js.org/yy4724/sketches/KD7fpIuhA)
 
 
 ## Week 1
