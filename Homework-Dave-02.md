@@ -55,7 +55,7 @@
  
 #### Homework Links: 1 Sketch Per Pair *Note be sure to do a Blog post about your experience with your homework*
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
-   * Junqi Zhang -- [Title of Blog Post](Link to Blog Post), [catch the bouncing ball](https://editor.p5js.org/JaceyLynn/sketches/5YE0aOAJR)
+   * Junqi Zhang -- [Blog Post](https://fuzzy-mask-71e.notion.site/Intro-to-Comp-Media-6fc8064ff5674186967266ebe722e216), [catch the bouncing ball](https://editor.p5js.org/JaceyLynn/sketches/5YE0aOAJR)
 
 
 ***
