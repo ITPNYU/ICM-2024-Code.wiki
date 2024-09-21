@@ -21,6 +21,8 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   - Amelia Yang : What is the difference between using 'var' and 'let'?
+
 
 ***
  
