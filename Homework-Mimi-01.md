@@ -29,6 +29,7 @@
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
    * LUNA PARK -- [Pair project blog](https://www.notion.so/Week-3-5552618b46fe45f1ab3b589fc2cf555d), [BULB](https://editor.p5js.org/LUNAPARK1/sketches/evj4ivs-3) 
+   * Amelia Yang -- [Week03](https://amelia-itp.cargo.site/icm-03), [Tree or Apple?](https://editor.p5js.org/Amelia_Yang/sketches/ccCZFqJq7)
 # Week 2
 
 * RESOURCES FROM CLASS:
