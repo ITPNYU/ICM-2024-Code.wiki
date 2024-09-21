@@ -51,7 +51,7 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
-   - Junqi Zhang : How to make the ball moving in circle?
+   - Junqi Zhang : How to make the ball move in circle?
 
  
 #### Homework Links: 1 Sketch Per Pair *Note be sure to do a Blog post about your experience with your homework*
