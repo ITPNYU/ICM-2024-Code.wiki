@@ -26,7 +26,7 @@
    - Nun [Blog](https://www.google.com/), [Title of Sketch](https://editor.p5js.org/)
    - Billy 
    - Jin 
-   - Alyssa 
+   - Alyssa [Blog] (https://alyssaitp.wordpress.com/2024/09/22/icm-week-3/) [Sketch] (https://editor.p5js.org/alyssakalbus/sketches/tjTkrTrUi)
    - Julia
    - Sammy
    - Sofia
