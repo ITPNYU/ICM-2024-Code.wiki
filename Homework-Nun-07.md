@@ -31,7 +31,7 @@
    - Sammy
    - Sofia
    - Ian 
-   - Rachel 
+   - Rachel [Blog](https://handy-raja-adf.notion.site/Week-3-044fb016f780461fb57ecdbf657970f4?pvs=4), [Sketch](https://editor.p5js.org/rachelshin.works/full/7iXVFoOqT)
    - Ray 
    - Julia 
    - Yilin
