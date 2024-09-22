@@ -22,7 +22,7 @@
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    -  Sana - Let's say your cursor becomes an object (i.e. circle) based on a conditional statement. The goal is that every time you mouse press, the same circle object as the cursor is left on the canvas. WITHOUT leaving a trail of the cursor. How and where would you code the background for this effect?
-   -
+   - Queenie - When trying to combine my partner's code with mine, I realized that a section of my partner's code, even though written exactly wasn't showing up when I combined the two codes together... Why isn't the worm appearing after clicking six apples in my code? I’m tracking the apple clicks using appletotal, and when it reaches 6, I set worm = true, which is supposed to trigger the worm to appear. However, the worm doesn't show up, and it seems like the click count isn't updating as expected beyond a certain point.
  
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
