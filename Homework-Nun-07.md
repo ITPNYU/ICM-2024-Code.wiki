@@ -29,7 +29,7 @@
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/09/22/icm-week-3/), [Sketch](https://editor.p5js.org/alyssakalbus/sketches/tjTkrTrUi)
    - Julia
    - Sammy
-   - Sofia [Sketch](https://editor.p5js.org/spss-ssps/sketches/lL6zW02p6)
+   - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4)[Sketch](https://editor.p5js.org/spss-ssps/sketches/lL6zW02p6)
    - Ian 
    - Rachel [Blog](https://handy-raja-adf.notion.site/Week-3-044fb016f780461fb57ecdbf657970f4?pvs=4), [Sketch](https://editor.p5js.org/rachelshin.works/full/7iXVFoOqT)
    - Ray 
