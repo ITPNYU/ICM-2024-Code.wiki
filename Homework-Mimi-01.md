@@ -34,6 +34,7 @@
    * Yafira Martinez & Marven Ma -- [bouncing ball mini game](https://editor.p5js.org/electrocute/sketches/uJqxP5SG-)
    * Jinnie Shim -- [Collaborative Sketch Blog Post](https://berry-forest-8c7.notion.site/ICM-Assignment-03-107e8d2bab5d8047a7a8fc60af2323c4?pvs=4), [Click Here If You Dare](https://editor.p5js.org/Chris-ITP/sketches/7e5UzxDys)
    * Will Xuan --[Collaborative Sketch](https://editor.p5js.org/willxuan99/sketches/XLS-dG8CT), [blog](https://060047.cargo.site/week3icm)
+   * Audrey Oh - [BULB](https://editor.p5js.org/LUNAPARK1/sketches/evj4ivs-3)
 
 # Week 2
 
