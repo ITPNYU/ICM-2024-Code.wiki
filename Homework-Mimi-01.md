@@ -32,7 +32,7 @@
    * Amelia Yang -- [Week03](https://amelia-itp.cargo.site/icm-03), [Tree or Apple?](https://editor.p5js.org/Amelia_Yang/sketches/ccCZFqJq7)
    * Ping Lin -- [Week 3](https://natural-origami-7df.notion.site/Week-3-106e2a2097058055a32cd92bb4ca370c?pvs=4), [Light Switch ](https://editor.p5js.org/pinglin/sketches/J0JpY8oHS)
    * Yafira Martinez & Marven Ma -- [bouncing ball mini game](https://editor.p5js.org/electrocute/sketches/uJqxP5SG-)
-   * Jinnie Shim -- [Collaborative Sketch](https://berry-forest-8c7.notion.site/ICM-Assignment-03-107e8d2bab5d8047a7a8fc60af2323c4?pvs=4), [Click Here If You Dare](https://editor.p5js.org/Chris-ITP/sketches/7e5UzxDys)
+   * Jinnie Shim -- [Collaborative Sketch Blog Post](https://berry-forest-8c7.notion.site/ICM-Assignment-03-107e8d2bab5d8047a7a8fc60af2323c4?pvs=4), [Click Here If You Dare](https://editor.p5js.org/Chris-ITP/sketches/7e5UzxDys)
 
 
 # Week 2
