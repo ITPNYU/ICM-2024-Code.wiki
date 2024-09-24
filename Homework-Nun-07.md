@@ -26,7 +26,7 @@ Q2: When encountering objects with complex shapes, it's hard to tell p5 "do some
 
 * ASSIGNMENT LINKS
    - Nun [Blog](https://www.google.com/), [Title of Sketch](https://editor.p5js.org/)
-   - Billy 
+   - Billy || [Sketch](https://editor.p5js.org/billybil30/sketches/O3F3UAaEx)
    - Jin 
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/09/22/icm-week-3/), [Sketch](https://editor.p5js.org/alyssakalbus/sketches/tjTkrTrUi)
    - Julia [Blog](https://adaptable-uncle-778.notion.site/Week-3-Bad-Color-Painting-0b5237aa8fa14e2192fc836af8a52f23?pvs=4), [Sketch](https://editor.p5js.org/jmy-k/sketches/NuuBazM10)
