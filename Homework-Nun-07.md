@@ -29,7 +29,7 @@ Q2: When encountering objects with complex shapes, it's hard to tell p5 "do some
    - Billy 
    - Jin 
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/09/22/icm-week-3/), [Sketch](https://editor.p5js.org/alyssakalbus/sketches/tjTkrTrUi)
-   - Julia
+   - Julia [Blog](https://adaptable-uncle-778.notion.site/Week-3-Bad-Color-Painting-0b5237aa8fa14e2192fc836af8a52f23?pvs=4), [Sketch](https://editor.p5js.org/jmy-k/sketches/NuuBazM10)
    - Sammy
    - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [Sketch](https://editor.p5js.org/spss-ssps/sketches/lL6zW02p6)
    - Ian 
