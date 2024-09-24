@@ -31,7 +31,7 @@
    * LUNA PARK -- [Pair project blog](https://www.notion.so/Week-3-5552618b46fe45f1ab3b589fc2cf555d), [BULB](https://editor.p5js.org/LUNAPARK1/sketches/evj4ivs-3) 
    * Amelia Yang -- [Week03](https://amelia-itp.cargo.site/icm-03), [Tree or Apple?](https://editor.p5js.org/Amelia_Yang/sketches/ccCZFqJq7)
    * Ping Lin -- [Week 3](https://natural-origami-7df.notion.site/Week-3-106e2a2097058055a32cd92bb4ca370c?pvs=4), [Light Switch ](https://editor.p5js.org/pinglin/sketches/J0JpY8oHS)
-   * Yafira Martinez & Marven Ma -- [bouncing ball mini game](https://editor.p5js.org/electrocute/sketches/uJqxP5SG-)
+   * Yafira Martinez & Marven Ma -- [bouncing ball mini game](https://editor.p5js.org/electrocute/sketches/uJqxP5SG-), [blog post](https://electrocuteitp.wordpress.com/2024/09/24/pair-programming-with-marven-ma-bounce-ball-mini-game-in-p5-js/)
    * Jinnie Shim -- [Collaborative Sketch Blog Post](https://berry-forest-8c7.notion.site/ICM-Assignment-03-107e8d2bab5d8047a7a8fc60af2323c4?pvs=4), [Click Here If You Dare](https://editor.p5js.org/Chris-ITP/sketches/7e5UzxDys)
    * Will Xuan --[Collaborative Sketch](https://editor.p5js.org/willxuan99/sketches/XLS-dG8CT), [blog](https://060047.cargo.site/week3icm)
    * Audrey Oh - [BULB](https://editor.p5js.org/LUNAPARK1/sketches/evj4ivs-3)
