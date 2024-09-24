@@ -58,7 +58,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
    * Junqi Zhang -- [Blog Post](https://fuzzy-mask-71e.notion.site/Intro-to-Comp-Media-6fc8064ff5674186967266ebe722e216), [catch the bouncing ball](https://editor.p5js.org/JaceyLynn/sketches/5YE0aOAJR)
    * Tina Yu -- [WEEK 3 BLOG](https://tinayuitp.notion.site/week-3-afcf3b63fce34ed6991ac103297fc77a?pvs=4),[WEEK 3 PROJECT](https://editor.p5js.org/tinaaayu/sketches/jpxNKdVUv)
-
+   * Michael Culleton -- [Comp Media Week 3](https://miro.com/app/board/uXjVKikLceg=/?share_link_id=935984245993), [Noise Coloring](https://editor.p5js.org/glaseagle/sketches/gEvozZkSo) 
 ***
 
 ## Week 2 - Thursday, September 12 (HW Due Sept 18, 11:59pm)
