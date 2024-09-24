@@ -71,7 +71,7 @@ Q2: When encountering objects with complex shapes, it's hard to tell p5 "do some
    - Ray [Blog](https://changeable-shock-cef.notion.site/W3-Choice-10a8f8dcfe95801f967df29e8fccda10?pvs=4)
 [Sketch](https://editor.p5js.org/RayRayRule/sketches/fhhJ4rCHO)
    - Julia X [Blog](https://www.notion.so/ICM-adb55c297b2e475cbf21267229297119?pvs=4), [Sketch](https://editor.p5js.org/Jdx7635/sketches/P2TM0nahK)
-   - Yilin
+   - Yilin [sketch (in progress)](https://editor.p5js.org/yy4724/sketches/s1U4qN8R6)
 
 ## Week 2
 ### Resources from class:
