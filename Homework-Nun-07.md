@@ -23,8 +23,7 @@
    - Ray: 
 Q1: Is there a way for mobile phone users to touch the screen and initiate an event? "touchStarted()" seems to be the code I'm looking for, but when I tried it, it didn't work.
 Q2: When encountering objects with complex shapes, it's hard to tell p5 "do something when the mouse pressed this shape", is there a code designed for this purpose? I've found p5.element.mousePressed, but it seems to only work on p5 elements, instead of all objects on the sketch.
-
-Yilin: how to set that when click/ pressed at certain mouseY value (0-60; 120-180; 240-300, etc) draw image 1; if click on other mouseY value, draw image 2? (for my sketch wip)
+   - Yilin: how to set that when click/ pressed at certain mouseY value (0-60; 120-180; 240-300, etc) draw image 1; if click on other mouseY value, draw image 2? (for my sketch wip)
 
 * ASSIGNMENT LINKS
    - Nun [Blog](https://www.google.com/), [Title of Sketch](https://editor.p5js.org/)
