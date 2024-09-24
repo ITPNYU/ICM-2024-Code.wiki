@@ -239,3 +239,57 @@ and how you used the model.
 - WATCH • [Coding Train Videos
   4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   about loops ~25min
+
+## Week 4 • Sept 24 • Repetition with Loops
+
+### In class
+
+- Share our homework
+- More with conditional statements
+- Introduction to loops
+- Creative coding examples
+
+### Resources
+
+- [Week 4 Syllabus
+  Resources](https://github.com/ITPNYU/ICM-2024-Code/blob/master/weeks/04_loops.md)
+- [Nested For Loop Visualization Designed and Coded by Roy
+  Yang](https://editor.p5js.org/Mustard-Roy/full/QHkGnGqtx)
+
+### Examples
+
+- [bouncing ball](https://editor.p5js.org/enickles/sketches/FvkPAkscQ)
+- [anatomy of a for loop](https://editor.p5js.org/enickles/sketches/hzxDSjtgH)
+- [drawing columns with a for loop - counting by
+  columns](https://editor.p5js.org/enickles/sketches/3eAzftLS5)
+- [drawing columns with a for loop - counting by
+  pixels](https://editor.p5js.org/enickles/sketches/GMUYJiPf5)
+- [Test Pattern by Ryoji Ikeda](https://www.ryojiikeda.com/project/testpattern/)
+  ([video](https://www.youtube.com/watch?v=jCR7KJQtwGE)) | [Generative Digital
+  by Tyler Hobbs](https://tylerxhobbs.com/selected-works/generative-digital/1) |
+  [Daily Art from Saskia Freeke](https://sasj.nl/portfolio/daily/) | [Shimmer by
+  Dave
+  Whyte](https://feralfile.com/artworks/shimmer-2nu?fromExhibition=social-codes-pcl)
+  | [Quarantena generativa {2020} by Anna
+  Carreras](https://www.annacarreras.com/quarantena-generativa/)
+
+### Assignment due the night before our next class
+
+- PRACTICE • [Week 4
+  Worksheet](https://docs.google.com/document/d/11mYCn4Wt6wyqojwWV4LXShov5iqClxSOulFeFWpjCt0/edit)
+- CREATE • PATTERNS
+  - We humans have a tendency to look for patterns everywhere. We see patterns in nature and on the urban streets of New York. We rely on patterns we’ve detected in life to make predictions and acquire knowledge. Computation is all about patterns.
+  - Observe, both outside (your surroundings) and inside (your history of thoughts and feelings), make a sketch about a specific pattern you find.
+  - Get creative. Think about how you can tell the unique story of the pattern using code.
+  - Submit on [our homework form](https://forms.gle/6W29Go6EjeHbt8vC8). Due the night before our next class.
+- WATCH
+  - [Coding Train Videos
+    5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+    about functions and [Videos
+    7.1-7.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+    about arrays ~55 min
+  - [A Brief Introduction to Debugging Parts
+    1-4](https://vimeo.com/channels/debugging) (p5 is not mentioned, but these
+    tips are universal for all programming languages!) ~15min
+- READ • p5 Tutorial: [A Field Guide to
+  Debugging](https://archive.p5js.org/learn/debugging.html)
