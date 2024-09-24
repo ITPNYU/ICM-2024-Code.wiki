@@ -33,7 +33,7 @@
    * Ping Lin -- [Week 3](https://natural-origami-7df.notion.site/Week-3-106e2a2097058055a32cd92bb4ca370c?pvs=4), [Light Switch ](https://editor.p5js.org/pinglin/sketches/J0JpY8oHS)
    * Yafira Martinez & Marven Ma -- [bouncing ball mini game](https://editor.p5js.org/electrocute/sketches/uJqxP5SG-)
    * Jinnie Shim -- [Collaborative Sketch Blog Post](https://berry-forest-8c7.notion.site/ICM-Assignment-03-107e8d2bab5d8047a7a8fc60af2323c4?pvs=4), [Click Here If You Dare](https://editor.p5js.org/Chris-ITP/sketches/7e5UzxDys)
-
+   * Will Xuan --[Collaborative Sketch](https://editor.p5js.org/willxuan99/sketches/XLS-dG8CT), [blog](https://060047.cargo.site/week3icm)
 
 # Week 2
 
