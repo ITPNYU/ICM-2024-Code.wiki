@@ -20,7 +20,9 @@
    * (Optional) Review [Conditionals 3.1-3.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr 
       * Getting Started with p5: Chapter 5 (Response). 
 * ASK
-   - Name (optional) -- Question
+   - Ray: 
+Q1: Is there a way for mobile phone users to touch the screen and initiate an event? "touchStarted()" seems to be the code I'm looking for, but when I tried it, it didn't work.
+Q2: When encountering objects with complex shapes, it's hard to tell p5 "do something when the mouse pressed this shape", is there a code designed for this purpose? I've found p5.element.mousePressed, but it seems to only work on p5 elements, instead of all objects on the sketch.
 
 * ASSIGNMENT LINKS
    - Nun [Blog](https://www.google.com/), [Title of Sketch](https://editor.p5js.org/)
