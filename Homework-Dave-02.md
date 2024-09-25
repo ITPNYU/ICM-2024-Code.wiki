@@ -61,7 +61,7 @@
    * Michael Culleton -- [Comp Media Week 3](https://miro.com/app/board/uXjVKikLceg=/?share_link_id=935984245993), [Noise Coloring](https://editor.p5js.org/glaseagle/sketches/gEvozZkSo) 
 * Sky Seo -- [Comp Media Week 3](https://sky-itp.cargo.site/computational-media_coding-activities), [Noise and Ball Boundcing](https://editor.p5js.org/seosky0601/sketches/8OxLxh7as) 
 * Keyi Ding -- [ICM Week03](https://editor.p5js.org/kd3262/sketches/BbN8PDWak)
-* Vivian Jia -- [ICM_week3_rollover_chikara](https://editor.p5js.org/Ayanoriri/sketches/bSfo4diXQ)
+* Vivian Jia -- [ICM_week3_rollover_power](https://editor.p5js.org/Ayanoriri/sketches/bSfo4diXQ)
 * Laurel Fang [Week 3 Blog](https://rose-sandalwood-9a8.notion.site/ITP-ICM-Laurel-s-Blog-35522ad86387485e948ec2d35a31167f?pvs=4) [Circle Art](https://editor.p5js.org/tf2103/sketches/CHPL9X1OT)
 ***
 
