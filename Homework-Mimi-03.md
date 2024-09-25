@@ -46,7 +46,6 @@
      }
    }
    ```
-
    - Amanda: [Worksheet 03] Challenge 2 - Q. Starting as mouseOver = false, but it turned out that a rect is already drawn. Is it related to the order across background, mouseOver = false, if conditions, OR other matters? Following is my code. 
 <img width="1100" alt="Screen Shot 2024-09-24 at 9 57 47 pm" src="https://github.com/user-attachments/assets/7335e676-5e96-485f-a22b-d82bb96a26a8">
    - Queenie: Why does the conditional if (x > width && x < 0) never trigger, and how does this affect the behavior of the bouncing ellipse? What would be the correct condition to ensure the ellipse properly reverses direction at the canvas boundaries, and how would this impact the associated fillSpeed adjustment?
