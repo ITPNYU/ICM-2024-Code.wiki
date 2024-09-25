@@ -51,7 +51,8 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
-   - Junqi Zhang : How to make the ball move in circle?
+   - Junqi Zhang : How to make the ball move in a circle?
+   - Vivian Jia : For documentation purposes, is there a way to programmatically capture a GIF or image created in p5.js and download it directly from the sketch?
 
  
 #### Homework Links: 1 Sketch Per Pair *Note be sure to do a Blog post about your experience with your homework*
@@ -61,7 +62,7 @@
    * Michael Culleton -- [Comp Media Week 3](https://miro.com/app/board/uXjVKikLceg=/?share_link_id=935984245993), [Noise Coloring](https://editor.p5js.org/glaseagle/sketches/gEvozZkSo) 
 * Sky Seo -- [Comp Media Week 3](https://sky-itp.cargo.site/computational-media_coding-activities), [Noise and Ball Boundcing](https://editor.p5js.org/seosky0601/sketches/8OxLxh7as) 
 * Keyi Ding -- [ICM Week03](https://editor.p5js.org/kd3262/sketches/BbN8PDWak)
-* Vivian Jia -- [ICM_week3_rollover_power](https://editor.p5js.org/Ayanoriri/sketches/bSfo4diXQ)
+* Vivian Jia -- [ICM_week3_blog](https://www.notion.so/scrollover-POWER-10c4b775fd2d80208f05e3ed8725174b?pvs=4)[ICM_week3_rollover_power](https://editor.p5js.org/Ayanoriri/sketches/bSfo4diXQ)
 * Laurel Fang [Week 3 Blog](https://rose-sandalwood-9a8.notion.site/ITP-ICM-Laurel-s-Blog-35522ad86387485e948ec2d35a31167f?pvs=4) [Circle Art](https://editor.p5js.org/tf2103/sketches/CHPL9X1OT)
 ***
 
