@@ -30,7 +30,7 @@
 
  
 #### Homework Links: 1 Sketch Per Pair
-   * Sana & Queenie project [Choose Your Seed](https://editor.p5js.org/saalimoo/sketches/4K8_xQs_W) | Sana blog - [Suspicions Confirmed](https://saalimohamed17.wixsite.com/portfolio/post/suspicions-confirmed), [Title of Sketch](Link to Code) -- any other comments
+   * Sana & Queenie project [Choose Your Seed](https://editor.p5js.org/saalimoo/sketches/4K8_xQs_W) | Sana blog - [Suspicions Confirmed](https://saalimohamed17.wixsite.com/portfolio/post/suspicions-confirmed), Queenie's blog - [6 hours of debugging](https://queeniehsiao.notion.site/6-hours-of-debugging-aa9e9b21732f4115bc96f1658ebce587?pvs=4)
    * Devan & B's project [Give it a try](https://editor.p5js.org/dkitp/sketches/Y5UDdEgib) | B's blog - [Embracing constraints and limitations](https://www.bethanylwu.com/nyu-itp/icm-week3)
 
 ***
