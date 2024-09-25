@@ -271,7 +271,7 @@ and how you used the model.
   Dave
   Whyte](https://feralfile.com/artworks/shimmer-2nu?fromExhibition=social-codes-pcl)
   | [Quarantena generativa {2020} by Anna
-  Carreras](https://www.annacarreras.com/quarantena-generativa/)
+  Carreras](https://www.annacarreras.com/quarantena-generativa/) | [流れのパターン / Patterns of Flow group exhibition on Feral File (2024)](https://feralfile.com/exhibitions/liu-renopatan-patterns-of-flow-nhk) 
 
 ### Assignment due the night before our next class
 
