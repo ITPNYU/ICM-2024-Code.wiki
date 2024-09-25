@@ -51,9 +51,6 @@
 <img width="1100" alt="Screen Shot 2024-09-24 at 9 57 47 pm" src="https://github.com/user-attachments/assets/7335e676-5e96-485f-a22b-d82bb96a26a8">
    - Queenie: Why does the conditional if (x > width && x < 0) never trigger, and how does this affect the behavior of the bouncing ellipse? What would be the correct condition to ensure the ellipse properly reverses direction at the canvas boundaries, and how would this impact the associated fillSpeed adjustment?
 
-
-   
-
  
 #### Homework Links: 1 Sketch Per Pair
    * Sana & Queenie project [Choose Your Seed](https://editor.p5js.org/saalimoo/sketches/4K8_xQs_W) | Sana blog - [Suspicions Confirmed](https://saalimohamed17.wixsite.com/portfolio/post/suspicions-confirmed), Queenie's blog - [6 hours of debugging](https://queeniehsiao.notion.site/6-hours-of-debugging-aa9e9b21732f4115bc96f1658ebce587?pvs=4)
