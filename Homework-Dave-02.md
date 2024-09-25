@@ -60,7 +60,7 @@
    * Tina Yu -- [WEEK 3 BLOG](https://tinayuitp.notion.site/week-3-afcf3b63fce34ed6991ac103297fc77a?pvs=4),[WEEK 3 PROJECT](https://editor.p5js.org/tinaaayu/sketches/jpxNKdVUv)
    * Michael Culleton -- [Comp Media Week 3](https://miro.com/app/board/uXjVKikLceg=/?share_link_id=935984245993), [Noise Coloring](https://editor.p5js.org/glaseagle/sketches/gEvozZkSo) 
 * Sky Seo -- [Comp Media Week 3](https://sky-itp.cargo.site/computational-media_coding-activities), [Noise and Ball Boundcing](https://editor.p5js.org/seosky0601/sketches/8OxLxh7as) 
-* Keyi Ding -- [ICM Week0](https://editor.p5js.org/kd3262/sketches/BbN8PDWak)
+* Keyi Ding -- [ICM Week03](https://editor.p5js.org/kd3262/sketches/BbN8PDWak)
 ***
 
 ***
