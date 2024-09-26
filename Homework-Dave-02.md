@@ -67,7 +67,7 @@
 * Laurel Fang [Week 3 Blog](https://rose-sandalwood-9a8.notion.site/ITP-ICM-Laurel-s-Blog-35522ad86387485e948ec2d35a31167f?pvs=4) [Circle Art](https://editor.p5js.org/tf2103/sketches/CHPL9X1OT)
 * Yao Zhang -- [Week3](https://editor.p5js.org/yaoooo11/sketches/Bao5LMv7H)
 * Olivia Lee -- [Week 3](https://docblog-olee.glitch.me/icm/week3/), [PoolSlider](https://editor.p5js.org/oliviaemlee/sketches/OmTgEU4u5)
-*Jenn Choi -- [Week3]https://editor.p5js.org/wonjchoi313/sketches/-sJCV_-II
+* Jenn Choi -- [Week3]https://editor.p5js.org/wonjchoi313/sketches/-sJCV_-II
 * Siming Lu--[Week3](https://siminglu.notion.site/Week-4-e19f57546440427387f6e3b79cddba94?pvs=4),[HW3](https://editor.p5js.org/Siming2024/sketches/wtwZ5_UV_)
 * Rajeshwari Kotwal -- [WEEK 3 BLOG](https://shocking-opinion-a98.notion.site/10a256368d454aee99b7318a7769a3d3?v=10c56ea68e858090ba26000cc1ef9b6e&pvs=4),  [WEEK 3 Assignment](https://editor.p5js.org/RajKotwal/sketches/0Fo4WRVJj)
 * Luna Chen -- [Week 3](https://lunachen-itp-nyu.notion.site/Week-3-Bouncing-Ball-Exercise-10d71a8a396f8087afe4ce2299ac5297), [Bounce ball](https://editor.p5js.org/LunaChen/sketches/sGJG7qhKf)
