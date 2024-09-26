@@ -65,6 +65,7 @@
 * Vivian Jia -- [ICM_week3_blog](https://www.notion.so/scrollover-POWER-10c4b775fd2d80208f05e3ed8725174b?pvs=4),[ICM_week3_rollover_power](https://editor.p5js.org/Ayanoriri/sketches/bSfo4diXQ)
 * Laurel Fang [Week 3 Blog](https://rose-sandalwood-9a8.notion.site/ITP-ICM-Laurel-s-Blog-35522ad86387485e948ec2d35a31167f?pvs=4) [Circle Art](https://editor.p5js.org/tf2103/sketches/CHPL9X1OT)
 * Yao Zhang -- [Week3](https://editor.p5js.org/yaoooo11/sketches/Bao5LMv7H)
+*Jenn Choi -- [Week3]https://editor.p5js.org/wonjchoi313/sketches/-sJCV_-II
 ***
 
 ***
