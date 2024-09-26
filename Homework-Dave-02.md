@@ -53,6 +53,7 @@
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Junqi Zhang : How to make the ball move in a circle?
    - Vivian Jia : For documentation purposes, is there a way to programmatically capture a GIF or image created in p5.js and download it directly from the sketch?
+   - Luna Chen : How can I make a object rotate round another moving object?
 
  
 #### Homework Links: 1 Sketch Per Pair *Note be sure to do a Blog post about your experience with your homework*
@@ -69,6 +70,7 @@
 *Jenn Choi -- [Week3]https://editor.p5js.org/wonjchoi313/sketches/-sJCV_-II
 * Siming Lu--[Week3](https://siminglu.notion.site/Week-4-e19f57546440427387f6e3b79cddba94?pvs=4),[HW3](https://editor.p5js.org/Siming2024/sketches/wtwZ5_UV_)
 * Rajeshwari Kotwal -- [WEEK 3 BLOG](https://shocking-opinion-a98.notion.site/10a256368d454aee99b7318a7769a3d3?v=10c56ea68e858090ba26000cc1ef9b6e&pvs=4),  [WEEK 3 Assignment](https://editor.p5js.org/RajKotwal/sketches/0Fo4WRVJj)
+* Luna Chen -- [Week 3](https://lunachen-itp-nyu.notion.site/Week-3-Bouncing-Ball-Exercise-10d71a8a396f8087afe4ce2299ac5297), [Bounce ball](https://editor.p5js.org/LunaChen/sketches/sGJG7qhKf)
 ***
 
 ***
