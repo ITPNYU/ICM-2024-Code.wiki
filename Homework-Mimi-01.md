@@ -36,6 +36,7 @@
    * Will Xuan --[Collaborative Sketch](https://editor.p5js.org/willxuan99/sketches/XLS-dG8CT), [blog](https://060047.cargo.site/week3icm)
    * Audrey Oh - [BULB](https://editor.p5js.org/LUNAPARK1/sketches/evj4ivs-3)
    * Chris Toh - [Click Here If You Dare Blog Post](https://cautious-pine-5c5.notion.site/ICM-Week-3-10b641f8a5e680e9a2a0f3fbed99178f?pvs=4)
+   * Ranjani - [pick your drink](https://editor.p5js.org/ranjanir/sketches/2nQYrxVpo)
 
 # Week 2
 
