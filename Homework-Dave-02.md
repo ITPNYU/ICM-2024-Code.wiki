@@ -67,7 +67,7 @@
 * Yao Zhang -- [Week3](https://editor.p5js.org/yaoooo11/sketches/Bao5LMv7H)
 * Olivia Lee -- [Week 3](https://docblog-olee.glitch.me/icm/week3/), [PoolSlider](https://editor.p5js.org/oliviaemlee/sketches/OmTgEU4u5)
 *Jenn Choi -- [Week3]https://editor.p5js.org/wonjchoi313/sketches/-sJCV_-II
-* Rajeshwari Kotwal -- [WEEK 3 BLOG](https://shocking-opinion-a98.notion.site/10a256368d454aee99b7318a7769a3d3?v=10c56ea68e858090ba26000cc1ef9b6e&pvs=4) [WEEK 3 Assignment](https://editor.p5js.org/RajKotwal/sketches/0Fo4WRVJj)
+* Rajeshwari Kotwal -- [WEEK 3 BLOG](https://shocking-opinion-a98.notion.site/10a256368d454aee99b7318a7769a3d3?v=10c56ea68e858090ba26000cc1ef9b6e&pvs=4),  [WEEK 3 Assignment](https://editor.p5js.org/RajKotwal/sketches/0Fo4WRVJj)
 ***
 
 ***
