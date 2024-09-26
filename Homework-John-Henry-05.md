@@ -335,12 +335,14 @@ What could the code look like?
 ### Patterns with Loops
 
 - Resources :
+
   - [Week 4 Syllabus Resources](https://github.com/ITPNYU/ICM-2024-Code/blob/master/weeks/04_loops.md)
+
   - [Nested For Loop Visualization Designed and Coded by Roy Yang](https://editor.p5js.org/Mustard-Roy/full/QHkGnGqtx)
 
-Remix in class
+  - [p5 Tutorial: A Field Guide to Debugging](https://archive.p5js.org/learn/debugging.html)
 
-- [Repetition: Loops Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/04_loops.md)
+  - [Repetition: Loops Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/04_loops.md)
 
 ### Assignment due the night before our next class:
 
