@@ -66,8 +66,8 @@
 * Laurel Fang [Week 3 Blog](https://rose-sandalwood-9a8.notion.site/ITP-ICM-Laurel-s-Blog-35522ad86387485e948ec2d35a31167f?pvs=4) [Circle Art](https://editor.p5js.org/tf2103/sketches/CHPL9X1OT)
 * Yao Zhang -- [Week3](https://editor.p5js.org/yaoooo11/sketches/Bao5LMv7H)
 * Olivia Lee -- [Week 3](https://docblog-olee.glitch.me/icm/week3/), [PoolSlider](https://editor.p5js.org/oliviaemlee/sketches/OmTgEU4u5)
-
 *Jenn Choi -- [Week3]https://editor.p5js.org/wonjchoi313/sketches/-sJCV_-II
+* Rajeshwari Kotwal -- [WEEK 3 Assignment](https://editor.p5js.org/RajKotwal/sketches/0Fo4WRVJj)
 ***
 
 ***
