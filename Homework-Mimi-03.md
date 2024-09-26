@@ -57,7 +57,7 @@
    * Devan & B's project [Give it a try](https://editor.p5js.org/dkitp/sketches/Y5UDdEgib) | B's blog - [Embracing constraints and limitations](https://www.bethanylwu.com/nyu-itp/icm-week3), Devan's blog - [simplify simplify simplify (week 3)](https://devankws.notion.site/simplify-simplify-simplify-week-3-1089b20083398077bba9db70825f7565)
   * Amanda && Fatma: [Blind Fate](https://editor.p5js.org/fatma-hashimi/sketches/M_Opoy-b2) | Amanda's blog - [[Blind fate - pair coding with Fatma]](https://www.notion.so/Week-3-Blind-fate-pair-coding-with-Fatma-10c921b65a5180e09cd9df6d627997d0?pvs=4)
   * Noah & Taigen: [Snake Ball](https://editor.p5js.org/nbdorazio/sketches/Z0MYhd21p)| Taigen's blog -[Watch, read, learn, run code](https://slash-emu-5ca.notion.site/Week-3-Watch-read-learn-run-code-10c154fb8e57808a8d54e115c3ceb686?pvs=4)
-  * Mark & Xueyu: [Finding the way back](https://editor.p5js.org/mc5859/sketches/l0Y55pKcs) | Xueyu's blog - [find the way back](https://xueyuli.notion.site/WEEK-3-0f4ac4108f574e93a585cfc7047bd1e1?pvs=4)
+  * Mark & Xueyu: [Finding the way back](https://editor.p5js.org/mc5859/sketches/l0Y55pKcs) | Xueyu's blog - [find the way back](https://xueyuli.notion.site/WEEK-3-0f4ac4108f574e93a585cfc7047bd1e1?pvs=4) | [Mark's blog](https://lush-drop-67e.notion.site/ICM-W3-Lab-b42f3494af98475ebdaaac4cfb5694ca?pvs=74)
 
 
 
