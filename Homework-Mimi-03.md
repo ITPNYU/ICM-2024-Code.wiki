@@ -49,6 +49,7 @@
    - Amanda: [Worksheet 03] Challenge 2 - Q. Starting as mouseOver = false, but it turned out that a rect is already drawn. Is it related to the order across background, mouseOver = false, if conditions, OR other matters? Following is my code. <img width="1100" alt="Screen Shot 2024-09-24 at 9 57 47 pm" src="https://github.com/user-attachments/assets/7335e676-5e96-485f-a22b-d82bb96a26a8">
    - Queenie: Why does the conditional if (x > width && x < 0) never trigger, and how does this affect the behavior of the bouncing ellipse? What would be the correct condition to ensure the ellipse properly reverses direction at the canvas boundaries, and how would this impact the associated fillSpeed adjustment?
    - Devan: Still really stumped on worksheet question #2 -- using != to update a variable that stores whether the rectangle is visible or not makes sense to me, but I'm not clear on how to implement it without breaking the nested if() statements that the rest of the sketch is relying on.
+- Mark: Are creating separate functions a type of encapsulation? In the context of object-oriented programming.
 
  
 #### Homework Links: 1 Sketch Per Pair
