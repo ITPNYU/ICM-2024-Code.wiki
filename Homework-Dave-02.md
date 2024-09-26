@@ -4,6 +4,8 @@
 * RESOURCES FROM CLASS:
    * [Class Notes](https://colonelpanix.notion.site/ICM-Fall-2024-Week-4-Transformations-10d1fa2e49d980b6bb06e556988cd624)
 
+   * [Rotate Example](https://editor.p5js.org/des8963/sketches/qVt3FPRgC)
+
    * [Loop examples and Review of Last Week](https://colonelpanix.notion.site/Loop-Examples-10c1fa2e49d9805c9f41c432c46ca62f)
      
 * TEST YOURSELF: Complete [Worksheet 4](https://docs.google.com/document/d/14C0IY7rfsHoL-tyDLzQobvmi2C0x5SLn/edit#heading=h.gjdgxs)
