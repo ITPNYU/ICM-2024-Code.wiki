@@ -71,6 +71,7 @@
 * Siming Lu--[Week3](https://siminglu.notion.site/Week-4-e19f57546440427387f6e3b79cddba94?pvs=4),[HW3](https://editor.p5js.org/Siming2024/sketches/wtwZ5_UV_)
 * Rajeshwari Kotwal -- [WEEK 3 BLOG](https://shocking-opinion-a98.notion.site/10a256368d454aee99b7318a7769a3d3?v=10c56ea68e858090ba26000cc1ef9b6e&pvs=4),  [WEEK 3 Assignment](https://editor.p5js.org/RajKotwal/sketches/0Fo4WRVJj)
 * Luna Chen -- [Week 3](https://lunachen-itp-nyu.notion.site/Week-3-Bouncing-Ball-Exercise-10d71a8a396f8087afe4ce2299ac5297), [Bounce ball](https://editor.p5js.org/LunaChen/sketches/sGJG7qhKf)
+* Han Bao -- [blog](https://hushed-wednesday-c70.notion.site/Week-3-1060cee77fe58036bcedd127f715e015?pvs=4)[Week 3](https://editor.p5js.org/HanBao/sketches/pUj6O7pMA) 
 ***
 
 ***
