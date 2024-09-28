@@ -30,7 +30,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 
 * Sana - [For Loops, My Enemy](https://saalimohamed17.wixsite.com/portfolio/post/for-loops-my-enemy) - password: ITP, [The Leaf](https://editor.p5js.org/saalimoo/sketches/d-VtuYHSd)
-* Queenie -- [Loops and Pattern, kinda cool](https://queeniehsiao.notion.site/Loops-and-Patterns-kinda-cool-10f4c874b6ea8067ab7dcf60b3a9da05?pvs=4], [Patterns](https://editor.p5js.org/qh-archives/sketches/2Jv6Pi-oW)
+* Queenie -- [Loops and Pattern, kinda cool] (https://queeniehsiao.notion.site/Loops-and-Patterns-kinda-cool-10f4c874b6ea8067ab7dcf60b3a9da05?pvs=4], [Patterns](https://editor.p5js.org/qh-archives/sketches/2Jv6Pi-oW)
 
 ***
 
