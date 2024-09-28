@@ -28,7 +28,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 
-*Sana - [For Loops, My Enemy](https://saalimohamed17.wixsite.com/portfolio/post/for-loops-my-enemy) - password: ITP, [The Leaf](https://editor.p5js.org/saalimoo/sketches/d-VtuYHSd)
+* Sana - [For Loops, My Enemy](https://saalimohamed17.wixsite.com/portfolio/post/for-loops-my-enemy) - password: ITP, [The Leaf](https://editor.p5js.org/saalimoo/sketches/d-VtuYHSd)
 
 ***
 
