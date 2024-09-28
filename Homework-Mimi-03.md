@@ -23,6 +23,7 @@
       * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
       * Name (optional): Question
       * Sana: For Question 1.3, why does where you initialize matter? When I initialize x globally, my while loop crashes. When I initialize x in draw, my while loop runs. I also don't understand why my code works for all columns except the first one (rect(0, 0, 10, height)).
+* I want to make sure I understand this correctly. The parameters in a custom function do NOT need to have argument presets / defaults in the code. Instead, you can name parameters that are defined by custom arguments and custom arguments only each time. Is this true?
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
