@@ -25,12 +25,14 @@
 * Sana: For Question 1.3, why does where you initialize matter? When I initialize x globally, my while loop crashes. When I initialize x in draw, my while loop runs. I also don't understand why my code works for all columns except the first one (rect(0, 0, 10, height)).
 * Sana: I want to make sure I understand this correctly. The parameters in a custom function do NOT need to have argument presets / defaults in the code. Instead, you can name parameters that are defined by custom arguments and custom arguments only each time. Is this true?
 * Queenie: Why does the line line(x, y, x + gridSpacing, y + gridSpacing) create diagonal lines, and how would you modify the code to make the lines go in the opposite diagonal direction (from top-right to bottom-left) instead?
+* Devan: My computer can handle the exact scale of my sketch for this week, but if I make the hexagons smaller and more numerous, or make the canvas any larger, it really struggles to run the same logic. Is this a my computer problem, a coding efficiency problem, and/or some combo of the two? Curious about how to approach creating easily scalable sketches that include loops like this, but without over-stressing people's devices on the receiving end.
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 
 * Sana - [For Loops, My Enemy](https://saalimohamed17.wixsite.com/portfolio/post/for-loops-my-enemy) - password: ITP, [The Leaf](https://editor.p5js.org/saalimoo/sketches/d-VtuYHSd)
 * Queenie -- [Loops and Pattern, kinda cool](https://queeniehsiao.notion.site/Loops-and-Patterns-kinda-cool-10f4c874b6ea8067ab7dcf60b3a9da05?pvs=4), [Patterns](https://editor.p5js.org/qh-archives/sketches/2Jv6Pi-oW)
+* Devan - [looking v. seeing (week 4)](https://devankws.notion.site/looking-v-seeing-week-4-10e9b20083398094be7ce2321a322f8e), [HEXAGONS](https://editor.p5js.org/dkitp/sketches/uCMJ8G2TT)
 
 ***
 
