@@ -32,7 +32,7 @@
    - Ian 
    - Rachel
    - Ray
-   - Julia X 
+   - Julia X [Blog], [p5 clock](https://editor.p5js.org/Jdx7635/sketches/djf6qu6bT)
    - Yilin
 
 ## Week 3
