@@ -25,7 +25,7 @@
    - Nun [Blog](https://www.google.com/), [Title of Sketch](https://editor.p5js.org/)
    - Billy
    - Jin 
-   - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/09/29/icm-week-4/) [Up. Down, Left, Right](https://editor.p5js.org/alyssakalbus/sketches/eRzUx_xav)
+   - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/09/29/icm-week-4/), [Up. Down, Left, Right](https://editor.p5js.org/alyssakalbus/sketches/eRzUx_xav)
    - Julia
    - Sammy
    - Sofia
