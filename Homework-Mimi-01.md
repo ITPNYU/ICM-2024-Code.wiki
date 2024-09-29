@@ -26,7 +26,7 @@
 #### Homework Links
    * Marven Ma -- [Title of Blog Post](Link to Blog Post), [Wave](https://editor.p5js.org/MarvenMa/sketches/QfSQciDVQ)
    * Amelia Yang -- [Pattern](https://editor.p5js.org/Amelia_Yang/sketches/3Kl9R88u3)
-   * LUNA PARK -- [WEEK4](ww.notion.so/WEEK-4-110ba5a31b1680b5a977e7acccf81afa)[Pinwheel](https://editor.p5js.org/LUNAPARK1/sketches/hbIdN-6Gq)
+   * LUNA PARK -- [Pinwheel](https://editor.p5js.org/LUNAPARK1/sketches/hbIdN-6Gq)
 ***
 
 # Week 3
