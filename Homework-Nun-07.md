@@ -27,7 +27,7 @@
    - Jin 
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/09/29/icm-week-4/), [Up. Down, Left, Right](https://editor.p5js.org/alyssakalbus/sketches/eRzUx_xav)
    - Julia K [Blog] , [Smiles](https://editor.p5js.org/jmy-k/sketches/YtAEZBnf4)
-   - Sammy
+   - Sammy, [Sketch](https://editor.p5js.org/so939/sketches/Xt2HYASks)
    - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [Woven](https://editor.p5js.org/spss-ssps/sketches/R7uDWRNMF)
    - Ian 
    - Rachel [Bolg](https://handy-raja-adf.notion.site/Week-5-6796312265b544bbbde7807a16ed2c6c?pvs=4), [anonymous strangers](https://editor.p5js.org/rachelshin.works/full/HXl07FiBW)
@@ -64,7 +64,7 @@ Q2: When encountering objects with complex shapes, it's hard to tell p5 "do some
    - Jin 
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/09/22/icm-week-3/), [Sketch](https://editor.p5js.org/alyssakalbus/sketches/tjTkrTrUi)
    - Julia [Blog](https://adaptable-uncle-778.notion.site/Week-3-Bad-Color-Painting-0b5237aa8fa14e2192fc836af8a52f23?pvs=4), [Sketch](https://editor.p5js.org/jmy-k/sketches/NuuBazM10)
-   - Sammy, [https://editor.p5js.org/so939/sketches/Xt2HYASks](Sketch)
+   - Sammy
    - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [Sketch](https://editor.p5js.org/spss-ssps/sketches/lL6zW02p6)
    - Ian 
    - Rachel [Blog](https://handy-raja-adf.notion.site/Week-3-044fb016f780461fb57ecdbf657970f4?pvs=4), [Sketch](https://editor.p5js.org/rachelshin.works/full/7iXVFoOqT)
