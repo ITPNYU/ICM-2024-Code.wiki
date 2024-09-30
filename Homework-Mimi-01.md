@@ -21,7 +21,7 @@
 
 * ASK
       * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
-      * Name (optional): Question
+      * Jinnie Shim: My browser dies time to time. Are there best practices to keep this from happening?
  
 #### Homework Links
    * Marven Ma -- [Title of Blog Post](Link to Blog Post), [Wave](https://editor.p5js.org/MarvenMa/sketches/QfSQciDVQ)
