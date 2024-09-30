@@ -28,7 +28,7 @@
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/09/29/icm-week-4/), [Up. Down, Left, Right](https://editor.p5js.org/alyssakalbus/sketches/eRzUx_xav)
    - Julia
    - Sammy
-   - Sofia
+   - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [Woven](https://editor.p5js.org/spss-ssps/sketches/R7uDWRNMF)
    - Ian 
    - Rachel [Bolg](https://handy-raja-adf.notion.site/Week-5-6796312265b544bbbde7807a16ed2c6c?pvs=4), [anonymous strangers](https://editor.p5js.org/rachelshin.works/full/HXl07FiBW)
    - Ray
