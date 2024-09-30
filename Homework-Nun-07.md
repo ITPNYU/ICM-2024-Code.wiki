@@ -31,7 +31,7 @@
    - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [Woven](https://editor.p5js.org/spss-ssps/sketches/R7uDWRNMF)
    - Ian 
    - Rachel [Bolg](https://handy-raja-adf.notion.site/Week-5-6796312265b544bbbde7807a16ed2c6c?pvs=4), [anonymous strangers](https://editor.p5js.org/rachelshin.works/full/HXl07FiBW)
-   - Ray
+   - Ray [Blog](https://changeable-shock-cef.notion.site/W4-Pattern-1118f8dcfe958070a3e9d87300b65193?pvs=4) [ICM_Week 4_pattern](https://editor.p5js.org/RayRayRule/sketches/aGIFYA3tg)
    - Julia X [Blog](https://www.notion.so/ICM-adb55c297b2e475cbf21267229297119?pvs=4), [p5 clock](https://editor.p5js.org/Jdx7635/sketches/djf6qu6bT)
    - Yilin
 
