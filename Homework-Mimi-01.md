@@ -20,8 +20,8 @@
    - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
 * ASK
-      * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
-      * Jinnie Shim: My browser died time to time doing this week's assignments. Are there best practices to keep this from happening?
+   - Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   - Jinnie Shim: My browser died time to time doing this week's assignments. Are there best practices to keep this from happening?
  
 #### Homework Links
    * Marven Ma -- [Title of Blog Post](Link to Blog Post), [Wave](https://editor.p5js.org/MarvenMa/sketches/QfSQciDVQ)
