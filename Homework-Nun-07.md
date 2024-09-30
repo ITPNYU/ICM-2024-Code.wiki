@@ -30,7 +30,7 @@
    - Sammy
    - Sofia
    - Ian 
-   - Rachel
+   - Rachel [Bolg] (https://handy-raja-adf.notion.site/Week-5-6796312265b544bbbde7807a16ed2c6c?pvs=4), [anonymous strangers] (https://editor.p5js.org/rachelshin.works/full/HXl07FiBW)
    - Ray
    - Julia X [Blog](https://www.notion.so/ICM-adb55c297b2e475cbf21267229297119?pvs=4), [p5 clock](https://editor.p5js.org/Jdx7635/sketches/djf6qu6bT)
    - Yilin
