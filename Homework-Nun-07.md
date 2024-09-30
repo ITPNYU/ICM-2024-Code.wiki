@@ -26,7 +26,7 @@
    - Billy
    - Jin 
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/09/29/icm-week-4/), [Up. Down, Left, Right](https://editor.p5js.org/alyssakalbus/sketches/eRzUx_xav)
-   - Julia
+   - Julia K [Blog] , [Smiles] (https://editor.p5js.org/jmy-k/sketches/YtAEZBnf4)
    - Sammy
    - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [Woven](https://editor.p5js.org/spss-ssps/sketches/R7uDWRNMF)
    - Ian 
