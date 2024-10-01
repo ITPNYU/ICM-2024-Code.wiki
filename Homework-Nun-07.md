@@ -77,7 +77,7 @@
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/09/29/icm-week-4/), [Up. Down, Left, Right](https://editor.p5js.org/alyssakalbus/sketches/eRzUx_xav)
    - Julia K [Blog](https://adaptable-uncle-778.notion.site/Week-4-Smiles-111bda527a5080faa748d61343f5bf35?pvs=4) , [Smiles](https://editor.p5js.org/jmy-k/sketches/YtAEZBnf4)
    - Sammy, [Blog](https://www.notion.so/531a71380c38469898b2962f5aadfcc1?v=34bb1204e6e64854bcc66d3fe3a24814&p=11288751f482808ab076d958f850e584&pm=s),[Sketch](https://editor.p5js.org/so939/sketches/Xt2HYASks)
-   - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [Woven](https://editor.p5js.org/spss-ssps/sketches/R7uDWRNMF)
+   - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [Woven](https://editor.p5js.org/spss-ssps/sketches/V1afuCUgw)
    - Ian 
    - Rachel [Bolg](https://handy-raja-adf.notion.site/Week-5-6796312265b544bbbde7807a16ed2c6c?pvs=4), [anonymous strangers](https://editor.p5js.org/rachelshin.works/full/HXl07FiBW)
    - Ray [Blog](https://changeable-shock-cef.notion.site/W4-Pattern-1118f8dcfe958070a3e9d87300b65193?pvs=4) [ICM_Week 4_pattern](https://editor.p5js.org/RayRayRule/sketches/aGIFYA3tg)
