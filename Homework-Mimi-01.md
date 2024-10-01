@@ -30,6 +30,7 @@
    * Jinnie Shim -- [ICM Assignment 04](https://berry-forest-8c7.notion.site/ICM-Assignment-04-110e8d2bab5d80ae8a69ceec26ac5680?pvs=4), [Infinite Staircase](https://editor.p5js.org/jinnie75/sketches/KeZQTldF_)
    * Will Xuan -- [Pattern](https://editor.p5js.org/willxuan99/sketches/nli99qhqZ), [Blog](https://060047.cargo.site/week4icm)
    * Ranjani -- [Pattern](https://editor.p5js.org/ranjanir/sketches/C-E2sUA1A)
+   * Audrey -- [The Sun Gets Caught](https://editor.p5js.org/AudreyDahyungOh/sketches/ryi7EQnYs), [Blog](https://skitter-brownie-1c8.notion.site/Week-4-Assignment-11250145f38480238d05fa1728222510?pvs=4)
 # Week 3
 
 * RESOURCES FROM CLASS:
