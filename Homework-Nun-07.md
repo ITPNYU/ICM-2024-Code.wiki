@@ -1,6 +1,55 @@
 | Useful links |
 |---------|
 | - [Syllabus first half](https://github.com/ITPNYU/ICM-2024-Code)<br>- [Syllabus second half](https://github.com/ITPNYU/ICM-2024-media)<br>- [Video lecture on Coding Train](https://thecodingtrain.com/tracks/code-programming-with-p5-js)<br>- [Class resources and assignments](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Nun-07)<br>- [p5.js Web Editor](https://editor.p5js.org/)<br>- [p5.js References](https://p5js.org/reference/)<br>- [Office hours (Nun)](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1xTExAA8o8yddvli9hl358F5XaPOsHZjkR7bapOd6bP4qEBGoCz2aCCSlHIV17WjPKcdaEC70q) |
+
+## Week 5
+### REQUIRED ASSESSMENT ON LOOPS (1 of 2):
+   * Friday, October 4th, 12-4pm, Room 426
+   * Monday, October 7th, 12-2:30pm, Room 408
+   * Take your computer
+   * There is no time-limit, however give yourself at least 30 minutes.
+   * Topic: Loops. However it assumes basic knowledge of p5 drawing functions, variables and conditionals. 
+
+### Resources from class:
+* [CLASS NOTES](https://icm-nun-f24.notion.site/Week-4-Notes-105d23c9b53b806eb7ffc4c5d0df81d7?pvs=4)   
+
+### Assignments:
+* DO:  Complete the [Worksheet](https://docs.google.com/document/d/15G4NBvV--Jt8v7cbiIo4AslcooW5kN8M/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
+
+* DO:  Functions are the basic unit of labor in your code. Take a sketch you’ve already done and re-organize the code into functional units of labor that you define. You can also conceive of an entirely new world of labor. What kinds of labor does it take to make your sketch run? 
+   * Aim to keep `setup()` and `draw()` as clean as possible, and do everything (calculations, drawing, etc.) in functions that you define. 
+   * Take care to name your functions precisely and accurately. Whenever possible, use verbs to name your functions. A good test of whether your functions are well-named is: Can someone else comment in/out individual function calls and predict what behaviors will start / stop working in your sketch?
+   * Challenge goal: Write a re-usable function, a function you can call in multiple ways to do the same thing slightly differently each time.
+
+* READ / WATCH
+   - [Video 2.3 on JavaScript Object Literals](https://www.youtube.com/watch?v=-e5h4IGKZRY) (~10m)
+   - [Videos 6.1-6.3, 7.1-7.7](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/6-objects/1-intro)(~2h)
+   - [More resources and code examples](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/06_objects.md)
+   - Getting Started with p5.js chapters 10-11
+
+* CODE EXAMPLES FROM VIDEOS
+   - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
+   - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
+
+* ASK
+   * Name: question
+
+* ASSIGNMENT LINKS
+   - Nun [Blog](https://www.google.com/), [Title of Sketch](https://editor.p5js.org/)
+   - Billy
+   - Jin 
+   - Alyssa
+   - Julia K
+   - Sammy
+   - Sofia
+   - Ian 
+   - Rachel
+   - Ray
+   - Julia X
+   - Yilin
+
+
+
 ## Week 4
 ### Resources from class:
 * [CLASS NOTES](https://icm-nun-f24.notion.site/Week-4-Notes-105d23c9b53b806eb7ffc4c5d0df81d7?pvs=4)
