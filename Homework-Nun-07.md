@@ -14,7 +14,7 @@
 * [CLASS NOTES](https://icm-nun-f24.notion.site/Week-5-Notes-Functions-10ed23c9b53b803ab723f0d3dc12ed8d?pvs=4)   
 
 ### Assignments:
-* DO:  Complete the [Worksheet](https://docs.google.com/document/d/15G4NBvV--Jt8v7cbiIo4AslcooW5kN8M/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
+* DO:  Complete the [Worksheet](https://docs.google.com/document/d/1xSBpskPZSuPdNLeZazDF9PpuSKqx9M6u/edit?usp=sharing&ouid=102559464937393604018&rtpof=true&sd=true)
 
 * DO:  Functions are the basic unit of labor in your code. Take a sketch you’ve already done and re-organize the code into functional units of labor that you define. You can also conceive of an entirely new world of labor. What kinds of labor does it take to make your sketch run? 
    * Aim to keep `setup()` and `draw()` as clean as possible, and do everything (calculations, drawing, etc.) in functions that you define. 
