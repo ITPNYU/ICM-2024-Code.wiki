@@ -27,7 +27,7 @@
  
 #### Homework Links Due Oct 2 11:59pm
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   * Michael Culleton -- [Comp Media Week 4](https://miro.com/app/board/uXjVKikLceg=/?share_link_id=93892066765), [Pattern Camera](https://editor.p5js.org/glaseagle/sketches/Vojm-gZV3) -- any other comments
+   * Michael Culleton -- [Comp Media Week 4](https://miro.com/app/board/uXjVKikLceg=/?share_link_id=93892066765), [Pattern Camera](https://editor.p5js.org/glaseagle/sketches/Vojm-gZV3)
 
 
 
