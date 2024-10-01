@@ -293,3 +293,49 @@ and how you used the model.
     tips are universal for all programming languages!) ~15min
 - READ • p5 Tutorial: [A Field Guide to
   Debugging](https://archive.p5js.org/learn/debugging.html)
+
+# Week 5 • Oct 1 • Organization with Functions
+
+### In class
+
+- Introduction to arrays
+- Share our homework (1/2 class)
+- Define functions to perform tasks
+- Call functions with and without arguments
+- Functions that calculate values for us
+- Anonymous check-in survey
+
+### Resources
+
+- [Week 5 Syllabus
+  Resources](https://github.com/ITPNYU/ICM-2024-Code/blob/master/weeks/05_functions.md)
+
+### Examples
+
+- [random name generator (part
+  1)](https://editor.p5js.org/enickles/sketches/EUH8bdjKf)
+- [face without functions](https://editor.p5js.org/enickles/sketches/o1qstx5I9)
+- [face with functions (part
+  1)](https://editor.p5js.org/enickles/sketches/GIb81wNrH)
+- [face with functions (part
+  2)](https://editor.p5js.org/enickles/sketches/5prozyhkc)
+- [p5 functions that return
+  values](https://editor.p5js.org/enickles/sketches/6nhJgoCGa)
+- [custom function that returns a value (generic bounce
+  function)](https://editor.p5js.org/enickles/sketches/ezfNqpZ3j)
+
+### Assignment due the night before our next class (in two weeks)
+
+- PRACTICE • [Week 5
+  Worksheet](https://docs.google.com/document/d/1xHjGmomySa_in2fq5cbpeUjAA0S43whDgII7UQ0lKn4/edit)
+- CREATE • TIME
+  - This week’s computational theme is organization. In what ways do we conceive of and organize time? Create a sketch to represent “time”. Think about what quality of time you would like to portray. A few ideas to consider:
+    - The passing of time through change, motion, or accumulation of elements
+    - The relativity of time
+    - Time twisted
+    - Capturing time
+    - The stillness of time
+    - …what else?
+  - Submit your documentation on [our homework
+    form](https://forms.gle/6W29Go6EjeHbt8vC8). Due the night before our next class.
+- WATCH • [Coding Train Videos 6.2-6.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and [7.3-7.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about writing classes to create many objects, mouse interacting with those objects, and objects communicating with each other ~1hr 40min
