@@ -23,7 +23,7 @@
 
 * ASSIGNMENT LINKS
    - Nun [Blog](https://www.google.com/), [Title of Sketch](https://editor.p5js.org/)
-   - Billy
+   - Billy [Blog](https://www.notion.so/Week-4-The-Starting-of-Loop-10fedbdaee0280228ba3e7ddc8d6db23?pvs=4) | [Sketches (the pulsing randomness)](https://editor.p5js.org/billybil30/sketches/LK2YoGCUB)
    - Jin 
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/09/29/icm-week-4/), [Up. Down, Left, Right](https://editor.p5js.org/alyssakalbus/sketches/eRzUx_xav)
    - Julia K [Blog] , [Smiles](https://editor.p5js.org/jmy-k/sketches/YtAEZBnf4)
