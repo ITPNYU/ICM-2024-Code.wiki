@@ -11,7 +11,7 @@
    * Topic: Loops. However it assumes basic knowledge of p5 drawing functions, variables and conditionals. 
 
 ### Resources from class:
-* [CLASS NOTES](https://icm-nun-f24.notion.site/Week-4-Notes-105d23c9b53b806eb7ffc4c5d0df81d7?pvs=4)   
+* [CLASS NOTES](https://icm-nun-f24.notion.site/Week-5-Notes-Functions-10ed23c9b53b803ab723f0d3dc12ed8d?pvs=4)   
 
 ### Assignments:
 * DO:  Complete the [Worksheet](https://docs.google.com/document/d/15G4NBvV--Jt8v7cbiIo4AslcooW5kN8M/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
