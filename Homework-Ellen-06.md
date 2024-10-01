@@ -309,6 +309,11 @@ and how you used the model.
 
 - [Week 5 Syllabus
   Resources](https://github.com/ITPNYU/ICM-2024-Code/blob/master/weeks/05_functions.md)
+- [Manfred Mohr's](https://bitforms.art/artist/manfred-mohr) [Cubic limit I (1973-1976)](https://dam.org/museum/artists_ui/artists/mohr-manfred/cubic-limit-i/)
+- [`saveCanvas()`](https://p5js.org/reference/p5/saveCanvas/) function
+- [おかず / Okazz](https://x.com/okazz_) for pattern inspiration from Michelle!
+- The Coding Train's [Perlin Noise playlist](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bgPNQAdxQZpJuJCjeOr7VD)
+- Gracy Whelihan's ITP thesis, [PRNG: An exploration to recognize the importance and value of patternlessness and how humans experience and interpret it by creating a process for generating randomness](https://itp.nyu.edu/thesis2023/projects/?student-id=122)
 
 ### Examples
 
@@ -321,8 +326,6 @@ and how you used the model.
   2)](https://editor.p5js.org/enickles/sketches/5prozyhkc)
 - [p5 functions that return
   values](https://editor.p5js.org/enickles/sketches/6nhJgoCGa)
-- [custom function that returns a value (generic bounce
-  function)](https://editor.p5js.org/enickles/sketches/ezfNqpZ3j)
 
 ### Assignment due the night before our next class (in two weeks)
 
