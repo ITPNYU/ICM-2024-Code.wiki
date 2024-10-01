@@ -27,7 +27,7 @@
    - Jin 
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/09/29/icm-week-4/), [Up. Down, Left, Right](https://editor.p5js.org/alyssakalbus/sketches/eRzUx_xav)
    - Julia K [Blog] , [Smiles](https://editor.p5js.org/jmy-k/sketches/YtAEZBnf4)
-   - Sammy, [Sketch](https://editor.p5js.org/so939/sketches/Xt2HYASks)
+   - Sammy, [Blog](https://www.notion.so/531a71380c38469898b2962f5aadfcc1?v=34bb1204e6e64854bcc66d3fe3a24814&p=11288751f482808ab076d958f850e584&pm=s),[Sketch](https://editor.p5js.org/so939/sketches/Xt2HYASks)
    - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [Woven](https://editor.p5js.org/spss-ssps/sketches/R7uDWRNMF)
    - Ian 
    - Rachel [Bolg](https://handy-raja-adf.notion.site/Week-5-6796312265b544bbbde7807a16ed2c6c?pvs=4), [anonymous strangers](https://editor.p5js.org/rachelshin.works/full/HXl07FiBW)
