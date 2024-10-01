@@ -28,7 +28,7 @@
    * Amelia Yang -- [Pattern](https://editor.p5js.org/Amelia_Yang/sketches/3Kl9R88u3)
    * LUNA PARK -- [WEEK4](https://www.notion.so/WEEK-4-110ba5a31b1680b5a977e7acccf81afa), [Pinwheel](https://editor.p5js.org/LUNAPARK1/sketches/hbIdN-6Gq)
    * Jinnie Shim -- [ICM Assignment 04](https://berry-forest-8c7.notion.site/ICM-Assignment-04-110e8d2bab5d80ae8a69ceec26ac5680?pvs=4), [Infinite Staircase](https://editor.p5js.org/jinnie75/sketches/KeZQTldF_)
-***
+   * Will Xuan -- [Pattern](https://editor.p5js.org/willxuan99/sketches/nli99qhqZ), [Blog](https://060047.cargo.site/week4icm)
 
 # Week 3
 
