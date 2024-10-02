@@ -1,6 +1,6 @@
 ## Week 5
 * RESOURCES FROM CLASS:
-   * [drawMyRect()](https://editor.p5js.org/icm4.0/sketches/cTOjtH_Ew)
+   * [Modular Line-Rect](https://editor.p5js.org/icm4.0/sketches/x-96IdV0r)
    * [bounce()](https://editor.p5js.org/icm4.0/sketches/VIfP9L58w)
    * [addNumbers()](https://editor.p5js.org/icm4.0/sketches/CEZRqDvGn)
 
