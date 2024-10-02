@@ -12,7 +12,7 @@
    * Topic: Loops. However it assumes basic knowledge of p5 drawing functions, variables and conditionals.    
    * Available windows of time:
       * Friday Oct 4 12-4PM
-      * Monday Oct 7 12AM - 2:30PM
+      * Monday Oct 7 12 - 2:30PM
 
 * TEST YOURSELF
    - Complete the [Worksheet](https://docs.google.com/document/d/1D0alqQDrLuMtJ-UPKRmBigTF0e5x-Ywe/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
