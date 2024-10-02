@@ -2,7 +2,7 @@
 * RESOURCES FROM CLASS:
    * [Modular Line-Rect](https://editor.p5js.org/icm4.0/sketches/x-96IdV0r)
    * [bounce()](https://editor.p5js.org/icm4.0/sketches/VIfP9L58w)
-   * [addNumbers()](https://editor.p5js.org/icm4.0/sketches/CEZRqDvGn)
+   * [add()](https://editor.p5js.org/icm4.0/sketches/rqs-i3Ew4)
 
 * REQUIRED ASSESSMENT ON LOOPS (1 of 2):
    * Location: Common Area outside of Room 426
