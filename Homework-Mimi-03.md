@@ -34,6 +34,7 @@
 * Queenie -- [Loops and Pattern, kinda cool](https://queeniehsiao.notion.site/Loops-and-Patterns-kinda-cool-10f4c874b6ea8067ab7dcf60b3a9da05?pvs=4), [Patterns](https://editor.p5js.org/qh-archives/sketches/2Jv6Pi-oW)
 * Devan - [looking v. seeing (week 4)](https://devankws.notion.site/looking-v-seeing-week-4-10e9b20083398094be7ce2321a322f8e), [HEXAGONS](https://editor.p5js.org/dkitp/sketches/uCMJ8G2TT)
 * Amanda - [[Wanna join Manhattan sunrise view?]](https://editor.p5js.org/JK-Amanda-Goo/sketches/j1RgcvDhi)
+* Noah - [Laser Lines](https://editor.p5js.org/nbdorazio/sketches/LMs4_u7_d) [Blog Post](https://noahdorazio.notion.site/Week-4-Feeling-Loopy-1131cea3fe1280f1938efcd76e7730d0?pvs=4)
 
 ***
 
