@@ -24,6 +24,7 @@
 * ASK
       * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
       * Name (optional): Question
+      * Rajeshwari - What does offset function do, and where is it used and how to use it?
  
 #### Homework Links Due Oct 2 11:59pm
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
