@@ -36,6 +36,7 @@
 * Devan - [looking v. seeing (week 4)](https://devankws.notion.site/looking-v-seeing-week-4-10e9b20083398094be7ce2321a322f8e), [HEXAGONS](https://editor.p5js.org/dkitp/sketches/uCMJ8G2TT)
 * Amanda - [Wanna join Manhattan sunrise view?](https://editor.p5js.org/JK-Amanda-Goo/sketches/j1RgcvDhi)/[Blog](https://persistent-verbena-276.notion.site/W4-Loop-practice-Manhattan-sunrise-view-113921b65a5180589596d3f75ce32926?pvs=25)
 * Noah - [Laser Lines](https://editor.p5js.org/nbdorazio/sketches/LMs4_u7_d) [Blog Post](https://noahdorazio.notion.site/Week-4-Feeling-Loopy-1131cea3fe1280f1938efcd76e7730d0?pvs=4)
+* B - [Pattern in craft](https://www.bethanylwu.com/nyu-itp/icm-week4), [scaling motif](https://editor.p5js.org/wethanybu/sketches/LVjeEsrWz)
 
 ***
 
