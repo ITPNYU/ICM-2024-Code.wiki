@@ -33,7 +33,7 @@
    * Ranjani -- [Pattern](https://editor.p5js.org/ranjanir/sketches/C-E2sUA1A)
    * Audrey -- [The Sun Gets Caught](https://editor.p5js.org/AudreyDahyungOh/sketches/ryi7EQnYs), [Blog](https://skitter-brownie-1c8.notion.site/Week-4-Assignment-11250145f38480238d05fa1728222510?pvs=4)
    * Ping Lin -- [Moving Ball](https://editor.p5js.org/pinglin/sketches/BfNzKLXLi), [Blog](https://natural-origami-7df.notion.site/Week-4-113e2a20970580dab7ddf4e9b2544f3b?pvs=4)
-   * Chris Toh -- [Piet Mondrian](https://editor.p5js.org/Chris-ITP/sketches/WpGf9mClX)
+   * Chris Toh -- [Piet Mondrian?](https://editor.p5js.org/Chris-ITP/sketches/WpGf9mClX)
 # Week 3
 
 * RESOURCES FROM CLASS:
