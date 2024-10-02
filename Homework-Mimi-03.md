@@ -26,6 +26,7 @@
 * Sana: I want to make sure I understand this correctly. The parameters in a custom function do NOT need to have argument presets / defaults in the code. Instead, you can name parameters that are defined by custom arguments and custom arguments only each time. Is this true?
 * Queenie: Why does the line line(x, y, x + gridSpacing, y + gridSpacing) create diagonal lines, and how would you modify the code to make the lines go in the opposite diagonal direction (from top-right to bottom-left) instead?
 * Devan: My computer can handle the exact scale of my sketch for this week, but if I make the hexagons smaller and more numerous, or make the canvas any larger, it really struggles to run the same logic. Is this a my computer problem, a coding efficiency problem, and/or some combo of the two? Curious about how to approach creating easily scalable sketches that include loops like this, but without over-stressing people's devices on the receiving end.
+* Amanda: In this week's creative project of mine, I wanted to make the river color filled at the back of the pixel line but when I move the river color representing code(line 336-339 [here](  //River background   noStroke();   fill(131, 149, 193); //muted blue   rect(0, (2 * height) / 3, width, (1 * height) / 3);)) - from the current location to the lines of code about grid pixel lines (line 38) it makes everything broken. 
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
@@ -33,7 +34,7 @@
 * Sana - [For Loops, My Enemy](https://saalimohamed17.wixsite.com/portfolio/post/for-loops-my-enemy) - password: ITP, [The Leaf](https://editor.p5js.org/saalimoo/sketches/d-VtuYHSd)
 * Queenie -- [Loops and Pattern, kinda cool](https://queeniehsiao.notion.site/Loops-and-Patterns-kinda-cool-10f4c874b6ea8067ab7dcf60b3a9da05?pvs=4), [Patterns](https://editor.p5js.org/qh-archives/sketches/2Jv6Pi-oW)
 * Devan - [looking v. seeing (week 4)](https://devankws.notion.site/looking-v-seeing-week-4-10e9b20083398094be7ce2321a322f8e), [HEXAGONS](https://editor.p5js.org/dkitp/sketches/uCMJ8G2TT)
-* Amanda - [[Wanna join Manhattan sunrise view?]](https://editor.p5js.org/JK-Amanda-Goo/sketches/j1RgcvDhi)
+* Amanda - [Wanna join Manhattan sunrise view?](https://editor.p5js.org/JK-Amanda-Goo/sketches/j1RgcvDhi)/[Blog](https://persistent-verbena-276.notion.site/W4-Loop-practice-Manhattan-sunrise-view-113921b65a5180589596d3f75ce32926?pvs=25)
 * Noah - [Laser Lines](https://editor.p5js.org/nbdorazio/sketches/LMs4_u7_d) [Blog Post](https://noahdorazio.notion.site/Week-4-Feeling-Loopy-1131cea3fe1280f1938efcd76e7730d0?pvs=4)
 
 ***
