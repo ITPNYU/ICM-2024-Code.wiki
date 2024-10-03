@@ -4,6 +4,9 @@ ICM Section 05 • Thursdays 12:10PM - 2:40PM EST in Room 407
 - [Week 2 • Sept 12 • Animation with Variables](#week-2--sept-12--animation-with-variables)
 - [Week 3 • Sept 19 • Interaction with Conditionals](#week-3--sept-19--interaction-with-conditionals)
 - [Week 4 • Sept 26 • Repetition with Loops](#week-4--sept-26--repetition-with-loops)
+- [Week 5 • Oct 3 • Organization with Functions](#week-5--oct-3--organization-with-functions)
+  <!-- - [Week 6 • Oct 10 • More Repetition with Classes](#week-6--oct-16--more-repetition-with-classes) -->
+  <!-- - [Week 7 • Oct 17 • The DOM: HTML and CSS](#week-7--oct-23--the-dom) -->
 
 ## Support
 
@@ -365,3 +368,53 @@ What could the code look like?
   - [Coding Train Videos 7.1 - Arrays](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/1-arrays)
   - [Coding Train Videos 7.2 - Arrays and Loops](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/2-arrays-loops)
     - ~55 min
+
+---
+
+## Week 5 • Oct 3 • Organization with Functions
+
+### [Week 5 Slides](https://docs.google.com/presentation/d/1MWiomcU1uu8vf2YwIRqph0vH66Tr9giJCW6DomuNEBY/edit#slide=id.p)
+
+### Examples:
+
+- [Week 5 Syllabus Resources](https://github.com/ITPNYU/ICM-2024-Code/blob/master/weeks/05_functions.md)
+- [Generative Design, Creative Coding on the Web](http://www.generative-gestaltung.de/2/)
+- [Physarum Letters -- jht remix](https://editor.p5js.org/jht9629-nyu/sketches/zVQJNjK8R)
+  - from [Physarum Letters by jasontothenextone on openprocessing.org](https://openprocessing.org/sketch/1188858)
+
+### In class:
+
+- For-loop review
+- Introduction to arrays
+- Defining and Using Functions
+
+- [functions remix](https://github.com/jht9629-nyu/ICM-Code-Remix/blob/master/weeks/05_functions.md)
+
+### Assignment due the night before our next class:
+
+- PRACTICE • [Week 5 Worksheet](https://docs.google.com/document/d/14gew6UwVVmIYuWfHxwUkKuY7El8nM0_muyFDlZUrSwE/edit) - include any questions in your sketch and a note in the document
+
+- CREATE • Functions
+
+  - Part 1: Functions are the basic unit of labor in your code. Take a sketch you’ve already done and re-organize the code into functional units of labor that you define. You can also conceive of an entirely new world of labor. What kinds of labor does it take to make your sketch run? Add comments and use well named functions and variables to help explain your code.
+  - Part 2: Make your sketch canvas size independent. We should be able to adjust the canvas size with reasonable values.
+  - Part 3: Pair up with someone to review your code. The reviewer should try to describe how your code works.
+
+  - Be sure to cite the source of any material / code you use.
+  - Submit your assignment on [our homework form](https://forms.gle/hKcFygpJhZ2boUR5A).
+
+- WATCH •
+
+  - [Coding Train Videos 6.2 classes](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/6-objects/2-classes)
+  - [Coding Train Videos 6.3 constructor](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/6-objects/3-constructor)
+  - [Coding Train Videos 7.3 arrays-objects](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/3-arrays-objects)
+
+  - [Coding Train Videos 7.4 mouse-interaction](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/4-mouse-interaction)
+  - [Coding Train Videos 7.5 removing-elements](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/5-removing-elements)
+  - [Coding Train Videos 7.6 object-communication-1](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/6-object-communication-1)
+  - [Coding Train Videos 7.7 object-communication-2](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/7-object-communication-2)
+    - about writing classes to create many objects, mouse interacting with those objects, and objects communicating with each other ~1hr 40min
+
+- [Objects and Arrays - Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/06_objects.md#6-recap-explore-and-experiment---objects-and-arrays)
+
+---
