@@ -37,7 +37,7 @@
 * Amanda - [Wanna join Manhattan sunrise view?](https://editor.p5js.org/JK-Amanda-Goo/sketches/j1RgcvDhi)/[Blog](https://persistent-verbena-276.notion.site/W4-Loop-practice-Manhattan-sunrise-view-113921b65a5180589596d3f75ce32926?pvs=25)
 * Noah - [Laser Lines](https://editor.p5js.org/nbdorazio/sketches/LMs4_u7_d) [Blog Post](https://noahdorazio.notion.site/Week-4-Feeling-Loopy-1131cea3fe1280f1938efcd76e7730d0?pvs=4)
 * B - [Pattern in craft](https://www.bethanylwu.com/nyu-itp/icm-week4), [scaling motif](https://editor.p5js.org/wethanybu/sketches/LVjeEsrWz)
-* Taigen - [](), [pattern](https://editor.p5js.org/Taigen2457/sketches/IqS3u9c2F)
+* Taigen - [Week 4](https://www.notion.so/Week-4-114154fb8e578069b8f0c2260eb74b0f), [pattern](https://editor.p5js.org/Taigen2457/sketches/IqS3u9c2F)
 * Mark [Blog](https://www.notion.so/ICM-W4-Lab-1146bb0c05a580d2b84eddd2df3e6924?pvs=4),[Pattern](https://editor.p5js.org/mc5859/sketches/HmWce-ku-)
 * Xueyu - [pattern](https://editor.p5js.org/Xueyu333/sketches/GZtvTeRxU)，[blog](https://xueyuli.notion.site/WEEK-4-10e8c08bfd9e80c1bf60c1aef3865952?pvs=4)
 * Fatma - [something...](https://editor.p5js.org/fatma-hashimi/sketches/-vfHaaDzp)
