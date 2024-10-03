@@ -84,7 +84,7 @@
   * Luna Chen -- [Week4-Function](https://lunachen-itp-nyu.notion.site/Week4-Function-11471a8a396f809e9e6ddfef0df6afb2?pvs=74),[Functionassignmentnoise](https://editor.p5js.org/LunaChen/sketches/LrUC2dMd_), [RedoPortait-itwillcrashyourcomputer...](https://editor.p5js.org/LunaChen/sketches/O1sI-Q7Dq)
   * Jenn Choi -- [Week4](https://jennwchoiblog.cargo.site/intro-to-comp-media-1),[mirrorBall](https://editor.p5js.org/wonjchoi313/sketches/2lkpl8Bcm)
 * Han Bao -- [Week4 Blog](https://hushed-wednesday-c70.notion.site/Week-4-10d0cee77fe58076a567efb8d2bfe85b), [Week4](https://editor.p5js.org/HanBao/sketches/B-9iVa9dN)
-* Siming Lu--[Week4-Blog](https://siminglu.notion.site/Week-Four-11402d2708ba802da315e79cf06d8c88?pvs=4), [W4 HW](https://editor.p5js.org/Siming2024/sketches/GLf2iWPTm)
+* Siming Lu--[Week4-Blog](https://siminglu.notion.site/Week-Four-11402d2708ba802da315e79cf06d8c88?pvs=4), [W4 HW](https://editor.p5js.org/Siming2024/sketches/B-JtXvW41)
 * Laurel Fang --- [Week 4 Blog](https://rose-sandalwood-9a8.notion.site/ITP-ICM-Laurel-s-Blog-35522ad86387485e948ec2d35a31167f?pvs=4),[Interactive Random Waves](https://editor.p5js.org/tf2103/sketches/nJBvoNoD3)
 * Yao Zhang --- [week4 blog](https://wave-chimpanzee-aab.notion.site/ICM-Week4-114e1645cf66806ba6b9ff31012cbaa8?pvs=4),[week 4 homework](https://editor.p5js.org/yaoooo11/sketches/jHWqGwxup)
 * Vivian Jia --- [week4blog](https://stripe-practice-efe.notion.site/illusion-pattern-1144b775fd2d80c696a2c38df7a2b158?pvs=4),[scanimation](https://editor.p5js.org/Ayanoriri/sketches/jMS0eSV2E),[scanimation_leveledup](https://editor.p5js.org/Ayanoriri/sketches/KoL6z6Kih)
