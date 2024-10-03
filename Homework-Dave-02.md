@@ -26,6 +26,7 @@
       * Name (optional): Question
       
    * Rajeshwari - What does offset function do, and where is it used and how to use it?
+   * Luna Chen - Can we use function the same way as for/while loop do? What the difference between for and while loop? I feel like while loop can be used when there is less limitation, for loop used in conditions where there needs fully limitation. And while loop can also nest with if or other loops right?
  
 #### Homework Links Due Oct 2 11:59pm
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
