@@ -36,7 +36,7 @@
  * Rajeshwari Kotwal - [Week 4 blog](https://shocking-opinion-a98.notion.site/d6448c2838fc42d9915644e40029780f?v=f8dc76b3db8f4d28ac6c99372624ad77&pvs=4), [WEEK 4 ASSIGNMENT](https://editor.p5js.org/RajKotwal/sketches/ysH5AtPXc)
 *Jenn Choi https://editor.p5js.org/wonjchoi313/sketches/Bj054j_eY
   * Luna Chen -- [Week4-Function](https://lunachen-itp-nyu.notion.site/Week4-Function-11471a8a396f809e9e6ddfef0df6afb2?pvs=74),[Functionassignmentnoise](https://editor.p5js.org/LunaChen/sketches/LrUC2dMd_)
-*Jenn Choi - https://editor.p5js.org/wonjchoi313/sketches/2lkpl8Bcm
+  * Jenn Choi -- [Week4](https://jennwchoiblog.cargo.site/intro-to-comp-media-1),[mirrorBall](https://editor.p5js.org/wonjchoi313/sketches/2lkpl8Bcm)
 
 ***
 
