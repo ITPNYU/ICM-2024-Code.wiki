@@ -33,7 +33,7 @@
    * Michael Culleton -- [Comp Media Week 4](https://miro.com/app/board/uXjVKikLceg=/?share_link_id=93892066765), [Pattern Camera](https://editor.p5js.org/glaseagle/sketches/Vojm-gZV3)
  * Sky Seo -- [Comp Media Week 4](https://sky-itp.cargo.site/computational-media_coding-activities), [Ripple wave](https://editor.p5js.org/seosky0601/sketches/OrjC0_xfE)
  * Junqi Zhang -- [my Blog Post](https://fuzzy-mask-71e.notion.site/Intro-to-Comp-Media-6fc8064ff5674186967266ebe722e216?pvs=4),[day to night wallpaper](https://editor.p5js.org/JaceyLynn/sketches/E0NA7rKtU), [dream of wave wallpaper](https://editor.p5js.org/JaceyLynn/sketches/CfZG4SQWR)
-* Olivia Lee -- [patternMaker](https://editor.p5js.org/oliviaemlee/sketches/4mGfqYalI);
+* Olivia Lee -- [patternMaker](https://editor.p5js.org/oliviaemlee/sketches/4mGfqYalI);[week4](https://docblog-olee.glitch.me/icm/week4/)
  * Rajeshwari Kotwal - [Week 4 blog](https://shocking-opinion-a98.notion.site/d6448c2838fc42d9915644e40029780f?v=f8dc76b3db8f4d28ac6c99372624ad77&pvs=4), [WEEK 4 ASSIGNMENT](https://editor.p5js.org/RajKotwal/sketches/ysH5AtPXc)
 *Jenn Choi https://editor.p5js.org/wonjchoi313/sketches/Bj054j_eY
   * Luna Chen -- [Week4-Function](https://lunachen-itp-nyu.notion.site/Week4-Function-11471a8a396f809e9e6ddfef0df6afb2?pvs=74),[Functionassignmentnoise](https://editor.p5js.org/LunaChen/sketches/LrUC2dMd_), [RedoPortait-itwillcrashyourcomputer...](https://editor.p5js.org/LunaChen/sketches/O1sI-Q7Dq)
