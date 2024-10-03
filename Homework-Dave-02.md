@@ -39,6 +39,7 @@
   * Jenn Choi -- [Week4](https://jennwchoiblog.cargo.site/intro-to-comp-media-1),[mirrorBall](https://editor.p5js.org/wonjchoi313/sketches/2lkpl8Bcm)
 * Han Bao -- [Week4 Blog](https://hushed-wednesday-c70.notion.site/Week-4-10d0cee77fe58076a567efb8d2bfe85b), [Week4](https://editor.p5js.org/HanBao/sketches/B-9iVa9dN)
 * Siming Lu--[Week4-Blog](https://siminglu.notion.site/Week-Four-11402d2708ba802da315e79cf06d8c88?pvs=4), [W4 HW](https://editor.p5js.org/Siming2024/sketches/GLf2iWPTm)
+* Laurel Fang --- [Week 4 Blog](https://rose-sandalwood-9a8.notion.site/ITP-ICM-Laurel-s-Blog-35522ad86387485e948ec2d35a31167f?pvs=4),[Interactive Random Waves](https://editor.p5js.org/tf2103/sketches/nJBvoNoD3)
 
 ***
 
