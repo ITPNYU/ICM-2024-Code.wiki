@@ -45,7 +45,7 @@
    - Ian 
    - Rachel
    - Ray
-   - Julia X
+   - Julia X [Blog], [p5 clock Cleaned](https://editor.p5js.org/Jdx7635/sketches/zb2cXAZCW)
    - Yilin
 
 
