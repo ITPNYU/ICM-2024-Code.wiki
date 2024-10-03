@@ -37,6 +37,7 @@
 *Jenn Choi https://editor.p5js.org/wonjchoi313/sketches/Bj054j_eY
   * Luna Chen -- [Week4-Function](https://lunachen-itp-nyu.notion.site/Week4-Function-11471a8a396f809e9e6ddfef0df6afb2?pvs=74),[Functionassignmentnoise](https://editor.p5js.org/LunaChen/sketches/LrUC2dMd_)
   * Jenn Choi -- [Week4](https://jennwchoiblog.cargo.site/intro-to-comp-media-1),[mirrorBall](https://editor.p5js.org/wonjchoi313/sketches/2lkpl8Bcm)
+* Han Bao -- [Week4 Blog](https://hushed-wednesday-c70.notion.site/Week-4-10d0cee77fe58076a567efb8d2bfe85b), [Week4](https://editor.p5js.org/HanBao/sketches/B-9iVa9dN)
 
 ***
 
