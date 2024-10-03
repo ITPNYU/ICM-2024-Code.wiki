@@ -39,7 +39,7 @@
 * B - [Pattern in craft](https://www.bethanylwu.com/nyu-itp/icm-week4), [scaling motif](https://editor.p5js.org/wethanybu/sketches/LVjeEsrWz)
 * Taigen - [](), [pattern](https://editor.p5js.org/Taigen2457/sketches/IqS3u9c2F)
 * Mark [Blog](https://www.notion.so/ICM-W4-Lab-1146bb0c05a580d2b84eddd2df3e6924?pvs=4),[Pattern](https://editor.p5js.org/mc5859/sketches/HmWce-ku-)
-* Xueyu - [pattern](https://editor.p5js.org/Xueyu333/sketches/GZtvTeRxU)
+* Xueyu - [pattern](https://editor.p5js.org/Xueyu333/sketches/GZtvTeRxU)，[blog](https://xueyuli.notion.site/WEEK-4-10e8c08bfd9e80c1bf60c1aef3865952?pvs=4)
 ***
 
 # Week 3
