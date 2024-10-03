@@ -38,7 +38,7 @@
 * Noah - [Laser Lines](https://editor.p5js.org/nbdorazio/sketches/LMs4_u7_d) [Blog Post](https://noahdorazio.notion.site/Week-4-Feeling-Loopy-1131cea3fe1280f1938efcd76e7730d0?pvs=4)
 * B - [Pattern in craft](https://www.bethanylwu.com/nyu-itp/icm-week4), [scaling motif](https://editor.p5js.org/wethanybu/sketches/LVjeEsrWz)
 * Taigen - [](), [pattern](https://editor.p5js.org/Taigen2457/sketches/IqS3u9c2F)
-* Mark [Blog](),[Pattern](https://editor.p5js.org/mc5859/sketches/HmWce-ku-)
+* Mark [Blog](https://www.notion.so/ICM-W4-Lab-1146bb0c05a580d2b84eddd2df3e6924?pvs=4),[Pattern](https://editor.p5js.org/mc5859/sketches/HmWce-ku-)
 * Xueyu - [pattern](https://editor.p5js.org/Xueyu333/sketches/GZtvTeRxU)
 ***
 
