@@ -34,6 +34,7 @@
 
 * ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
+   * Audrey Oh - it was rather long so posted here (https://www.notion.so/Week-5-Assignment-11450145f38480f08f27ca3c1afaa165?pvs=4)
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
