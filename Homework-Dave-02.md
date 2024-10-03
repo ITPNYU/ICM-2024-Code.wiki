@@ -89,6 +89,7 @@
 * Yao Zhang --- [week4 blog](https://wave-chimpanzee-aab.notion.site/ICM-Week4-114e1645cf66806ba6b9ff31012cbaa8?pvs=4),[week 4 homework](https://editor.p5js.org/yaoooo11/sketches/jHWqGwxup)
 * Vivian Jia --- [week4blog](https://stripe-practice-efe.notion.site/illusion-pattern-1144b775fd2d80c696a2c38df7a2b158?pvs=4),[scanimation](https://editor.p5js.org/Ayanoriri/sketches/jMS0eSV2E),[scanimation_leveledup](https://editor.p5js.org/Ayanoriri/sketches/KoL6z6Kih)
 * Keyi Ding --- [Week04](https://editor.p5js.org/kd3262/sketches/bVmdffe6A), [Week04 blog](https://www.notion.so/Week04-1146b79f53a08049bbedfa33e67805ee)
+* Tina Yu - [WEEK 4],(https://tinayuitp.notion.site/loops-10ea418032fc800e9c8ee8009b662648?pvs=4)
 ***
 
 ## Thursday, September 19
