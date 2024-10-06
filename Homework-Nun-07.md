@@ -41,7 +41,7 @@
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/10/04/icm-week-5/), [Assignment 3 Rework](https://editor.p5js.org/alyssakalbus/sketches/KvAF8ncBI)
    - Julia K
    - Sammy
-   - Sofia
+   - Sofia [Blog] (https://vigorous-azimuth-27b.notion.site/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [flower Ver.1] (https://editor.p5js.org/spss-ssps/full/KKLUIBXbe), [Ver.2] (https://editor.p5js.org/spss-ssps/full/JGtYoi5fS)
    - Ian 
    - Rachel
    - Ray
