@@ -82,7 +82,7 @@
    - Rachel [Bolg](https://handy-raja-adf.notion.site/Week-5-6796312265b544bbbde7807a16ed2c6c?pvs=4), [anonymous strangers](https://editor.p5js.org/rachelshin.works/full/HXl07FiBW)
    - Ray [Blog](https://changeable-shock-cef.notion.site/W4-Pattern-1118f8dcfe958070a3e9d87300b65193?pvs=4) [ICM_Week 4_pattern](https://editor.p5js.org/RayRayRule/sketches/aGIFYA3tg)
    - Julia X [Blog](https://www.notion.so/ICM-adb55c297b2e475cbf21267229297119?pvs=4), [p5 clock](https://editor.p5js.org/Jdx7635/sketches/djf6qu6bT)
-   - Yilin
+   - Yilin **[Blog](https://yilinprogress.cargo.site/intro-to-computational-media)**[Sketch](https://editor.p5js.org/yy4724/sketches/JT8z9Nlno)
 
 ## Week 3
 ### Resources from class:
@@ -120,7 +120,7 @@ Q2: When encountering objects with complex shapes, it's hard to tell p5 "do some
    - Ray [Blog](https://changeable-shock-cef.notion.site/W3-Choice-10a8f8dcfe95801f967df29e8fccda10?pvs=4)
 [Sketch](https://editor.p5js.org/RayRayRule/sketches/fhhJ4rCHO)
    - Julia X [Blog](https://www.notion.so/ICM-adb55c297b2e475cbf21267229297119?pvs=4), [Sketch](https://editor.p5js.org/Jdx7635/sketches/P2TM0nahK)
-   - Yilin [sketch (in progress)](https://editor.p5js.org/yy4724/sketches/s1U4qN8R6)
+   - Yilin [Sketch](https://editor.p5js.org/yy4724/sketches/_Wx5P11BL)
 
 ## Week 2
 ### Resources from class:
