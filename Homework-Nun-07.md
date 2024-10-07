@@ -39,7 +39,7 @@
    - Billy [Blog](https://billybil30itpday.notion.site/Week-5-Creating-Function-117edbdaee0280648bb2d610d0e5990b?pvs=4) || [The Pulsing Randomness Neat](https://editor.p5js.org/billybil30/sketches/4VnEdPBvs)
    - Jin 
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/10/04/icm-week-5/), [Assignment 3 Rework](https://editor.p5js.org/alyssakalbus/sketches/KvAF8ncBI)
-   - Julia K [Self portrait remake](https://editor.p5js.org/jmy-k/sketches/tAgpms0IY)
+   - Julia K [Blog](https://adaptable-uncle-778.notion.site/Week-5-Self-Portrait-Remake-118bda527a5080e5a3deeec34f967e8f?pvs=4), [Self portrait remake](https://editor.p5js.org/jmy-k/sketches/tAgpms0IY)
    - Sammy
    - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [flower Ver.1](https://editor.p5js.org/spss-ssps/full/KKLUIBXbe), [Ver.2](https://editor.p5js.org/spss-ssps/full/JGtYoi5fS)
    - Ian 
