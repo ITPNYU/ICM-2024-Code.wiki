@@ -42,6 +42,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
+   * Tina Yu -- [WEEK 5: FUNCTIONS](https://tinayuitp.notion.site/functions-114a418032fc802daf21f1246ce0dff5?pvs=4),[WEEK 5 PROJECT](https://editor.p5js.org/tinaaayu/sketches/rqTKlM0Dm)
 
 ***
 
