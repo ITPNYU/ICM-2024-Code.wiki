@@ -38,6 +38,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 * Sana -- [Strings in Functions](https://saalimohamed17.wixsite.com/portfolio/post/strings-in-functions), [Bubble Play...with functions](https://editor.p5js.org/saalimoo/sketches/YAZcfAl6B) -- PWD: ITP
+* Fatma -- [Blind Fate w/ Functions](https://editor.p5js.org/fatma-hashimi/sketches/8qPWO94oS)
 
 ## Week 4
 * RESOURCES FROM CLASS:
