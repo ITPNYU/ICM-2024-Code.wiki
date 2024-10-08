@@ -88,18 +88,17 @@
    * Name: question
 
 * ASSIGNMENT LINKS
-   - Nun [Blog](https://www.google.com/), [Title of Sketch](https://editor.p5js.org/)
-   - Billy [Blog](https://www.notion.so/Week-4-The-Starting-of-Loop-10fedbdaee0280228ba3e7ddc8d6db23?pvs=4) | [Sketches (the pulsing randomness)](https://editor.p5js.org/billybil30/sketches/LK2YoGCUB)
-   - Jin [Blog](https://oddiehan.notion.site/LOOPS-IN-P5-JS-119aaede3cab80b18d3ce43a06da99af?pvs=4), [HYPNOSIS](https://editor.p5js.org/oddie/sketches/nKzMENNS-), [INTO THE ABYSS](https://editor.p5js.org/oddie/sketches/EJCS_HtN1)
-   - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/09/29/icm-week-4/), [Up. Down, Left, Right](https://editor.p5js.org/alyssakalbus/sketches/eRzUx_xav)
-   - Julia K [Blog](https://adaptable-uncle-778.notion.site/Week-4-Smiles-111bda527a5080faa748d61343f5bf35?pvs=4) , [Smiles](https://editor.p5js.org/jmy-k/sketches/YtAEZBnf4)
-   - Sammy, [Blog](https://www.notion.so/531a71380c38469898b2962f5aadfcc1?v=34bb1204e6e64854bcc66d3fe3a24814&p=11288751f482808ab076d958f850e584&pm=s),[Sketch](https://editor.p5js.org/so939/sketches/Xt2HYASks)
-   - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [Woven](https://editor.p5js.org/spss-ssps/sketches/V1afuCUgw)
-   - Ian 
-   - Rachel [Bolg](https://handy-raja-adf.notion.site/Week-5-6796312265b544bbbde7807a16ed2c6c?pvs=4), [anonymous strangers](https://editor.p5js.org/rachelshin.works/full/HXl07FiBW)
-   - Ray [Blog](https://changeable-shock-cef.notion.site/W4-Pattern-1118f8dcfe958070a3e9d87300b65193?pvs=4) [ICM_Week 4_pattern](https://editor.p5js.org/RayRayRule/sketches/aGIFYA3tg)
-   - Julia X [Blog](https://www.notion.so/ICM-adb55c297b2e475cbf21267229297119?pvs=4), [p5 clock](https://editor.p5js.org/Jdx7635/sketches/djf6qu6bT)
-   - Yilin **[Blog](https://yilinprogress.cargo.site/intro-to-computational-media)**[Sketch](https://editor.p5js.org/yy4724/sketches/JT8z9Nlno)
+   - Billy [Blog](https://billybil30itpday.notion.site/Week-5-Creating-Function-117edbdaee0280648bb2d610d0e5990b?pvs=4) || [The Pulsing Randomness Neat](https://editor.p5js.org/billybil30/sketches/4VnEdPBvs)
+   - Jin [Blog], [Self-Portrait](https://editor.p5js.org/oddie/sketches/WM3J1V9tX)
+   - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/10/04/icm-week-5/), [Assignment 3 Rework](https://editor.p5js.org/alyssakalbus/sketches/KvAF8ncBI)
+   - Julia K [Blog](https://adaptable-uncle-778.notion.site/Week-5-Self-Portrait-Remake-118bda527a5080e5a3deeec34f967e8f?pvs=4), [Self portrait remake](https://editor.p5js.org/jmy-k/sketches/tAgpms0IY)
+   - Sammy
+   - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [flower Ver.1](https://editor.p5js.org/spss-ssps/full/KKLUIBXbe), [Ver.2](https://editor.p5js.org/spss-ssps/full/JGtYoi5fS)
+   - Ian [Sketch](https://editor.p5js.org/ihp1/sketches/RW5UbN7_5)
+   - Rachel [Blog](https://handy-raja-adf.notion.site/Week-5-6796312265b544bbbde7807a16ed2c6c?pvs=4). [Sketch](https://editor.p5js.org/rachelshin.works/full/qE90-CzuH)
+   - Ray [Blog](https://changeable-shock-cef.notion.site/W5-Function-1188f8dcfe95809b84cddecc1310aba9?pvs=4), [title of sketch](https://editor.p5js.org/RayRayRule/sketches/tmhsb4t_1)
+   - Julia X [Blog](https://www.notion.so/ICM-adb55c297b2e475cbf21267229297119?pvs=4), [p5 clock Cleaned](https://editor.p5js.org/Jdx7635/sketches/zb2cXAZCW)
+   - Yilin [sketch](https://editor.p5js.org/yy4724/sketches/5JjgwtEOj)
 
 
 ## Week 4
