@@ -73,7 +73,7 @@
 * ASSIGNMENT LINKS
    - Nun [Blog](https://www.google.com/), [Title of Sketch](https://editor.p5js.org/)
    - Billy [Blog](https://www.notion.so/Week-4-The-Starting-of-Loop-10fedbdaee0280228ba3e7ddc8d6db23?pvs=4) | [Sketches (the pulsing randomness)](https://editor.p5js.org/billybil30/sketches/LK2YoGCUB)
-   - Jin [Blog], [HYPNOSIS](https://editor.p5js.org/oddie/sketches/nKzMENNS-), [INTO THE ABYSS](https://editor.p5js.org/oddie/sketches/EJCS_HtN1)
+   - Jin [Blog](https://oddiehan.notion.site/LOOPS-IN-P5-JS-119aaede3cab80b18d3ce43a06da99af?pvs=4), [HYPNOSIS](https://editor.p5js.org/oddie/sketches/nKzMENNS-), [INTO THE ABYSS](https://editor.p5js.org/oddie/sketches/EJCS_HtN1)
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/09/29/icm-week-4/), [Up. Down, Left, Right](https://editor.p5js.org/alyssakalbus/sketches/eRzUx_xav)
    - Julia K [Blog](https://adaptable-uncle-778.notion.site/Week-4-Smiles-111bda527a5080faa748d61343f5bf35?pvs=4) , [Smiles](https://editor.p5js.org/jmy-k/sketches/YtAEZBnf4)
    - Sammy, [Blog](https://www.notion.so/531a71380c38469898b2962f5aadfcc1?v=34bb1204e6e64854bcc66d3fe3a24814&p=11288751f482808ab076d958f850e584&pm=s),[Sketch](https://editor.p5js.org/so939/sketches/Xt2HYASks)
