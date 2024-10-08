@@ -35,6 +35,7 @@
 * ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
    * Devan: Why can a p5.js function translate the value of a global variable for any of its arguments (e.g. "rect(x, y, 50, 60);") but a user-defined function can't (e.g. "bounce(x);" when it's called in draw(), and then "function bounce (varToBounce);" where it's defined)?
+   * B: How can I limit the parameter for color fill to stay within the 0-255 limits? I tried using constrain() and if an if statement in my [sketch](https://editor.p5js.org/wethanybu/sketches/5a8jdcWRs), but nothing seemed to work as the color value continued to increase after 255 and decrease into a negative value.
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
