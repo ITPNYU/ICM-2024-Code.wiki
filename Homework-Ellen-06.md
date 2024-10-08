@@ -327,7 +327,7 @@ and how you used the model.
 - [p5 functions that return
   values](https://editor.p5js.org/enickles/sketches/6nhJgoCGa)
 
-### Assignment due the night before our next class (in two weeks)
+### Assignment due the night before our next class 
 
 - PRACTICE • [Week 5
   Worksheet](https://docs.google.com/document/d/1xHjGmomySa_in2fq5cbpeUjAA0S43whDgII7UQ0lKn4/edit)
