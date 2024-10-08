@@ -360,8 +360,10 @@ and how you used the model.
 
 ### Examples
 
-- [random name generator (part
+- name generators
+  - [random name generator (part
   2)](https://editor.p5js.org/enickles/sketches/PM-JEiEk1)
+  - [shuffle and display all names](https://editor.p5js.org/enickles/sketches/yHTNeoWk5)
 - custom functions that return values
   - [face - calculate
     color](https://editor.p5js.org/enickles/sketches/trQFXvxom)
