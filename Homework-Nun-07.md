@@ -2,6 +2,59 @@
 |---------|
 | - [Syllabus first half](https://github.com/ITPNYU/ICM-2024-Code)<br>- [Syllabus second half](https://github.com/ITPNYU/ICM-2024-media)<br>- [Video lecture on Coding Train](https://thecodingtrain.com/tracks/code-programming-with-p5-js)<br>- [Class resources and assignments](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Nun-07)<br>- [p5.js Web Editor](https://editor.p5js.org/)<br>- [p5.js References](https://p5js.org/reference/)<br>- [Office hours (Nun)](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1xTExAA8o8yddvli9hl358F5XaPOsHZjkR7bapOd6bP4qEBGoCz2aCCSlHIV17WjPKcdaEC70q) |
 
+## Week 6
+### Resources from class:
+* [CLASS NOTES](https://icm-nun-f24.notion.site/Week-6-Notes-Arrays-and-Objects-119d23c9b53b80a0b2b4ff0a8150afb0?pvs=4)   
+
+
+### Assignments:
+
+* DO: [Worksheet](https://docs.google.com/document/d/1CcVLqIb8-WTPy4OcHi-ETuBz4exn914B/edit?usp=sharing&ouid=102559464937393604018&rtpof=true&sd=true)
+
+* DO: EXPLAIN 1 THING (YOU HAVE 2 WEEKS). 
+   * Prepare a 5-minute technical presentation of one of your sketches.
+   * Focus on what's happening in your sketch computationally. Clarify the [vocabulary](https://github.com/ITPNYU/ICM-2023-Code/wiki/Vocabulary-List) you will use. Write out what you're going to say and prepare any diagrams that will help you explain what's going on. [See Mimi Yin's demo video](https://drive.google.com/file/d/1AmhHdLk39jlOHPu3ZlvCUivD9soA58tx/view?usp=sharing) (It is much longer than the time you will have!)
+      * Give yourself time to properly demo 1 aspect of your sketch. 
+      * Explain 1 thing you learned in making your sketch.  Talk about what programming concept(s) you are using (e.g. objects and arrays, nested for loops, toggle logic, portable functions) 
+      * Write down what you're going to say ahead of time. Prepare diagrams to help get your point across!
+   * OPTIONS FOR WHAT TO DO:
+      * Take this opportunity to really clean-up your code. You don’t even need to add any functionality!
+         * Add descriptive comments.
+         * Carefully name your variables and functions. 
+         * Remove unnecessary repetition.
+      * Mash up a couple of your past assignments into a new sketch.
+      * Try incorporating arrays and classes with a sketch that has lots of something (balls, sheep, eyes).
+      * IF you are already working with classes/objects and arrays:
+         1. Re-organize / break-down your classes into the "smallest functional units" possible.
+         1. Try different ways to have your objects "communicate" with each other in some way.
+
+* READ / WATCH
+   * [Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)(~2 hours)
+      * Focus on the basics, videos 8.1, 8.2, 8.4 (~30 minute)
+   * [More resources from syllabus](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/07_dom.md)
+   * p5.dom section of Chapter 13.4-13.6 in Getting Started with P5.js
+
+* Examples
+   * [Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
+   * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
+
+* ASK
+   * Name: question
+ 
+* Homework Links
+   - Nun [Blog](https://www.google.com/), [Title of Sketch](https://editor.p5js.org/)
+   - Billy 
+   - Jin 
+   - Alyssa
+   - Julia K
+   - Sammy
+   - Sofia
+   - Ian
+   - Rachel
+   - Ray
+   - Julia X
+   - Yilin
+
 ## Week 5
 ### REQUIRED ASSESSMENT ON LOOPS (1 of 2):
    * Friday, October 4th, 12-4pm, Room 426
@@ -36,18 +89,17 @@
 
 * ASSIGNMENT LINKS
    - Nun [Blog](https://www.google.com/), [Title of Sketch](https://editor.p5js.org/)
-   - Billy [Blog](https://billybil30itpday.notion.site/Week-5-Creating-Function-117edbdaee0280648bb2d610d0e5990b?pvs=4) || [The Pulsing Randomness Neat](https://editor.p5js.org/billybil30/sketches/4VnEdPBvs)
-   - Jin [Blog], [Self-Portrait](https://editor.p5js.org/oddie/sketches/WM3J1V9tX)
-   - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/10/04/icm-week-5/), [Assignment 3 Rework](https://editor.p5js.org/alyssakalbus/sketches/KvAF8ncBI)
-   - Julia K [Blog](https://adaptable-uncle-778.notion.site/Week-5-Self-Portrait-Remake-118bda527a5080e5a3deeec34f967e8f?pvs=4), [Self portrait remake](https://editor.p5js.org/jmy-k/sketches/tAgpms0IY)
-   - Sammy
-   - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [flower Ver.1](https://editor.p5js.org/spss-ssps/full/KKLUIBXbe), [Ver.2](https://editor.p5js.org/spss-ssps/full/JGtYoi5fS)
-   - Ian [Sketch](https://editor.p5js.org/ihp1/sketches/RW5UbN7_5)
-   - Rachel [Blog](https://handy-raja-adf.notion.site/Week-5-6796312265b544bbbde7807a16ed2c6c?pvs=4). [Sketch](https://editor.p5js.org/rachelshin.works/full/qE90-CzuH)
-   - Ray [Blog](https://changeable-shock-cef.notion.site/W5-Function-1188f8dcfe95809b84cddecc1310aba9?pvs=4), [title of sketch](https://editor.p5js.org/RayRayRule/sketches/tmhsb4t_1)
-   - Julia X [Blog](https://www.notion.so/ICM-adb55c297b2e475cbf21267229297119?pvs=4), [p5 clock Cleaned](https://editor.p5js.org/Jdx7635/sketches/zb2cXAZCW)
-   - Yilin [sketch](https://editor.p5js.org/yy4724/sketches/5JjgwtEOj)
-
+   - Billy [Blog](https://www.notion.so/Week-4-The-Starting-of-Loop-10fedbdaee0280228ba3e7ddc8d6db23?pvs=4) | [Sketches (the pulsing randomness)](https://editor.p5js.org/billybil30/sketches/LK2YoGCUB)
+   - Jin [Blog](https://oddiehan.notion.site/LOOPS-IN-P5-JS-119aaede3cab80b18d3ce43a06da99af?pvs=4), [HYPNOSIS](https://editor.p5js.org/oddie/sketches/nKzMENNS-), [INTO THE ABYSS](https://editor.p5js.org/oddie/sketches/EJCS_HtN1)
+   - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/09/29/icm-week-4/), [Up. Down, Left, Right](https://editor.p5js.org/alyssakalbus/sketches/eRzUx_xav)
+   - Julia K [Blog](https://adaptable-uncle-778.notion.site/Week-4-Smiles-111bda527a5080faa748d61343f5bf35?pvs=4) , [Smiles](https://editor.p5js.org/jmy-k/sketches/YtAEZBnf4)
+   - Sammy, [Blog](https://www.notion.so/531a71380c38469898b2962f5aadfcc1?v=34bb1204e6e64854bcc66d3fe3a24814&p=11288751f482808ab076d958f850e584&pm=s),[Sketch](https://editor.p5js.org/so939/sketches/Xt2HYASks)
+   - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [Woven](https://editor.p5js.org/spss-ssps/sketches/V1afuCUgw)
+   - Ian 
+   - Rachel [Bolg](https://handy-raja-adf.notion.site/Week-5-6796312265b544bbbde7807a16ed2c6c?pvs=4), [anonymous strangers](https://editor.p5js.org/rachelshin.works/full/HXl07FiBW)
+   - Ray [Blog](https://changeable-shock-cef.notion.site/W4-Pattern-1118f8dcfe958070a3e9d87300b65193?pvs=4) [ICM_Week 4_pattern](https://editor.p5js.org/RayRayRule/sketches/aGIFYA3tg)
+   - Julia X [Blog](https://www.notion.so/ICM-adb55c297b2e475cbf21267229297119?pvs=4), [p5 clock](https://editor.p5js.org/Jdx7635/sketches/djf6qu6bT)
+   - Yilin **[Blog](https://yilinprogress.cargo.site/intro-to-computational-media)**[Sketch](https://editor.p5js.org/yy4724/sketches/JT8z9Nlno)
 
 
 ## Week 4
