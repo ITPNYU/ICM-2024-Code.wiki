@@ -44,6 +44,7 @@
    * Will Xuan -- [Portable Portrait](https://editor.p5js.org/willxuan99/sketches/PT7kGt339)
    * Amelia Yang -- [Portable Portrait](https://editor.p5js.org/Amelia_Yang/sketches/BiKLlvNjE)
    * Yafira Martinez -- [self portrait v3 using functions](https://editor.p5js.org/electrocute/sketches/U2sErP2Bo)
+   * Chris Toh -- [ReOrg Self](https://editor.p5js.org/Chris-ITP/sketches/7Y8ZN-1pP)
 ***
 
 ## Week 4
