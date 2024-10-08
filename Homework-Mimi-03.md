@@ -34,6 +34,7 @@
 
 * ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
+   * Devan: Why can a p5.js function translate the value of a global variable for any of its arguments (e.g. "rect(x, y, 50, 60);") but a user-defined function can't (e.g. "bounce(x);" when it's called in draw(), and then "function bounce (varToBounce);" where it's defined)?
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
