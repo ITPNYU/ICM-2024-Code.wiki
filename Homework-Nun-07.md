@@ -92,7 +92,7 @@
    - Jin [Blog], [Self-Portrait](https://editor.p5js.org/oddie/sketches/WM3J1V9tX)
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/10/04/icm-week-5/), [Assignment 3 Rework](https://editor.p5js.org/alyssakalbus/sketches/KvAF8ncBI)
    - Julia K [Blog](https://adaptable-uncle-778.notion.site/Week-5-Self-Portrait-Remake-118bda527a5080e5a3deeec34f967e8f?pvs=4), [Self portrait remake](https://editor.p5js.org/jmy-k/sketches/tAgpms0IY)
-   - Sammy
+   - Sammy [Blog](https://www.notion.so/Sammy-Oge-NYU-ITP-1692bdba90f444c2b77de7a5176cc365?p=11988751f48280f68a3bf05d25969f7e&pm=s),[Sketch](https://editor.p5js.org/so939/sketches/DDVU9kiJZ)
    - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [flower Ver.1](https://editor.p5js.org/spss-ssps/full/KKLUIBXbe), [Ver.2](https://editor.p5js.org/spss-ssps/full/JGtYoi5fS)
    - Ian [Sketch](https://editor.p5js.org/ihp1/sketches/RW5UbN7_5)
    - Rachel [Blog](https://handy-raja-adf.notion.site/Week-5-6796312265b544bbbde7807a16ed2c6c?pvs=4). [Sketch](https://editor.p5js.org/rachelshin.works/full/qE90-CzuH)
