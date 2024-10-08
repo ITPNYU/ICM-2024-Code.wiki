@@ -342,3 +342,62 @@ and how you used the model.
   - Submit your documentation on [our homework
     form](https://forms.gle/6W29Go6EjeHbt8vC8). Due the night before our next class.
 - WATCH • [Coding Train Videos 6.2-6.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and [7.3-7.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about writing classes to create many objects, mouse interacting with those objects, and objects communicating with each other ~1hr 40min
+
+## Week 6 • Oct 8 • More Repetition with Classes
+
+### In class
+
+- Share our homework (1/2 class)
+- Custom functions that return values
+- Introduction to classes to make objects
+- Objects with arrays and loops
+- Adding objects with mouse press
+- Mouse interaction with objects (and class methods that return values)
+
+### Resources
+
+- [Week 6 Syllabus
+  Resources](https://github.com/ITPNYU/ICM-2024-Code/blob/master/weeks/06_objects.md)
+
+### Examples
+
+- [random name generator (part
+  2)](https://editor.p5js.org/enickles/sketches/PM-JEiEk1)
+- custom functions that return values
+  - [face - calculate
+    color](https://editor.p5js.org/enickles/sketches/trQFXvxom)
+  - [ball - generic bounce
+    function](https://editor.p5js.org/enickles/sketches/ezfNqpZ3j)
+- [many balls - what's the same and what's
+  different?](https://editor.p5js.org/enickles/sketches/SINNsCgIL)
+- [make objects with a
+  class](https://editor.p5js.org/enickles/sketches/N-KFOw1gz)
+- [make objects from a class with mouse
+  press](https://editor.p5js.org/enickles/sketches/QMgXTC-Mx)
+- [Ever-changing columns](https://editor.p5js.org/enickles/sketches/orfTlLTAl)
+- [Arrels by Anna
+  Carreras](https://feralfile.com/artworks/arrels-y0v?fromExhibition=social-codes-pcl)
+  | [uneasy dream by Manolo Gamboa
+  Naon](https://feralfile.com/artworks/9983bf66-380e-4af3-bee9-237c492f18a0) |
+  [Infinite Entropy by Rafaël
+  Rozendaal](https://feralfile.com/exhibitions/infinite-entropy-xhj) | [Delicate
+  Boundaries by Chris Sugrue](https://csugrue.com/delicateboundaries/)
+
+### Assignment due the night before our next class (in two weeks)
+
+- PRACTICE • [Week 6 Worksheet](https://docs.google.com/document/d/1fxHiKP7djdgpGI9biUKarO_xkYWWHNTVwVXIOlhs4C8/edit)
+- CREATE • SIMULATION
+  - The idea this week is to explore the topic of simulation with computation. Now that we can scale our programs with many more objects to behave independently of one another, in what ways can we model the world around us? To get started, consider how simulations might be used to:
+    - Practice a procedure
+    - Test a strategy
+    - Visualize a system (natural? biological? social?)
+    - Study a situation to predict or retell an event
+  - Submit your documentation on [our homework form](https://forms.gle/6W29Go6EjeHbt8vC8). Due the night before our next class.
+  - Prepare a 3-minute presentation to share with the class to introduce your
+    sketch, choose one feature or interaction to demo (which one is the most
+    interesting to you?), and walk us through the related code to produce that
+    effect. Use your documentation as an outline to help you plan out everything
+    you want to share. This is an opportunity to practice the technical language
+    introduced in this course. Clarify the
+    [vocabulary](https://github.com/ITPNYU/ICM-2023-Code/wiki/Vocabulary-List)
+    you will use.
