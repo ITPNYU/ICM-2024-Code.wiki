@@ -45,6 +45,7 @@
    * Amelia Yang -- [Portable Portrait](https://editor.p5js.org/Amelia_Yang/sketches/BiKLlvNjE)
    * Yafira Martinez -- [self portrait v3 using functions](https://editor.p5js.org/electrocute/sketches/U2sErP2Bo)
    * Chris Toh -- [ReOrg Self](https://editor.p5js.org/Chris-ITP/sketches/7Y8ZN-1pP)
+   * Ping Lin -- [Self Portrait](https://editor.p5js.org/pinglin/sketches/EfKRYiYs1)
 ***
 
 ## Week 4
