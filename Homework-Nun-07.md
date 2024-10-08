@@ -37,7 +37,7 @@
 * ASSIGNMENT LINKS
    - Nun [Blog](https://www.google.com/), [Title of Sketch](https://editor.p5js.org/)
    - Billy [Blog](https://billybil30itpday.notion.site/Week-5-Creating-Function-117edbdaee0280648bb2d610d0e5990b?pvs=4) || [The Pulsing Randomness Neat](https://editor.p5js.org/billybil30/sketches/4VnEdPBvs)
-   - Jin 
+   - Jin [Blog], [Self-Portrait](https://editor.p5js.org/oddie/sketches/WM3J1V9tX)
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/10/04/icm-week-5/), [Assignment 3 Rework](https://editor.p5js.org/alyssakalbus/sketches/KvAF8ncBI)
    - Julia K [Blog](https://adaptable-uncle-778.notion.site/Week-5-Self-Portrait-Remake-118bda527a5080e5a3deeec34f967e8f?pvs=4), [Self portrait remake](https://editor.p5js.org/jmy-k/sketches/tAgpms0IY)
    - Sammy
