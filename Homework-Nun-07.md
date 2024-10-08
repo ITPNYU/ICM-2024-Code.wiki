@@ -44,7 +44,7 @@
    - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/computational-media-ddc9093549e2478ca294ca330bb4a6a3?pvs=4), [flower Ver.1](https://editor.p5js.org/spss-ssps/full/KKLUIBXbe), [Ver.2](https://editor.p5js.org/spss-ssps/full/JGtYoi5fS)
    - Ian 
    - Rachel
-   - Ray
+   - Ray [Blog](https://changeable-shock-cef.notion.site/W5-Function-1188f8dcfe95809b84cddecc1310aba9?pvs=4), [title of sketch](https://editor.p5js.org/RayRayRule/sketches/tmhsb4t_1)
    - Julia X [Blog](https://www.notion.so/ICM-adb55c297b2e475cbf21267229297119?pvs=4), [p5 clock Cleaned](https://editor.p5js.org/Jdx7635/sketches/zb2cXAZCW)
    - Yilin
 
