@@ -352,7 +352,6 @@ and how you used the model.
 - Introduction to classes to make objects
 - Objects with arrays and loops
 - Adding objects with mouse press
-- Mouse interaction with objects (and class methods that return values)
 
 ### Resources
 
