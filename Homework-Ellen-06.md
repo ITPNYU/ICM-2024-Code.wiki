@@ -373,7 +373,6 @@ and how you used the model.
   class](https://editor.p5js.org/enickles/sketches/N-KFOw1gz)
 - [make objects from a class with mouse
   press](https://editor.p5js.org/enickles/sketches/QMgXTC-Mx)
-- [Ever-changing columns](https://editor.p5js.org/enickles/sketches/orfTlLTAl)
 - [Arrels by Anna
   Carreras](https://feralfile.com/artworks/arrels-y0v?fromExhibition=social-codes-pcl)
   | [uneasy dream by Manolo Gamboa
