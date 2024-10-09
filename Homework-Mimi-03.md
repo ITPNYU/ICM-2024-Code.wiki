@@ -1,5 +1,7 @@
 ## Week 5
 * RESOURCES FROM CLASS:
+   * [Grid rollover](https://editor.p5js.org/icm4.0/sketches/oTGUxTTD3)
+   * [Checkerboard](https://editor.p5js.org/icm4.0/sketches/9imymto9F)
    * [Modular Line-Rect](https://editor.p5js.org/icm4.0/sketches/x-96IdV0r)
    * [bounce()](https://editor.p5js.org/icm4.0/sketches/VIfP9L58w)
    * [getRandomNumber()](https://editor.p5js.org/icm4.0/sketches/IX5_9rZFi)
