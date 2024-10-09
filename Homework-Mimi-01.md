@@ -49,6 +49,7 @@
    * Chris Toh -- [ReOrg Self](https://editor.p5js.org/Chris-ITP/sketches/7Y8ZN-1pP)
    * Ping Lin -- [Self Portrait](https://editor.p5js.org/pinglin/sketches/EfKRYiYs1)
    * Audrey Oh - [Self Portrait Update](https://editor.p5js.org/AudreyDahyungOh/sketches/foGMijjmo)
+   * Ranjani - [Self Portrait- Not working](https://editor.p5js.org/ranjanir/sketches/xiGHO8qSZ)
 ***
 
 ## Week 4
