@@ -48,8 +48,7 @@
 
 ## Week 5
 * RESOURCES FROM CLASS:
-   * [recursive count()](https://editor.p5js.org/icm4.0/sketches/0PgWklx7a)
-   * [recursive tree](https://archive.p5js.org/examples/simulate-recursive-tree.html)
+   * [Checkerboard](https://editor.p5js.org/icm4.0/sketches/9imymto9F)
    * [drawMyRect()](https://editor.p5js.org/icm4.0/sketches/cTOjtH_Ew)
    * [bounce()](https://editor.p5js.org/icm4.0/sketches/VIfP9L58w)
    * [addNumbers()](https://editor.p5js.org/icm4.0/sketches/CEZRqDvGn)
