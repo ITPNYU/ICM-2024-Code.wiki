@@ -34,13 +34,15 @@
 
 * ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
-   * Devan: Why can a p5.js function translate the value of a global variable for any of its arguments (e.g. "rect(x, y, 50, 60);") but a user-defined function can't (e.g. "bounce(x);" when it's called in draw(), and then "function bounce (varToBounce);" where it's defined)?
+   * Devan: Why can a p5.js function translate the value of a global variable for any of its arguments (e.g. "rect(x, y, 50, 60);") but a user-defined function can't (e.g. "bounce(x)" when it's called in draw() but "function bounce (varToBounce)" where it's defined)?
+   * Devan: In my creative sketch this week, adding push() + pop() to my torso() function changed its output, but adding it to all of my other user-defined functions preserved their existing behavior. Why are push() + pop() interacting differently with torso()?
    * B: How can I limit the parameter for color fill to stay within the 0-255 limits? I tried using constrain() and if an if statement in my [sketch](https://editor.p5js.org/wethanybu/sketches/5a8jdcWRs), but nothing seemed to work as the color value continued to increase after 255 and decrease into a negative value.
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 * Sana -- [Strings in Functions](https://saalimohamed17.wixsite.com/portfolio/post/strings-in-functions), [Bubble Play...with functions](https://editor.p5js.org/saalimoo/sketches/YAZcfAl6B) -- PWD: ITP
 * Fatma -- [Blind Fate w/ Functions](https://editor.p5js.org/fatma-hashimi/sketches/8qPWO94oS) + [The Hermit: Unleashed, now with Functions!](https://editor.p5js.org/fatma-hashimi/sketches/hhP2bt8M1)
+* Devan -- [function(ing) (week 5)](https://devankws.notion.site/function-ing-week-5-1149b200833980c3b60ec9cf5fbb477a), [Function(al) Self-Portrait](https://editor.p5js.org/devankws/sketches/YmzQLx8KX)
 
 ## Week 4
 * RESOURCES FROM CLASS:
