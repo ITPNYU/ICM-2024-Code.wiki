@@ -43,7 +43,7 @@
 * Sana -- [Strings in Functions](https://saalimohamed17.wixsite.com/portfolio/post/strings-in-functions), [Bubble Play...with functions](https://editor.p5js.org/saalimoo/sketches/YAZcfAl6B) -- PWD: ITP
 * Fatma -- [Blind Fate w/ Functions](https://editor.p5js.org/fatma-hashimi/sketches/8qPWO94oS) + [The Hermit: Unleashed, now with Functions!](https://editor.p5js.org/fatma-hashimi/sketches/hhP2bt8M1)
 * Devan -- [function(ing) (week 5)](https://devankws.notion.site/function-ing-week-5-1149b200833980c3b60ec9cf5fbb477a), [Function(al) Self-Portrait](https://editor.p5js.org/devankws/sketches/YmzQLx8KX)
-* Amanda -- [self-portrait reproducing with functions & loops](https://editor.p5js.org/JK-Amanda-Goo/sketches/wxdFsvvhC)
+* Amanda -- [Self-portrait reproducing](https://editor.p5js.org/JK-Amanda-Goo/sketches/wxdFsvvhC)/ [Amanda's blog](https://www.notion.so/W5-Self-portrait-reproducing-11a921b65a5180b3b497dd702af3ea69?pvs=4)
 
 ## Week 4
 * RESOURCES FROM CLASS:
