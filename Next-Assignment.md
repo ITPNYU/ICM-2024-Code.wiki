@@ -48,6 +48,7 @@
 
 ## Week 5
 * RESOURCES FROM CLASS:
+   * [Grid rollover](https://editor.p5js.org/icm4.0/sketches/oTGUxTTD3)
    * [Checkerboard](https://editor.p5js.org/icm4.0/sketches/9imymto9F)
    * [drawMyRect()](https://editor.p5js.org/icm4.0/sketches/cTOjtH_Ew)
    * [bounce()](https://editor.p5js.org/icm4.0/sketches/VIfP9L58w)
