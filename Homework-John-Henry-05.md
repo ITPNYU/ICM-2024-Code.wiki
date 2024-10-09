@@ -435,7 +435,7 @@ What could the code look like?
 
 ### Assignment due the night before our next class:
 
-- PRACTICE • [Week 6 Worksheet](https://docs.google.com/document/d/1MrNuIFGoY35J729KitY3WSNwxOVzCEiuWCRINZ0eF8o/edit)
+- PRACTICE • [Week 6 Worksheet](https://docs.google.com/document/d/1De9VRk4HDmV08K5mWg8lQpKf324KtLBzdGuohekfS90/edit)
 
 - CREATE • Arrays and objects allow you to do something new with your programs: keep track
   of user action over the course of your sketch's execution. Create a sketch that takes advantage of your new skills. The sketch should allow the user to use clicks, key presses, etc. to add new elements to the scene (and potentially to remove them later). Your sketch should use an _array of objects_.
