@@ -48,6 +48,7 @@
 * Devan -- [function(ing) (week 5)](https://devankws.notion.site/function-ing-week-5-1149b200833980c3b60ec9cf5fbb477a), [Function(al) Self-Portrait](https://editor.p5js.org/devankws/sketches/YmzQLx8KX)
 * Amanda -- [Self-portrait reproducing](https://editor.p5js.org/JK-Amanda-Goo/sketches/wxdFsvvhC)/ [Amanda's blog](https://www.notion.so/W5-Self-portrait-reproducing-11a921b65a5180b3b497dd702af3ea69?pvs=4)
 * Xueyu -- [reorganize portrait](https://editor.p5js.org/Xueyu333/sketches/zqTW2mikm), [week5's blog](https://xueyuli.notion.site/WEEK-5-1178c08bfd9e80cd83e6d3e129ce0307?pvs=4)
+* B -- [making functions functional(-ish)](https://www.bethanylwu.com/nyu-itp/icm-week5), [patterns in function](https://editor.p5js.org/wethanybu/sketches/ydKpPvcZZ)
 ## Week 4
 * RESOURCES FROM CLASS:
    * [Toggle Light Switch](https://editor.p5js.org/icm4.0/sketches/JTsRXjktV)
