@@ -53,7 +53,7 @@
 * B -- [making functions functional(-ish)](https://www.bethanylwu.com/nyu-itp/icm-week5), [patterns in function](https://editor.p5js.org/wethanybu/sketches/ydKpPvcZZ)
 * Taigen -- [Modularised code](https://www.notion.so/Week-5-Modularised-code-11a154fb8e5780a5a973de0b19fe587e),[Self-portrait](https://editor.p5js.org/Taigen2457/sketches/VpXqwGud4)
 * Queenie - [Organizing my code](https://queeniehsiao.notion.site/Organizing-my-code-11a4c874b6ea802d8585e51e0d801675?pvs=4), [Bowl Cut Version of Me Remix](https://editor.p5js.org/qh-archives/sketches/LbdgGc4U6)
-* Mark - [Blog](); [Efficient Use of Functions]; (https://editor.p5js.org/mc5859/sketches/xSaEYFpg6l); [Self-Portrait Function-a-fied](https://editor.p5js.org/mc5859/sketches/dsFsKZIm8)
+* Mark -  [Efficient Use of Functions]; (https://editor.p5js.org/mc5859/sketches/xSaEYFpg6l); [Self-Portrait Function-a-fied](https://editor.p5js.org/mc5859/sketches/dsFsKZIm8); [Blog](https://lush-drop-67e.notion.site/ICM-W5-Lab-1146bb0c05a580848600f48959befd0e?pvs=4);
 
 *Noah -- [Laser Lines but function it](https://editor.p5js.org/nbdorazio/sketches/7VFSCwsf4) Blog post(https://noahdorazio.notion.site/Week-5-very-functional-11b1cea3fe1280a39bc0f02fa669b50e?pvs=4) 
 ## Week 4
