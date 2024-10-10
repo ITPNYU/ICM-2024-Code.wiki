@@ -43,7 +43,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Tina Yu -- [WEEK 5: FUNCTIONS](https://tinayuitp.notion.site/functions-114a418032fc802daf21f1246ce0dff5?pvs=4),[WEEK 5 PROJECT](https://editor.p5js.org/tinaaayu/sketches/rqTKlM0Dm)
-   * Siming Lu -- [Week 5-Blog](https://siminglu.notion.site/Week-Five-11402d2708ba80038173e79f2b08a6f5?pvs=4), [Week 5-HW](https://editor.p5js.org/Siming2024/sketches/827QAMt3l)
+   * Siming Lu -- [Week 5-Blog](https://siminglu.notion.site/Week-Five-11402d2708ba80038173e79f2b08a6f5?pvs=4), [Week 5-HW](https://editor.p5js.org/Siming2024/sketches/VCRrlpJsU)
 * Junqi Zhang -- [Week 5 Blog](https://fuzzy-mask-71e.notion.site/Intro-to-Comp-Media-6fc8064ff5674186967266ebe722e216?pvs=4), [A Pool of Dots](https://editor.p5js.org/JaceyLynn/sketches/cXepMLrrc)
 * Sky Seo -- [Week 5 Blog](https://sky-itp.cargo.site/computational-media_coding-activities), [Fall is Coming](https://editor.p5js.org/Sky-Seo/sketches/pSJLmCcqH)
 
