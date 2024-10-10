@@ -100,6 +100,7 @@
 * Luna Chen -- [week5](https://editor.p5js.org/LunaChen/sketches/t4gtN3JRs)
 * Rajeshwari Kotwal -- [Week 5 Blog](https://www.notion.so/d6448c2838fc42d9915644e40029780f?v=f8dc76b3db8f4d28ac6c99372624ad77); [WEEK 5 ASSIGNMENT](https://editor.p5js.org/RajKotwal/sketches/q1r6iPnzd)
 * Michael Culleton -- [Comp Media Week 5](https://miro.com/app/board/uXjVKikLceg=/?share_link_id=833918243784); [Color and Pattern](https://editor.p5js.org/glaseagle/sketches/6ggRme94t)
+* Keyi Ding -- [Week05](https://editor.p5js.org/kd3262/sketches/wOb6IY2aq)
 
 ## Week 4 - Sep 26, 2024
 * RESOURCES FROM CLASS:
