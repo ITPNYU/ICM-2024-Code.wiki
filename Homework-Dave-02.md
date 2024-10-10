@@ -51,6 +51,7 @@
 * Yao Zhang -- [week5](https://wave-chimpanzee-aab.notion.site/ICM-week5-118e1645cf6680728632de080512f7e8?pvs=4)[week5 code](https://editor.p5js.org/yaoooo11/sketches/AlJe2YRwC)
 * Han Bao -- [Week5 Blog](https://hushed-wednesday-c70.notion.site/Week-5-1140cee77fe5805385d3d32465f0ee44?pvs=4); [Week5](https://editor.p5js.org/HanBao/sketches/08allAuM-)
 * Laurel Fang - [Week 5 Blog](https://www.notion.so/ITP-ICM-Laurel-s-Blog-35522ad86387485e948ec2d35a31167f?pvs=4) [Blue Smiley Faces](https://editor.p5js.org/tf2103/sketches/pXmrRUJJw)
+* Vivian Jia - [week5blog](https://stripe-practice-efe.notion.site/function-animated-sketch-11a4b775fd2d806ab2b4e6c5efcd616d?pvs=4)[week5hw](https://editor.p5js.org/Ayanoriri/sketches/kroHmT9CZ)
 * Luna Chen -- [week5](https://editor.p5js.org/LunaChen/sketches/t4gtN3JRs)
 * Rajeshwari Kotwal -- [Week 5 Blog](https://www.notion.so/d6448c2838fc42d9915644e40029780f?v=f8dc76b3db8f4d28ac6c99372624ad77); [WEEK 5 ASSIGNMENT](https://editor.p5js.org/RajKotwal/sketches/q1r6iPnzd)
 
