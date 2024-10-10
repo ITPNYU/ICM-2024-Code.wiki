@@ -40,7 +40,7 @@
    * Devan: In my creative sketch this week, adding push() + pop() to my torso() function changed its output, but adding it to all of my other user-defined functions preserved their existing behavior. Why are push() + pop() interacting differently with torso()?
    * B: How can I limit the parameter for color fill to stay within the 0-255 limits? I tried using constrain() and if an if statement in my [sketch](https://editor.p5js.org/wethanybu/sketches/5a8jdcWRs), but nothing seemed to work as the color value continued to increase after 255 and decrease into a negative value.
    * Amanda: When I'm drawing portrait and using 'top' as the function name, an error message "Identifier 'top' has already been declared" kept appeared. I changed the function. name to 'shirt' and now works, but why the error happens even though I haven't declared the same name function?
-   * Queenie: Why did the eyes look misaligned or different in size when I used the parameters drawEyes(210, 210, 30, 20) and drawEyes(285, 210, 25, 15)? How exactly do the x, y, size, and pupilSize parameters work to control the positioning and size of the eye, and why does adjusting these values change the way the eyes look in relation to each other?
+ 
 
    
 #### Homework Links
