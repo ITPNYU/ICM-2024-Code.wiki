@@ -49,6 +49,7 @@
 * Jenn Choi -- [Week 5 Functions- mirror ball](https://editor.p5js.org/wc2771/sketches/6anrIHCRh)
 * Olivia Lee -- [week5](https://docblog-olee.glitch.me/icm/week5/);[neonClock](https://editor.p5js.org/oliviaemlee/sketches/eDbr3VwBv)
 * Yao Zhang -- [week5](https://wave-chimpanzee-aab.notion.site/ICM-week5-118e1645cf6680728632de080512f7e8?pvs=4)[week5 code](https://editor.p5js.org/yaoooo11/sketches/AlJe2YRwC)
+* Han Bao -- [Week5 Blog](https://hushed-wednesday-c70.notion.site/Week-5-1140cee77fe5805385d3d32465f0ee44?pvs=4); [Week5](https://editor.p5js.org/HanBao/sketches/08allAuM-)
 
 ## Week 4 - Sep 26, 2024
 * RESOURCES FROM CLASS:
