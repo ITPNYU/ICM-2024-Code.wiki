@@ -52,6 +52,7 @@
 * Han Bao -- [Week5 Blog](https://hushed-wednesday-c70.notion.site/Week-5-1140cee77fe5805385d3d32465f0ee44?pvs=4); [Week5](https://editor.p5js.org/HanBao/sketches/08allAuM-)
 * Laurel Fang - [Week 5 Blog](https://www.notion.so/ITP-ICM-Laurel-s-Blog-35522ad86387485e948ec2d35a31167f?pvs=4) [Blue Smiley Faces](https://editor.p5js.org/tf2103/sketches/pXmrRUJJw)
 * Luna Chen -- [week5](https://editor.p5js.org/LunaChen/sketches/t4gtN3JRs)
+* Rajeshwari Kotwal -- [Week 5 Blog](https://www.notion.so/d6448c2838fc42d9915644e40029780f?v=f8dc76b3db8f4d28ac6c99372624ad77); [WEEK 5 ASSIGNMENT](https://editor.p5js.org/RajKotwal/sketches/q1r6iPnzd)
 
 ## Week 4 - Sep 26, 2024
 * RESOURCES FROM CLASS:
