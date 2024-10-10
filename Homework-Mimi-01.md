@@ -9,7 +9,7 @@
    * [Ball() class](https://editor.p5js.org/icm4.0/sketches/1YoFHsR7U)
 
 * TEST YOURSELF
-   * [Worksheet](https://docs.google.com/document/d/1EMAfRTWDnDaesB3TM93HqXK1i7hIOZ3k/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
+   * [Worksheet](https://docs.google.com/document/d/1EMAfRTWDnDaesB3TM93HqXK1i7hIOZ3k/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true) - due in 2 weeks
 
 * DO: EXPLAIN 1 THING. 
    * Prepare a 5-minute technical presentation of one of your sketches.
