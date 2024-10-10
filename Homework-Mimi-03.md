@@ -40,6 +40,8 @@
    * Devan: In my creative sketch this week, adding push() + pop() to my torso() function changed its output, but adding it to all of my other user-defined functions preserved their existing behavior. Why are push() + pop() interacting differently with torso()?
    * B: How can I limit the parameter for color fill to stay within the 0-255 limits? I tried using constrain() and if an if statement in my [sketch](https://editor.p5js.org/wethanybu/sketches/5a8jdcWRs), but nothing seemed to work as the color value continued to increase after 255 and decrease into a negative value.
    * Amanda: When I'm drawing portrait and using 'top' as the function name, an error message "Identifier 'top' has already been declared" kept appeared. I changed the function. name to 'shirt' and now works, but why the error happens even though I haven't declared the same name function?
+   * Queenie: Why did the eyes look misaligned or different in size when I used the parameters drawEyes(210, 210, 30, 20) and drawEyes(285, 210, 25, 15)? How exactly do the x, y, size, and pupilSize parameters work to control the positioning and size of the eye, and why does adjusting these values change the way the eyes look in relation to each other?
+
    
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
@@ -50,6 +52,7 @@
 * Xueyu -- [reorganize portrait](https://editor.p5js.org/Xueyu333/sketches/zqTW2mikm), [week5's blog](https://xueyuli.notion.site/WEEK-5-1178c08bfd9e80cd83e6d3e129ce0307?pvs=4)
 * B -- [making functions functional(-ish)](https://www.bethanylwu.com/nyu-itp/icm-week5), [patterns in function](https://editor.p5js.org/wethanybu/sketches/ydKpPvcZZ)
 * Taigen -- [Modularised code](https://www.notion.so/Week-5-Modularised-code-11a154fb8e5780a5a973de0b19fe587e),[Self-portrait](https://editor.p5js.org/Taigen2457/sketches/VpXqwGud4)
+* Queenie - [Organizing my code](https://queeniehsiao.notion.site/Organizing-my-code-11a4c874b6ea802d8585e51e0d801675?pvs=4), [Bowl Cut Version of Me Remix](https://editor.p5js.org/qh-archives/sketches/LbdgGc4U6)
 ## Week 4
 * RESOURCES FROM CLASS:
    * [Toggle Light Switch](https://editor.p5js.org/icm4.0/sketches/JTsRXjktV)
