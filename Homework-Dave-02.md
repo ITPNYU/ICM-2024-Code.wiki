@@ -48,7 +48,7 @@
 * Sky Seo -- [Week 5 Blog](https://sky-itp.cargo.site/computational-media_coding-activities), [Fall is Coming](https://editor.p5js.org/Sky-Seo/sketches/pSJLmCcqH)
 * Jenn Choi -- [Week 5 Functions- mirror ball](https://editor.p5js.org/wc2771/sketches/6anrIHCRh)
 * Olivia Lee -- [neonClock](https://editor.p5js.org/oliviaemlee/sketches/eDbr3VwBv)
-***
+* Yao Zhang -- [week5](https://wave-chimpanzee-aab.notion.site/ICM-week5-118e1645cf6680728632de080512f7e8?pvs=4)[week5 code](https://editor.p5js.org/yaoooo11/sketches/AlJe2YRwC)
 
 ## Week 4 - Sep 26, 2024
 * RESOURCES FROM CLASS:
