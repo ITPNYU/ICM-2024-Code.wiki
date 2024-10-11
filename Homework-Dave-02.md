@@ -11,6 +11,8 @@
 
 * DO: EXPLAIN 1 THING. 
    * Prepare a 5-minute technical presentation of one of your sketches.
+   * NEW: In class I mentioned you should use both objects and arrays in your sketch. On second thought, it is OK to just do one of these (use objects or use arrays)
+   * MOST IMPORTANT: Please only use code techniques that we have covered in class. It is MOST important to me that you show what you have learned and only use code that you understand. Make something creative within the palette of your understanding. Be prepared to explain the most complex parts of your code.
    * Focus on what's happening in your sketch computationally. Clarify the [vocabulary](https://github.com/ITPNYU/ICM-2023-Code/wiki/Vocabulary-List) you will use. Write out what you're going to say and prepare any diagrams that will help you explain what's going on. [See my demo video](https://drive.google.com/file/d/1AmhHdLk39jlOHPu3ZlvCUivD9soA58tx/view?usp=sharing) (It is much longer than the time you will have!)
       * Give yourself time to properly demo 1 aspect of your sketch. 
       * Explain 1 thing you learned in making your sketch.  Talk about what programming concept(s) you are using (e.g. objects and arrays, nested for loops, toggle logic, portable functions) 
