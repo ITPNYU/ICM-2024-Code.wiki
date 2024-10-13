@@ -43,8 +43,8 @@
  
 * Homework Links
    * Marven Ma -- [Ballballball](https://editor.p5js.org/MarvenMa/sketches/xLS-EoQfR) 
+   * Will Xuan -- [Gradient](https://editor.p5js.org/willxuan99/sketches/bnAIbIGMJ)
 ***
-
 ## Week 5
 * RESOURCES FROM CLASS:
    * [Grid rollover](https://editor.p5js.org/icm4.0/sketches/oTGUxTTD3)
