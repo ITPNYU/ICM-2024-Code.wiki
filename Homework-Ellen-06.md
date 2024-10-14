@@ -294,7 +294,7 @@ and how you used the model.
 - READ • p5 Tutorial: [A Field Guide to
   Debugging](https://archive.p5js.org/learn/debugging.html)
 
-# Week 5 • Oct 1 • Organization with Functions
+## Week 5 • Oct 1 • Organization with Functions
 
 ### In class
 
