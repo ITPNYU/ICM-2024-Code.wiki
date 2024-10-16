@@ -49,6 +49,7 @@
    * Jinnie Shim -- [ChamChamCham](https://editor.p5js.org/jinnie75/sketches/KlDIsIYim) [ChamChamCham_v2](https://editor.p5js.org/jinnie75/sketches/h7JBkj8GH) 
    * Chris Toh -- [drawing block](https://editor.p5js.org/Chris-ITP/sketches/FYsDpy3qwZ)
    * Ranjani -- [circles](https://editor.p5js.org/ranjanir/sketches/LdqgfpNnL)
+   * Yafira -- [Infinite Radiance](https://editor.p5js.org/electrocute/sketches/gu1K13num)
 
 ***
 ## Week 5
