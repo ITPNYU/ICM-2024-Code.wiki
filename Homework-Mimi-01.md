@@ -50,6 +50,7 @@
    * Chris Toh -- [drawing block](https://editor.p5js.org/Chris-ITP/sketches/FYsDpy3qwZ)
    * Ranjani -- [circles](https://editor.p5js.org/ranjanir/sketches/LdqgfpNnL)
    * Yafira -- [Infinite Radiance](https://editor.p5js.org/electrocute/sketches/gu1K13num)
+   * Audrey -- [Blinking](https://editor.p5js.org/AudreyDahyungOh/sketches/UDcegFIdl)
 
 ***
 ## Week 5
