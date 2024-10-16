@@ -47,6 +47,7 @@
    * Luna Park -- [Pinwheel](https://editor.p5js.org/LUNAPARK1/sketches/hbIdN-6Gq)
    * Amelia Yang -- [RandomShape](https://editor.p5js.org/Amelia_Yang/sketches/lH42iD4cg)
    * Jinnie Shim -- [ChamChamCham](https://editor.p5js.org/jinnie75/sketches/KlDIsIYim) [ChamChamCham_v2](https://editor.p5js.org/jinnie75/sketches/h7JBkj8GH) 
+   * Chris Toh -- [drawing block](https://editor.p5js.org/Chris-ITP/sketches/FYsDpy3qwZ)
 
 ***
 ## Week 5
