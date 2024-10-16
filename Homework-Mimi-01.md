@@ -46,6 +46,8 @@
    * Will Xuan -- [Gradient](https://editor.p5js.org/willxuan99/sketches/bnAIbIGMJ)
    * Luna Park -- [Pinwheel](https://editor.p5js.org/LUNAPARK1/sketches/hbIdN-6Gq)
    * Amelia Yang -- [RandomShape](https://editor.p5js.org/Amelia_Yang/sketches/lH42iD4cg)
+   * Jinnie Shim -- [ChamChamCham](https://editor.p5js.org/jinnie75/sketches/KlDIsIYim) [ChamChamCham_v2](https://editor.p5js.org/jinnie75/sketches/h7JBkj8GH) 
+
 ***
 ## Week 5
 * RESOURCES FROM CLASS:
