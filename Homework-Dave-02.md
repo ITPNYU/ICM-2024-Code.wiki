@@ -43,7 +43,7 @@
  
 * Homework Links - Due Oct 16 12:59pm
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
-
+   * Tina Yu -- [Week 6 Project: Arrays & Objects], (https://tinayuitp.notion.site/objects-arrays-11fa418032fc803d8be0e044c9068207?pvs=4), [Week 6 Project](https://editor.p5js.org/tinaaayu/sketches/DPLiw-vQ3)
 ***
 
 
