@@ -79,6 +79,7 @@
    * Rajeshwari Kotwal -- [WEEK 6 ASSIGNMET](https://editor.p5js.org/RajKotwal/sketches/2GGUIpz1rI)
    * Keyi Ding -- [Week06 Code](https://editor.p5js.org/kd3262/sketches/wOb6IY2aq)
    * Sky Seo -- [Blog](https://sky-itp.cargo.site/computational-media_coding-activities),[Bubble Bubble](https://editor.p5js.org/Sky-Seo/sketches/XibkWzG4I)
+* Jenn Choi -- [Blog](https://sky-itp.cargo.site/computational-media_coding-activities),[W6](https://jennwchoiblog.cargo.site/intro-to-comp-media-1)
 
 
 ## Week 5
