@@ -51,6 +51,7 @@
    * Siming Lu -- [W6-Blog](https://siminglu.notion.site/Week-Six-11b02d2708ba8011a868d98cc39b2d17?pvs=4), [W6-Homework](https://editor.p5js.org/Siming2024/sketches/hd-hzFfiZ) 
    * Olivia Lee -- [patternMaker](https://editor.p5js.org/oliviaemlee/sketches/4mGfqYalI), [patternMaker-Basic](https://editor.p5js.org/oliviaemlee/sketches/LK4tmiHdg), [patternMaker-Fail](https://editor.p5js.org/oliviaemlee/sketches/QlAGfCUIF)
    * Han Bao -- [week6 blog](https://hushed-wednesday-c70.notion.site/Week-6-1210cee77fe58092b83de4835c4ea84f?pvs=4), [week6](https://editor.p5js.org/HanBao/sketches/4WmI5m-l8)
+   * Laurel Fang -- [Week 6 Blog](https://rose-sandalwood-9a8.notion.site/ITP-ICM-Laurel-s-Blog-35522ad86387485e948ec2d35a31167f?pvs=4), [Blinking Smileys](https://editor.p5js.org/tf2103/sketches/CXq_4lE22)
 
 
 
