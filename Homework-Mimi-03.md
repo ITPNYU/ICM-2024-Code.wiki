@@ -44,7 +44,7 @@
  
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
-   * Queenie -- Presenting a Section of Code(https://queeniehsiao.notion.site/Presenting-a-Section-of-Code-1214c874b6ea802aac79f9638fb18b01?pvs=4), [Pattern Midterm](https://editor.p5js.org/qh-archives/sketches/2Jv6Pi-oW)
+   * Queenie -- [Presenting a Section of Code](https://queeniehsiao.notion.site/Presenting-a-Section-of-Code-1214c874b6ea802aac79f9638fb18b01?pvs=4), [Pattern Midterm](https://editor.p5js.org/qh-archives/sketches/2Jv6Pi-oW)
    
 
 ## Week 5
