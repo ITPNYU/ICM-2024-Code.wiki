@@ -51,6 +51,7 @@
    * Taigen - [the sun rises and sets](https://editor.p5js.org/Taigen2457/sketches/nugpG5_Oo)
    * Amanda - [Sunrise view of Manhattan](https://editor.p5js.org/JK-Amanda-Goo/sketches/gvOuHaZ0t)
    *Sana - [The Leaf](https://editor.p5js.org/saalimoo/sketches/d-VtuYHSd)
+   * Xueyu - [rotating pinwheel](https://editor.p5js.org/Xueyu333/sketches/45XBvMq50)
 
 ## Week 5
 * RESOURCES FROM CLASS:
