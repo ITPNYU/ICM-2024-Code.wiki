@@ -79,8 +79,9 @@
    * Rajeshwari Kotwal -- [WEEK 6 ASSIGNMET](https://editor.p5js.org/RajKotwal/sketches/2GGUIpz1rI)
    * Keyi Ding -- [Week06 Code](https://editor.p5js.org/kd3262/sketches/wOb6IY2aq)
    * Sky Seo -- [Blog](https://sky-itp.cargo.site/computational-media_coding-activities),[Bubble Bubble](https://editor.p5js.org/Sky-Seo/sketches/XibkWzG4I)
-* Jenn Choi -- [Blog](https://jennwchoiblog.cargo.site/intro-to-comp-media-1),[W6](https://editor.p5js.org/wc2771/sketches/u_gqgj92K)
-* Michael Culleton -- [Week 6](https://miro.com/app/board/uXjVKikLceg=/?share_link_id=806853548015),[Pinch Palette](https://editor.p5js.org/glaseagle/sketches/NOv3yG62p)
+   * Jenn Choi -- [Blog](https://jennwchoiblog.cargo.site/intro-to-comp-media-1),[W6](https://editor.p5js.org/wc2771/sketches/u_gqgj92K)
+   * Vivian Jia -- [Week6blog](https://stripe-practice-efe.notion.site/midterm-hw-class-and-array-1224b775fd2d80e0a9b9c5180ff683f3?pvs=4),[week6_eyesanimation](https://editor.p5js.org/Ayanoriri/sketches/4N8p7kSaJ)
+   * Michael Culleton -- [Week 6](https://miro.com/app/board/uXjVKikLceg=/?share_link_id=806853548015),[Pinch Palette](https://editor.p5js.org/glaseagle/sketches/NOv3yG62p)
 
 
 ## Week 5
