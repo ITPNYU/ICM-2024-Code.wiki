@@ -48,7 +48,7 @@
    * Luna Chen -- [blog-Week6 - class + Arreys](https://lunachen-itp-nyu.notion.site/Week6-Class-Arreys-12071a8a396f8050ba38cad6c723cc32),[P5 week5HW](https://editor.p5js.org/LunaChen/sketches/ElUF-foL2)
    * Junqi Zhang -- [blog-Week6](https://fuzzy-mask-71e.notion.site/Intro-to-Comp-Media-6fc8064ff5674186967266ebe722e216?pvs=4),[it's okay to](https://editor.p5js.org/JaceyLynn/sketches/EzUEowhnr)
    * Yao Zhang -- [Blog week6](https://wave-chimpanzee-aab.notion.site/ICM-week6-122e1645cf66809fb10edc32a111eb4f?pvs=4), [Code week6-1](https://editor.p5js.org/yaoooo11/sketches/b6jCGzQsi)，[Code week6-2](https://editor.p5js.org/yaoooo11/sketches/FJMhVEUV4)
-
+   * Siming Lu -- [W6-Blog](https://siminglu.notion.site/Week-Six-11b02d2708ba8011a868d98cc39b2d17?pvs=4), [W6-Homework](https://docs.google.com/forms/d/1FJxeCZvJUfX146bnKLZ1HW06LW08pH_CF6LbXQ4eLTU/edit) 
 **
 
 
