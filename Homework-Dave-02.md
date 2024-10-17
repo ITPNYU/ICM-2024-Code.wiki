@@ -78,7 +78,7 @@
    * Laurel Fang -- [Week 6 Blog](https://rose-sandalwood-9a8.notion.site/ITP-ICM-Laurel-s-Blog-35522ad86387485e948ec2d35a31167f?pvs=4), [Blinking Smileys](https://editor.p5js.org/tf2103/sketches/CXq_4lE22)
    * Rajeshwari Kotwal -- [WEEK 6 ASSIGNMET](https://editor.p5js.org/RajKotwal/sketches/2GGUIpz1rI)
    * Keyi Ding -- [Week06 Code](https://editor.p5js.org/kd3262/sketches/wOb6IY2aq)
- * Sky Seo -- [Bubble Bubble](https://editor.p5js.org/Sky-Seo/sketches/XibkWzG4I)
+   * Sky Seo -- [Bubble Bubble](https://editor.p5js.org/Sky-Seo/sketches/XibkWzG4I)
 
 
 ## Week 5
