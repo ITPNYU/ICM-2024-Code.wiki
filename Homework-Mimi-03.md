@@ -47,9 +47,9 @@
    * Queenie -- [Presenting a Section of Code](https://queeniehsiao.notion.site/Presenting-a-Section-of-Code-1214c874b6ea802aac79f9638fb18b01?pvs=4), [Pattern Midterm](https://editor.p5js.org/qh-archives/sketches/2Jv6Pi-oW)
    * Devan - [ICM Midterm - Hexagons](https://editor.p5js.org/dkitp/sketches/QMaIu3s77)
    * Fatma - [Pattern Part 2](https://editor.p5js.org/fatma-hashimi/sketches/-vfHaaDzp)
-   * Amanda - [Sunrise view of Manhattan](https://editor.p5js.org/JK-Amanda-Goo/sketches/gvOuHaZ0t)
    * B - [Breaking Down "I Got Your Nose"](https://www.bethanylwu.com/nyu-itp/icm-week6), [Nose with notes](https://editor.p5js.org/wethanybu/sketches/mlFhiuEVl)
    * Taigen - [the sun rises and sets](https://editor.p5js.org/Taigen2457/sketches/nugpG5_Oo)
+   * Amanda - [Sunrise view of Manhattan](https://editor.p5js.org/JK-Amanda-Goo/sketches/gvOuHaZ0t)
 
 ## Week 5
 * RESOURCES FROM CLASS:
