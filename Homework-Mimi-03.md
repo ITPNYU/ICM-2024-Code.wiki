@@ -53,6 +53,7 @@
    *Sana - [The Leaf](https://editor.p5js.org/saalimoo/sketches/d-VtuYHSd)
    * Xueyu - [rotating pinwheel](https://editor.p5js.org/Xueyu333/sketches/45XBvMq50)
    * Noah - [Laser Lines Again](https://editor.p5js.org/nbdorazio/sketches/yZL4lpwSa)
+   * Mark [Pattern](https://editor.p5js.org/mc5859/sketches/HmWce-ku-) [Diagram](https://www.figma.com/board/LX7VKPLIZUdfjnS5uo5yYm/ICM-Monkey-Brain-Demonstration?node-id=0-1&t=4n3KFAde04zj6rBB-1)
 
 ## Week 5
 * RESOURCES FROM CLASS:
