@@ -48,7 +48,7 @@
    * Devan - [ICM Midterm - Hexagons](https://editor.p5js.org/dkitp/sketches/QMaIu3s77)
    * Fatma - [Pattern Part 2](https://editor.p5js.org/fatma-hashimi/sketches/-vfHaaDzp)
    * B - [Breaking Down "I Got Your Nose"](https://www.bethanylwu.com/nyu-itp/icm-week6), [Nose with notes](https://editor.p5js.org/wethanybu/sketches/mlFhiuEVl)
-   
+   * Taigen - [the sun rises and sets](https://editor.p5js.org/Taigen2457/sketches/nugpG5_Oo)
 
 ## Week 5
 * RESOURCES FROM CLASS:
