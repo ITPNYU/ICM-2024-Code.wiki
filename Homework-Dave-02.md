@@ -40,11 +40,13 @@
 
 * ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2023-Code/wiki/Example-Questions)
+   * 
  
 * Homework Links - Due Oct 16 12:59pm
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Tina Yu -- [Week 6 Project: Arrays & Objects], (https://tinayuitp.notion.site/objects-arrays-11fa418032fc803d8be0e044c9068207?pvs=4), [Week 6 Project](https://editor.p5js.org/tinaaayu/sketches/DPLiw-vQ3)
-***
+   * Luna Chen -- [blog-Week6 - class + Arreys](https://lunachen-itp-nyu.notion.site/Week6-Class-Arreys-12071a8a396f8050ba38cad6c723cc32),[P5 week5HW](https://editor.p5js.org/LunaChen/sketches/ElUF-foL2)
+**
 
 
 ## Week 5
