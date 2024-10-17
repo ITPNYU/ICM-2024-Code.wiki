@@ -68,7 +68,7 @@
  
 * Homework Links - Due Oct 16 12:59pm
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
-   * Tina Yu -- [Week 6 Project: Arrays & Objects], (https://tinayuitp.notion.site/objects-arrays-11fa418032fc803d8be0e044c9068207?pvs=4), [Week 6 Project](https://editor.p5js.org/tinaaayu/sketches/DPLiw-vQ3)
+   * Tina Yu -- [Week 6 Project: Arrays & Objects](https://tinayuitp.notion.site/objects-arrays-11fa418032fc803d8be0e044c9068207?pvs=4), [Week 6 Project](https://editor.p5js.org/tinaaayu/sketches/DPLiw-vQ3)
    * Luna Chen -- [blog-Week6 - class + Arreys](https://lunachen-itp-nyu.notion.site/Week6-Class-Arreys-12071a8a396f8050ba38cad6c723cc32),[P5 week5HW](https://editor.p5js.org/LunaChen/sketches/ElUF-foL2)
    * Junqi Zhang -- [blog-Week6](https://fuzzy-mask-71e.notion.site/Intro-to-Comp-Media-6fc8064ff5674186967266ebe722e216?pvs=4),[it's okay to](https://editor.p5js.org/JaceyLynn/sketches/EzUEowhnr)
    * Yao Zhang -- [Blog week6](https://wave-chimpanzee-aab.notion.site/ICM-week6-122e1645cf66809fb10edc32a111eb4f?pvs=4), [Code week6-1](https://editor.p5js.org/yaoooo11/sketches/b6jCGzQsi)，[Code week6-2](https://editor.p5js.org/yaoooo11/sketches/FJMhVEUV4)
