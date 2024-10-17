@@ -50,7 +50,7 @@
    * B - [Breaking Down "I Got Your Nose"](https://www.bethanylwu.com/nyu-itp/icm-week6), [Nose with notes](https://editor.p5js.org/wethanybu/sketches/mlFhiuEVl)
    * Taigen - [the sun rises and sets](https://editor.p5js.org/Taigen2457/sketches/nugpG5_Oo)
    * Amanda - [Sunrise view of Manhattan](https://editor.p5js.org/JK-Amanda-Goo/sketches/gvOuHaZ0t)
-*Sana - [The Leaf] (https://editor.p5js.org/saalimoo/sketches/d-VtuYHSd)
+   *Sana - [The Leaf](https://editor.p5js.org/saalimoo/sketches/d-VtuYHSd)
 
 ## Week 5
 * RESOURCES FROM CLASS:
