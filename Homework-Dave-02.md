@@ -77,7 +77,7 @@
    * Han Bao -- [week6 blog](https://hushed-wednesday-c70.notion.site/Week-6-1210cee77fe58092b83de4835c4ea84f?pvs=4), [week6](https://editor.p5js.org/HanBao/sketches/4WmI5m-l8)
    * Laurel Fang -- [Week 6 Blog](https://rose-sandalwood-9a8.notion.site/ITP-ICM-Laurel-s-Blog-35522ad86387485e948ec2d35a31167f?pvs=4), [Blinking Smileys](https://editor.p5js.org/tf2103/sketches/CXq_4lE22)
    * Rajeshwari Kotwal -- [WEEK 6 ASSIGNMET](https://editor.p5js.org/RajKotwal/sketches/2GGUIpz1rI)
-
+   * Keyi Ding -- [Week06 Code](https://editor.p5js.org/kd3262/sketches/wOb6IY2aq)
 
 
 ## Week 5
