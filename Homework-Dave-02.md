@@ -50,6 +50,7 @@
    * Yao Zhang -- [Blog week6](https://wave-chimpanzee-aab.notion.site/ICM-week6-122e1645cf66809fb10edc32a111eb4f?pvs=4), [Code week6-1](https://editor.p5js.org/yaoooo11/sketches/b6jCGzQsi)，[Code week6-2](https://editor.p5js.org/yaoooo11/sketches/FJMhVEUV4)
    * Siming Lu -- [W6-Blog](https://siminglu.notion.site/Week-Six-11b02d2708ba8011a868d98cc39b2d17?pvs=4), [W6-Homework](https://editor.p5js.org/Siming2024/sketches/hd-hzFfiZ) 
    * Olivia Lee -- [patternMaker](https://editor.p5js.org/oliviaemlee/sketches/4mGfqYalI), [patternMaker-Basic](https://editor.p5js.org/oliviaemlee/sketches/LK4tmiHdg), [patternMaker-Fail](https://editor.p5js.org/oliviaemlee/sketches/QlAGfCUIF)
+   * Han Bao -- [week6 blog](https://hushed-wednesday-c70.notion.site/Week-6-1210cee77fe58092b83de4835c4ea84f?pvs=4), [week6](https://editor.p5js.org/HanBao/sketches/4WmI5m-l8)
 
 
 
