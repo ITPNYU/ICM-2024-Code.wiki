@@ -456,7 +456,7 @@ What could the code look like?
 
 ## Week 7 • Oct 17 • The DOM
 
-### [Week 7 Slides]()
+### [Week 7 Slides](https://docs.google.com/presentation/d/1MnrzlFTvDwAFWW4GwrbRRLrL-T5ZZ41ySimvUNWRItI/edit#slide=id.p)
 
 ### In class:
 
