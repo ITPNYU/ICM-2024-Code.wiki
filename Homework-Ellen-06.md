@@ -235,7 +235,7 @@ and how you used the model.
   - What choices surprise you with unexpected outcomes?
   - Can you combine choices to create hard-to-predict results? (Hint: Use `&&`
     and `||`)
-  - Submit on [our homework form](https://forms.gle/6W29Go6EjeHbt8vC8). Due the night before our next class.
+  - Submit on [our homework form](https://forms.gle/6W29Go6EjeHbt8vC8). 
 - WATCH • [Coding Train Videos
   4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   about loops ~25min
@@ -281,7 +281,7 @@ and how you used the model.
   - We humans have a tendency to look for patterns everywhere. We see patterns in nature and on the urban streets of New York. We rely on patterns we’ve detected in life to make predictions and acquire knowledge. Computation is all about patterns.
   - Observe, both outside (your surroundings) and inside (your history of thoughts and feelings), make a sketch about a specific pattern you find.
   - Get creative. Think about how you can tell the unique story of the pattern using code.
-  - Submit on [our homework form](https://forms.gle/6W29Go6EjeHbt8vC8). Due the night before our next class.
+  - Submit on [our homework form](https://forms.gle/6W29Go6EjeHbt8vC8).
 - WATCH
   - [Coding Train Videos
     5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
@@ -340,7 +340,7 @@ and how you used the model.
     - The stillness of time
     - …what else?
   - Submit your documentation on [our homework
-    form](https://forms.gle/6W29Go6EjeHbt8vC8). Due the night before our next class.
+    form](https://forms.gle/6W29Go6EjeHbt8vC8). 
 - WATCH • [Coding Train Videos 6.2-6.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and [7.3-7.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about writing classes to create many objects, mouse interacting with those objects, and objects communicating with each other ~1hr 40min
 
 ## Week 6 • Oct 8 • More Repetition with Classes
@@ -392,7 +392,7 @@ and how you used the model.
     - Test a strategy
     - Visualize a system (natural? biological? social?)
     - Study a situation to predict or retell an event
-  - Submit your documentation on [our homework form](https://forms.gle/6W29Go6EjeHbt8vC8). Due the night before our next class.
+  - Submit your documentation on [our homework form](https://forms.gle/6W29Go6EjeHbt8vC8). 
   - Prepare a 3-minute presentation to share with the class to introduce your
     sketch, choose one feature or interaction to demo (which one is the most
     interesting to you?), and walk us through the related code to produce that
