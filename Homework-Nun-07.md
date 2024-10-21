@@ -48,7 +48,7 @@
    - Alyssa
    - Julia K
    - Sammy
-   - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/week-6-11d47fd14f4880d89493e3a85cc77ee1?pvs=4), [Flower Ver.2 Midterm](https://editor.p5js.org/spss-ssps/sketches/88Qscig5Q)
+   - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/week-6-11d47fd14f4880d89493e3a85cc77ee1?pvs=4), [flower ver.2 midterm](https://editor.p5js.org/spss-ssps/sketches/88Qscig5Q)
    - Ian
    - Rachel
    - Ray [Presentation](https://changeable-shock-cef.notion.site/W6-Sketch-analyze-1268f8dcfe958046bdcdec97b075727ehttps://changeable-shock-cef.notion.site/W6-Sketch-analyze-1268f8dcfe958046bdcdec97b075727e) , [Sketch](https://editor.p5js.org/RayRayRule/full/N9nUtGeby)
