@@ -51,7 +51,7 @@
    - Sofia
    - Ian
    - Rachel
-   - Ray
+   - Ray [Presentation](https://changeable-shock-cef.notion.site/W6-Sketch-analyze-1268f8dcfe958046bdcdec97b075727ehttps://changeable-shock-cef.notion.site/W6-Sketch-analyze-1268f8dcfe958046bdcdec97b075727e) , [Sketch](https://editor.p5js.org/RayRayRule/full/N9nUtGeby)
    - Julia X
    - Yilin
 
