@@ -67,7 +67,7 @@
    - Sammy
    - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/week-6-11d47fd14f4880d89493e3a85cc77ee1?pvs=4), [flower ver.2 midterm](https://editor.p5js.org/spss-ssps/sketches/88Qscig5Q)
    - Ian
-   - Rachel
+   - Rachel [Blog](https://handy-raja-adf.notion.site/Week-7-Midterm-313da25550e441f489b71875d2d8690c?pvs=4),[Sketch](https://editor.p5js.org/rachelshin.works/full/Te72WnPg4)
    - Ray [Presentation](https://changeable-shock-cef.notion.site/W6-Sketch-analyze-1268f8dcfe958046bdcdec97b075727ehttps://changeable-shock-cef.notion.site/W6-Sketch-analyze-1268f8dcfe958046bdcdec97b075727e) , [Sketch](https://editor.p5js.org/RayRayRule/full/N9nUtGeby)
    - Julia X [Grid that changes color](https://editor.p5js.org/Jdx7635/sketches/aJIlOJLTP)
    - Yilin [Sketch](https://editor.p5js.org/yy4724/sketches/P1d_bWQ-0)
