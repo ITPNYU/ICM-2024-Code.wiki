@@ -64,7 +64,7 @@
    - Jin [Blog/Presentation](https://oddiehan.notion.site/MIDTERM_CODE-PRESENTATION-127aaede3cab808cbf04fcffbae91db2?pvs=4), [HYPNOSIS](https://editor.p5js.org/oddie/sketches/XMj-zrW3t)
    - Alyssa [Blog](https://alyssaitp.wordpress.com/2024/10/22/icm-midterm/), [Midterm Presentation - Up, Down, Left, Right Rework](https://editor.p5js.org/alyssakalbus/sketches/OsNqsNVSV)
    - Julia K [presentation](https://jmy-k.notion.site/Week-7-bounded-fall-demo-127bda527a5080f09f96f97d65d7a955?pvs=4),[sketch](https://editor.p5js.org/jmy-k/sketches/lYrY7pPD9)
-   - Sammy
+   - Sammy [Presentation](https://editor.p5js.org/so939/sketches/4qhIvDD9p), 
    - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/week-6-11d47fd14f4880d89493e3a85cc77ee1?pvs=4), [flower ver.2 midterm](https://editor.p5js.org/spss-ssps/sketches/88Qscig5Q)
    - Ian [Sketch](https://editor.p5js.org/ihp1/sketches/82infq5J6)
    - Rachel [Blog](https://handy-raja-adf.notion.site/Week-7-Midterm-313da25550e441f489b71875d2d8690c?pvs=4),[Sketch](https://editor.p5js.org/rachelshin.works/full/Te72WnPg4)
