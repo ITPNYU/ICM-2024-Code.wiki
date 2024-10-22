@@ -70,7 +70,7 @@
    - Rachel
    - Ray [Presentation](https://changeable-shock-cef.notion.site/W6-Sketch-analyze-1268f8dcfe958046bdcdec97b075727ehttps://changeable-shock-cef.notion.site/W6-Sketch-analyze-1268f8dcfe958046bdcdec97b075727e) , [Sketch](https://editor.p5js.org/RayRayRule/full/N9nUtGeby)
    - Julia X [Grid that changes color] (https://editor.p5js.org/Jdx7635/sketches/aJIlOJLTP)
-   - Yilin
+   - Yilin [Sketch](https://editor.p5js.org/yy4724/sketches/P1d_bWQ-0)
 
 ## Week 5
 ### REQUIRED ASSESSMENT ON LOOPS (1 of 2):
