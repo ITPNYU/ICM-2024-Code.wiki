@@ -44,7 +44,7 @@
 * Homework Links
    - Nun [Blog](https://www.google.com/), [Title of Sketch](https://editor.p5js.org/)
    - Billy [Blog](https://billybil30itpday.notion.site/Week-7-the-midterm-week-127edbdaee02809da90ff7c031e58ff8?pvs=4)||[Pulsing Randomness Midterm](https://editor.p5js.org/billybil30/sketches/BxGZglqWT)
-   - Jin [Blog/Presentation](https://oddiehan.notion.site/MIDTERM_CODE-PRESENTATION-127aaede3cab808cbf04fcffbae91db2?pvs=4), [HYPNOSIS](https://editor.p5js.org/oddie/sketches/VaRK6pkPt)
+   - Jin [Blog/Presentation](https://oddiehan.notion.site/MIDTERM_CODE-PRESENTATION-127aaede3cab808cbf04fcffbae91db2?pvs=4), [HYPNOSIS](https://editor.p5js.org/oddie/sketches/XMj-zrW3t)
    - Alyssa
    - Julia K
    - Sammy
