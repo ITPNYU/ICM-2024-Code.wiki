@@ -44,7 +44,7 @@
 * Homework Links
    - Nun [Blog](https://www.google.com/), [Title of Sketch](https://editor.p5js.org/)
    - Billy 
-   - Jin 
+   - Jin [Blog/Presentation], [HYPNOSIS](https://editor.p5js.org/oddie/sketches/VaRK6pkPt)
    - Alyssa
    - Julia K
    - Sammy
