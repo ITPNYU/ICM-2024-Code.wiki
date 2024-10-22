@@ -8,7 +8,7 @@
 
 ### Assignments:
 
-* DO: [Worksheet](https://docs.google.com/document/d/1CcVLqIb8-WTPy4OcHi-ETuBz4exn914B/edit?usp=sharing&ouid=102559464937393604018&rtpof=true&sd=true) and also continue on the [previous worksheet.](https://docs.google.com/document/d/1CcVLqIb8-WTPy4OcHi-ETuBz4exn914B/edit?usp=sharing&ouid=102559464937393604018&rtpof=true&sd=true)
+* DO: [Worksheet](https://docs.google.com/document/d/12dsQiM9fv6Q_FAngs3ADorD-2VKlgMmA/edit?usp=drive_link&ouid=102559464937393604018&rtpof=true&sd=true) and also continue on the [previous worksheet.](https://docs.google.com/document/d/1CcVLqIb8-WTPy4OcHi-ETuBz4exn914B/edit?usp=sharing&ouid=102559464937393604018&rtpof=true&sd=true)
 
 * READ / WATCH
    - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3
