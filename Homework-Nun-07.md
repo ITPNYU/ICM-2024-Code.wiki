@@ -2,6 +2,23 @@
 |---------|
 | - [Syllabus first half](https://github.com/ITPNYU/ICM-2024-Code)<br>- [Syllabus second half](https://github.com/ITPNYU/ICM-2024-media)<br>- [Video lecture on Coding Train](https://thecodingtrain.com/tracks/code-programming-with-p5-js)<br>- [Class resources and assignments](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Nun-07)<br>- [p5.js Web Editor](https://editor.p5js.org/)<br>- [p5.js References](https://p5js.org/reference/)<br>- [Office hours (Nun)](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1xTExAA8o8yddvli9hl358F5XaPOsHZjkR7bapOd6bP4qEBGoCz2aCCSlHIV17WjPKcdaEC70q) |
 
+## Week 7
+### Resources from class:
+* [CLASS NOTES](https://icm-nun-f24.notion.site/Week-7-Notes-HTML-CSS-DOM-127d23c9b53b80158dd5d4845149fbb8?pvs=4)   
+
+### Assignments:
+
+* DO: [Worksheet](https://docs.google.com/document/d/1CcVLqIb8-WTPy4OcHi-ETuBz4exn914B/edit?usp=sharing&ouid=102559464937393604018&rtpof=true&sd=true) and also continue on the [previous worksheet.](https://docs.google.com/document/d/1CcVLqIb8-WTPy4OcHi-ETuBz4exn914B/edit?usp=sharing&ouid=102559464937393604018&rtpof=true&sd=true)
+
+* READ / WATCH
+   - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3
+   - Chapter 7 in Getting Started with P5.js through Ex 7-9 | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
+   - [Full Resources](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/01_pixels.md)
+
+* READ / WATCH
+   - We will be moving to [ICM-2024-Media](https://github.com/ITPNYU/ICM-2024-media?tab=readme-ov-file) next week. 
+
+
 ## Week 6
 ### Resources from class:
 * [CLASS NOTES](https://icm-nun-f24.notion.site/Week-6-Notes-Arrays-and-Objects-119d23c9b53b80a0b2b4ff0a8150afb0?pvs=4)   
