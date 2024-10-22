@@ -66,7 +66,7 @@
    - Julia K [presentation](https://jmy-k.notion.site/Week-7-bounded-fall-demo-127bda527a5080f09f96f97d65d7a955?pvs=4),[sketch](https://editor.p5js.org/jmy-k/sketches/lYrY7pPD9)
    - Sammy
    - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/week-6-11d47fd14f4880d89493e3a85cc77ee1?pvs=4), [flower ver.2 midterm](https://editor.p5js.org/spss-ssps/sketches/88Qscig5Q)
-   - Ian
+   - Ian [Sketch](https://editor.p5js.org/ihp1/sketches/dG6HBJeCz)
    - Rachel [Blog](https://handy-raja-adf.notion.site/Week-7-Midterm-313da25550e441f489b71875d2d8690c?pvs=4),[Sketch](https://editor.p5js.org/rachelshin.works/full/Te72WnPg4)
    - Ray [Presentation](https://changeable-shock-cef.notion.site/W6-Sketch-analyze-1268f8dcfe958046bdcdec97b075727ehttps://changeable-shock-cef.notion.site/W6-Sketch-analyze-1268f8dcfe958046bdcdec97b075727e) , [Sketch](https://editor.p5js.org/RayRayRule/full/N9nUtGeby)
    - Julia X [Grid that changes color](https://editor.p5js.org/Jdx7635/sketches/aJIlOJLTP)
