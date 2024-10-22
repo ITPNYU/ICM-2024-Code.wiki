@@ -46,7 +46,7 @@
    - Billy [Blog](https://billybil30itpday.notion.site/Week-7-the-midterm-week-127edbdaee02809da90ff7c031e58ff8?pvs=4)||[Pulsing Randomness Midterm](https://editor.p5js.org/billybil30/sketches/BxGZglqWT)
    - Jin [Blog/Presentation](https://oddiehan.notion.site/MIDTERM_CODE-PRESENTATION-127aaede3cab808cbf04fcffbae91db2?pvs=4), [HYPNOSIS](https://editor.p5js.org/oddie/sketches/XMj-zrW3t)
    - Alyssa
-   - Julia K
+   - Julia K [presentation],[sketch](https://editor.p5js.org/jmy-k/sketches/lYrY7pPD9)
    - Sammy
    - Sofia [Blog](https://vigorous-azimuth-27b.notion.site/week-6-11d47fd14f4880d89493e3a85cc77ee1?pvs=4), [flower ver.2 midterm](https://editor.p5js.org/spss-ssps/sketches/88Qscig5Q)
    - Ian
