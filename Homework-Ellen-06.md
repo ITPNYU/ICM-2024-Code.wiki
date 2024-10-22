@@ -401,3 +401,64 @@ and how you used the model.
     introduced in this course. Clarify the
     [vocabulary](https://github.com/ITPNYU/ICM-2023-Code/wiki/Vocabulary-List)
     you will use.
+
+## Week 7 • Oct 22 • Share Assignments / GenAI Tools
+
+### In class
+
+- Share our homework
+- GenAI tools for coding
+
+### Resources
+
+- [Week 7 Syllabus
+  Resources](https://github.com/ITPNYU/ICM-2024-Code/blob/master/weeks/07_dom.md)
+- [How large language models work, a visual intro to
+  transformers](https://www.youtube.com/watch?v=wjZofJX0v4M) by 3Blue1Brown
+- [A Survey of Large Language Models](https://arxiv.org/abs/2303.18223) (last
+  revised 13 Oct 2024) | [Site](https://github.com/RUCAIBox/LLMSurvey)
+- [Large Language Models: A Survey](https://arxiv.org/abs/2402.06196) (last
+  revised 20 Feb 2024)
+- NYU’s [Generative AI and Large Language Models
+  (LLM) Guide](https://guides.nyu.edu/chatgpt)
+- NYU’s [Machines and Society Guide](https://guides.nyu.edu/data) (Large
+  Language Models and Gen AI for Research and Creative Use)
+- Prompt engineering
+  - OpenAI’s [Prompt Engineering
+    Guide: Six strategies for getting better results](https://platform.openai.com/docs/guides/prompt-engineering/prompt-engineering)
+  - Google’s [Prompt Engineering for Generative
+    AI](https://developers.google.com/machine-learning/resources/prompt-eng)
+- [Hard Fork](https://www.nytimes.com/column/hard-fork) (NYTimes podcast): “a
+  show about the future that’s already here. Each week, journalists Kevin Roose
+  and Casey Newton explore and make sense of the latest in the rapidly changing
+  world of tech.”
+
+### Assignment due the night before class
+
+- PRACTICE • Review with the [Week 7
+  Worksheet](https://docs.google.com/document/d/1eQ9mqdBf5C2ewEIJ-3cOd38rGI3d8psIM-4CE804uiE/edit)
+- CREATE • ITERATION WITH AI
+  - Think back to a previous open-ended, creative assignment. Is there
+    something you left unfinished? A feature you wanted to include but ran out
+    of time? Or maybe there's a glitch that’s been hard to solve? This week,
+    revisit that assignment with generative AI. Use the tool(s) of your choice!
+  - Consider how AI can support the creative process. You might:
+    - Generate new visual ideas or otherwise expand on the concept.
+    - Improve or refine the code, perhaps addressing unresolved issues.
+    - Find ways to enhance user interaction or explore alternative outcomes.
+  - Reflect on how AI helps you iterate (or not). Are the results what you
+    expected, or do they surprise you? How does it shape your creative
+    decisions?
+  - Document the process. Share both the changes and the insights you gained
+    from collaborating with AI.
+  - Submit on [our homework form](https://forms.gle/6W29Go6EjeHbt8vC8).
+- READ / INTERACT
+  - Allison Parrish's [Media: Images](https://creative-coding.decontextualize.com/media/)
+  - Rune Madsen's [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (don't worry about the Rune.js code examples), [accompanying code examples written in p5.js](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
+- WATCH
+  - [Coding Train Video on Uploading Media Files](https://www.youtube.com/watch?v=rO6M5hj0V-o) in the p5.js web editor ~7min
+  - [Video 7.8](https://www.youtube.com/watch?v=i2C1hrJMwz0&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) on adding images to objects ~17min
+  - [Video 11.3](https://www.youtube.com/watch?v=nMUMZ5YRxHI&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=4) on the pixel array ~40min
+
+***
+Starting Week 8 (Oct 29) we'll use the [ICM-2024-Media Homework Ellen Wiki](https://github.com/ITPNYU/ICM-2024-Media/wiki/Homework-Ellen-06)
