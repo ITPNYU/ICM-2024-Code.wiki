@@ -10,6 +10,7 @@
 
 #### ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   * Devan: In [this sketch](https://editor.p5js.org/dkitp/sketches/DwBsb88pE), the column drawn at (0,0) only has red fill if mouseX > 360. But within the class Column, moving lines 31-44 from the toggleColor() function to between lines 47-48 of the display() function changes the behavior: when mouseX > 0 && mouseX < 40, the column at (0,0) now has red fill. Why is the relationship between fill color and mouseX position different in these two situations?
 
 #### Questions ([example questions](Example-Questions))
 
