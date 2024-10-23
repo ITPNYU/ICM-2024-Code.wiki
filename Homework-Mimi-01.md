@@ -10,6 +10,7 @@
 
 #### ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   * Jinnie Shim: on worksheet (week 6, number 4) I wanted to get only the newest ball to move towards the mouse. I couldn't find a way to get the index info of the object in the array. 
 
 #### Questions ([example questions](Example-Questions))
 
