@@ -3,6 +3,7 @@
 ## Week 7 - Oct 17
 
 ### RESOURCES FROM CLASS
+   - [Notes from last week](https://colonelpanix.notion.site/ICM-Fall-2024-Week-7-HTML-DOM-1221fa2e49d9803bbbdbfec778db8c74)
    - [The DOM](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/07_dom.md)
    - [MDN Documentation](https://developer.mozilla.org/en-US/)
    - [p5 Element reference](https://p5js.org/reference/#/p5.Element)
