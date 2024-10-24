@@ -13,6 +13,7 @@
 
 #### ASK
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   * Luna Chen - can we use the same thing we learned before this class into html? like class/object/arreys/function, can they be also called the same way in html?
 
 #### Questions ([example questions](Example-Questions))
 
