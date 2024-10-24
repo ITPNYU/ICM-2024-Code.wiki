@@ -390,15 +390,3 @@
 * Zhang, Yao -- (What's the point of P5? Why do we draw in code instead of by hand?), [self portrait](https://editor.p5js.org/yaoooo11/sketches/Ay0G9kCbQ)
 
 ***
-
-## Thursday, October 3
-
-### Homework 5 - Due 11:59pm October 9
-***
-
-##Thursday, October 10
-
-### Homework 6 - Due 11:59pm October 16
-***
-
-## Thursday, October 17
