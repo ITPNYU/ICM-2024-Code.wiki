@@ -1,5 +1,8 @@
 # ICM Code 2024 Homework and Class Review - David Stein
 
+### Week 8 - 15 
+[Visit ICM-2024-Media Homework Wiki](https://github.com/ITPNYU/ICM-2024-Media/wiki/Homework-Dave-02)
+
 ## Week 7 - Oct 17
 
 ### RESOURCES FROM CLASS
