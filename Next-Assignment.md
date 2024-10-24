@@ -1,3 +1,7 @@
+[Answer Key to Week 6 Worksheet on Objects & Arrays](https://docs.google.com/document/d/1yNdXd7YrLMKLASeOGs734huJHPcIlzkCzVJcEEJ_x3c/edit?usp=sharing)
+
+***
+
 ## Week 7
 ### RESOURCES FROM CLASS
    - [The DOM](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/07_dom.md)
