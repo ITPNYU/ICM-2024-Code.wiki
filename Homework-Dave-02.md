@@ -6,7 +6,7 @@
    - [Notes from last week](https://colonelpanix.notion.site/ICM-Fall-2024-Week-7-HTML-DOM-1221fa2e49d9803bbbdbfec778db8c74)
    - [The DOM](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/07_dom.md)
    - [MDN Documentation](https://developer.mozilla.org/en-US/)
-   - [p5 Element reference](https://p5js.org/reference/#/p5.Element)
+   - [p5 Element reference](https://p5js.org/reference/#DOM)
    - [input with callback function](https://editor.p5js.org/icm4.0/sketches/xIyXKHfbl)
 
 #### TEST YOURSELF
