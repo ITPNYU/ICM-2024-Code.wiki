@@ -2,7 +2,7 @@
 |---------|
 | - [Syllabus first half](https://github.com/ITPNYU/ICM-2024-Code)<br>- [Syllabus second half](https://github.com/ITPNYU/ICM-2024-media)<br>- [Video lecture on Coding Train](https://thecodingtrain.com/tracks/code-programming-with-p5-js)<br>- [Class resources and assignments](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Nun-07)<br>- [p5.js Web Editor](https://editor.p5js.org/)<br>- [p5.js References](https://p5js.org/reference/)<br>- [Office hours (Nun)](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1xTExAA8o8yddvli9hl358F5XaPOsHZjkR7bapOd6bP4qEBGoCz2aCCSlHIV17WjPKcdaEC70q) |
 
-## Week 7
+## Week 7: HTML / CSS / DOM
 ### Resources from class:
 * [CLASS NOTES](https://icm-nun-f24.notion.site/Week-7-Notes-HTML-CSS-DOM-127d23c9b53b80158dd5d4845149fbb8?pvs=4)   
 
@@ -19,7 +19,7 @@
    - We will be moving to [ICM-2024-Media](https://github.com/ITPNYU/ICM-2024-media?tab=readme-ov-file) next week. 
 
 
-## Week 6
+## Week 6: Arrays and Objects
 ### Resources from class:
 * [CLASS NOTES](https://icm-nun-f24.notion.site/Week-6-Notes-Arrays-and-Objects-119d23c9b53b80a0b2b4ff0a8150afb0?pvs=4)   
 
@@ -72,7 +72,7 @@
    - Julia X [Grid that changes color](https://editor.p5js.org/Jdx7635/sketches/aJIlOJLTP)
    - Yilin [Sketch](https://editor.p5js.org/yy4724/sketches/P1d_bWQ-0)
 
-## Week 5
+## Week 5: Functions
 ### REQUIRED ASSESSMENT ON LOOPS (1 of 2):
    * Friday, October 4th, 12-4pm, Room 426
    * Monday, October 7th, 12-2:30pm, Room 408
@@ -118,7 +118,7 @@
    - Yilin [sketch](https://editor.p5js.org/yy4724/sketches/5JjgwtEOj)
 
 
-## Week 4
+## Week 4: Loops
 ### Resources from class:
 * [CLASS NOTES](https://icm-nun-f24.notion.site/Week-4-Notes-105d23c9b53b806eb7ffc4c5d0df81d7?pvs=4)
 ### Assignments:
@@ -152,7 +152,7 @@
    - Julia X [Blog](https://www.notion.so/ICM-adb55c297b2e475cbf21267229297119?pvs=4), [p5 clock](https://editor.p5js.org/Jdx7635/sketches/djf6qu6bT)
    - Yilin **[Blog](https://yilinprogress.cargo.site/intro-to-computational-media)**[Sketch](https://editor.p5js.org/yy4724/sketches/JT8z9Nlno)
 
-## Week 3
+## Week 3: Conditional Logic
 ### Resources from class:
 * [CLASS NOTES](https://icm-nun-f24.notion.site/Week-3-Notes-104d23c9b53b807a94ffd2c1705cdafb?pvs=4)
 ### Assignments:
@@ -190,7 +190,7 @@ Q2: When encountering objects with complex shapes, it's hard to tell p5 "do some
    - Julia X [Blog](https://www.notion.so/ICM-adb55c297b2e475cbf21267229297119?pvs=4), [Sketch](https://editor.p5js.org/Jdx7635/sketches/P2TM0nahK)
    - Yilin [Sketch](https://editor.p5js.org/yy4724/sketches/_Wx5P11BL)
 
-## Week 2
+## Week 2: Animation
 ### Resources from class:
 * [CLASS NOTES](https://icm-nun-f24.notion.site/Week-2-Notes-d9599ed280724cd3a34331b568fb933e?pvs=4)
 ### Assignments:
@@ -239,7 +239,7 @@ Q2: When encountering objects with complex shapes, it's hard to tell p5 "do some
    - Yilin [Blog](https://yilinprogress.cargo.site/intro-to-computational-media), [Sketch](https://editor.p5js.org/yy4724/sketches/KD7fpIuhA)
 
 
-## Week 1
+## Week 1: Drawing
 ### Resources from class:
 * [CLASS NOTES](https://icm-nun-f24.notion.site/Week-1-Notes-c2d421ba4dc54652bb590d04a0f8b960?pvs=4)
 ### Assignments:
