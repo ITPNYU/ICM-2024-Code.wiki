@@ -6,6 +6,9 @@
 |---------|
 | - [Week 1 Notes: Drawing](https://www.notion.so/icm-nun-f24/Week-1-Notes-Drawing-c2d421ba4dc54652bb590d04a0f8b960?pvs=4)<br>- [Week 2 Notes: Animation](https://www.notion.so/icm-nun-f24/Week-2-Notes-Animation-d9599ed280724cd3a34331b568fb933e?pvs=4)<br>- [Week 3 Notes: Conditional Logic](https://www.notion.so/icm-nun-f24/Week-3-Notes-Conditional-Logic-104d23c9b53b807a94ffd2c1705cdafb?pvs=4)<br>- [Week 4 Notes: Loops](https://www.notion.so/icm-nun-f24/Week-4-Notes-Loops-105d23c9b53b806eb7ffc4c5d0df81d7?pvs=4)<br>- [Week 5 Notes: Functions](https://www.notion.so/icm-nun-f24/Week-5-Notes-Functions-10ed23c9b53b803ab723f0d3dc12ed8d?pvs=4)<br>- [Week 6 Notes: Arrays and Objects](https://www.notion.so/icm-nun-f24/Week-6-Notes-Arrays-and-Objects-119d23c9b53b80a0b2b4ff0a8150afb0?pvs=4)<br>- [Week 7 Notes: HTML / CSS / DOM](https://www.notion.so/icm-nun-f24/Week-7-Notes-HTML-CSS-DOM-127d23c9b53b80158dd5d4845149fbb8?pvs=4)<br>|
 
+
+***
+
 ## Week 7: HTML / CSS / DOM
 ### Resources from class:
 * [CLASS NOTES](https://icm-nun-f24.notion.site/Week-7-Notes-HTML-CSS-DOM-127d23c9b53b80158dd5d4845149fbb8?pvs=4)   
